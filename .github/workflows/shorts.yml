@@ -1,0 +1,90 @@
+name: Shorts Fabrikasi
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # her gün 09:17 (Türkiye saati)
+  workflow_dispatch:       # Actions sekmesinden elle "Run workflow" ile de çalıştırılabilir
+
+permissions:
+  contents: write
+
+concurrency:
+  group: shorts
+  cancel-in-progress: false
+
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      YOUTUBE_HAZIR: ${{ secrets.YT_REFRESH_TOKEN != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: motor/package-lock.json
+
+      - name: Sistem paketleri
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - name: Python paketleri
+        run: pip install -r requirements.txt
+
+      - name: Video motoru (Remotion)
+        working-directory: motor
+        run: npm ci && npx remotion browser ensure
+
+      - name: Önbellek (harita karoları ve sesler)
+        uses: actions/cache@v4
+        with:
+          path: onbellek
+          key: onbellek-${{ github.run_id }}
+          restore-keys: onbellek-
+
+      - name: Senaryo stoğu azsa Claude ile yenilerini yaz (ANTHROPIC_API_KEY varsa)
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python -c "import otomatik; otomatik.stok_kontrol()"
+
+      - name: Videoyu üret
+        env:
+          REMOTION_GL: swangle
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: python video_yap.py --yeni --adet 1 --cikti cikti/son
+
+      - name: Telefondan indirme linki (GitHub Release)
+        if: hashFiles('cikti/son/*.mp4') != ''
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          f=$(ls cikti/son/*.mp4 | head -1)
+          ad=$(basename "$f" .mp4)
+          gh release create "video-$(date +%Y%m%d-%H%M)-$ad" "$f" cikti/son/*.txt \
+            --title "$(python -c "import json;print(json.load(open('cikti/son/$ad.json',encoding='utf-8'))['baslik'])")" \
+            --notes-file cikti/son/$ad.txt
+
+      - name: YouTube'a yükle
+        if: hashFiles('cikti/son/*.mp4') != '' && env.YOUTUBE_HAZIR == 'true'
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python yukle_youtube.py cikti/son/*.mp4
+
+      - name: Üretilen listesini kaydet
+        if: hashFiles('cikti/son/*.mp4') != ''
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add veri/uretilenler.json veri/senaryolar
+          git commit -m "Video üretildi" || true
+          git push
