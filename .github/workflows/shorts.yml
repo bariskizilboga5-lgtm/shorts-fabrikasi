@@ -59,7 +59,7 @@ jobs:
           REMOTION_GL: swangle
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: run: python video_yap.py --yeni --adet 1 --cikti "$GITHUB_WORKSPACE/cikti/son"
+        run:  python video_yap.py --yeni --adet 1 --cikti "$GITHUB_WORKSPACE/cikti/son"
 
       - name: Telefondan indirme linki (GitHub Release)
         if: hashFiles('cikti/son/*.mp4') != ''
