@@ -1,0 +1,26 @@
+{
+  "id": "turkiyenin-en-buyuk-5-golu",
+  "tur": "siralama",
+  "harita": "turkiye",
+  "ust_etiket": "TÜRKİYE'NİN EN BÜYÜK 5 DOĞAL GÖLÜ",
+  "baslik": {"ust": "TÜRKİYE'NİN", "ana": "EN BÜYÜK", "vurgu": "5 GÖLÜ"},
+  "kanca": "Türkiye'nin en büyük doğal gölleri hangileri? Birincisi diğerlerinin hepsinden büyük.",
+  "ogeler": [
+    {"ad": "İznik Gölü", "yer": "Bursa", "konum": [40.43, 29.53], "deger": 298, "birim": "km²", "zirve": false,
+     "anlatim": "Beşinci sırada Bursa'daki İznik Gölü var. Yaklaşık iki yüz doksan sekiz kilometrekare. Kıyısındaki İznik, binlerce yıllık bir tarihe sahip."},
+    {"ad": "Eğirdir Gölü", "yer": "Isparta", "konum": [37.95, 30.85], "deger": 482, "birim": "km²", "zirve": false,
+     "anlatim": "Dördüncü sırada Isparta'daki Eğirdir Gölü. Yaklaşık dört yüz seksen iki kilometrekare. Türkiye'nin en büyük tatlı su göllerinden biri."},
+    {"ad": "Beyşehir Gölü", "yer": "Konya", "konum": [37.73, 31.52], "deger": 656, "birim": "km²", "zirve": false,
+     "anlatim": "Üçüncü sırada Beyşehir Gölü. Yaklaşık altı yüz elli altı kilometrekareyle Türkiye'nin en büyük tatlı su gölü."},
+    {"ad": "Tuz Gölü", "yer": "Ankara – Konya – Aksaray", "konum": [38.75, 33.35], "deger": 1500, "birim": "km²", "zirve": false,
+     "anlatim": "İkinci sırada Tuz Gölü. Yaklaşık bin beş yüz kilometrekare. Yazın suyu çekilir ve bembeyaz bir tuz çölüne dönüşür."},
+    {"ad": "Van Gölü", "yer": "Van – Bitlis", "konum": [38.65, 42.90], "deger": 3713, "birim": "km²", "zirve": false,
+     "anlatim": "Ve birinci sırada Van Gölü! Yaklaşık üç bin yedi yüz on üç kilometrekare. Suyu sodalı olduğu için içinde sadece birkaç canlı türü yaşayabiliyor."}
+  ],
+  "kapanis": "Bu göllerden hangisini gördün? Yorumlara yaz, takip etmeyi unutma.",
+  "yayin": {
+    "baslik": "Türkiye'nin En Büyük 5 Gölü 🌊 Birincisi Dev! #shorts",
+    "aciklama": "Türkiye'nin en büyük 5 doğal gölünü 3D haritada gezdik.",
+    "etiketler": ["türkiye", "göl", "vangölü", "coğrafya", "bilgi", "shorts"]
+  }
+}

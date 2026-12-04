@@ -1,0 +1,26 @@
+{
+  "id": "turkiyenin-en-yuksek-5-dagi",
+  "tur": "siralama",
+  "harita": "turkiye",
+  "ust_etiket": "TÜRKİYE'NİN EN YÜKSEK 5 DAĞI",
+  "baslik": {"ust": "TÜRKİYE'NİN", "ana": "EN YÜKSEK", "vurgu": "5 DAĞI"},
+  "kanca": "Türkiye'nin çatısı neresi? En yüksek beş dağı haritada tek tek dolaşalım.",
+  "ogeler": [
+    {"ad": "Erciyes Dağı", "yer": "Kayseri", "konum": [38.53, 35.45], "deger": 3917, "birim": "m",
+     "anlatim": "Beşinci sırada Kayseri'nin simgesi Erciyes var. Üç bin dokuz yüz on yedi metre. Sönmüş bir volkan ve Türkiye'nin en ünlü kayak merkezlerinden biri."},
+    {"ad": "Kaçkar Dağı", "yer": "Rize", "konum": [40.83, 41.16], "deger": 3932, "birim": "m",
+     "anlatim": "Dördüncü sırada Karadeniz'in zirvesi Kaçkar Dağı. Üç bin dokuz yüz otuz iki metre. Buzul gölleri ve yaylalarıyla doğa tutkunlarının gözdesi."},
+    {"ad": "Süphan Dağı", "yer": "Bitlis", "konum": [38.93, 42.83], "deger": 4058, "birim": "m",
+     "anlatim": "Üçüncü sırada Van Gölü'nün kıyısında yükselen Süphan Dağı. Dört bin elli sekiz metre. O da sönmüş bir volkan."},
+    {"ad": "Cilo Dağı", "yer": "Hakkari", "konum": [37.50, 44.00], "deger": 4135, "birim": "m",
+     "anlatim": "İkinci sırada Hakkari'deki Cilo Dağları ve en yüksek zirvesi Uludoruk. Dört bin yüz otuz beş metre. Türkiye'nin en büyük buzullarına ev sahipliği yapıyor."},
+    {"ad": "Ağrı Dağı", "yer": "Ağrı – Iğdır", "konum": [39.70, 44.30], "deger": 5137, "birim": "m",
+     "anlatim": "Ve birinci sırada, Türkiye'nin çatısı Ağrı Dağı. Tam beş bin yüz otuz yedi metre. Zirvesi yaz kış buzla kaplı."}
+  ],
+  "kapanis": "Sen bunlardan hangisini gördün? Yorumlara yaz, daha fazlası için takip et.",
+  "yayin": {
+    "baslik": "Türkiye'nin En Yüksek 5 Dağı 🏔️ #shorts",
+    "aciklama": "Türkiye'nin çatısı neresi? En yüksek 5 dağı 3D haritada dolaştık.",
+    "etiketler": ["türkiye", "dağ", "coğrafya", "ağrıdağı", "bilgi", "shorts"]
+  }
+}

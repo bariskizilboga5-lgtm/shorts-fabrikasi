@@ -1,0 +1,26 @@
+{
+  "id": "dunyanin-en-buyuk-5-ulkesi",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN BÜYÜK 5 ÜLKESİ",
+  "baslik": {"ust": "DÜNYANIN", "ana": "EN BÜYÜK", "vurgu": "5 ÜLKESİ"},
+  "kanca": "Yüzölçümüne göre dünyanın en büyük beş ülkesi. Birincisi, ikinciden neredeyse iki kat büyük.",
+  "ogeler": [
+    {"ad": "Brezilya", "yer": "Güney Amerika", "konum": [-10.0, -52.0], "deger": 8515767, "birim": "km²", "zirve": false,
+     "anlatim": "Beşinci sırada Brezilya var. Yaklaşık sekiz buçuk milyon kilometrekare. Amazon yağmur ormanlarının büyük kısmı burada."},
+    {"ad": "Çin", "yer": "Asya", "konum": [35.0, 103.0], "deger": 9596961, "birim": "km²", "zirve": false,
+     "anlatim": "Dördüncü sırada Çin. Yaklaşık dokuz buçuk milyon kilometrekare. Bu kadar büyük olmasına rağmen ülkenin tamamı tek bir saat dilimini kullanıyor."},
+    {"ad": "ABD", "yer": "Kuzey Amerika", "konum": [39.5, -98.5], "deger": 9833520, "birim": "km²", "zirve": false,
+     "anlatim": "Üçüncü sırada Amerika Birleşik Devletleri. Yaklaşık dokuz milyon sekiz yüz bin kilometrekare. Elli eyaletten oluşuyor."},
+    {"ad": "Kanada", "yer": "Kuzey Amerika", "konum": [56.0, -106.0], "deger": 9984670, "birim": "km²", "zirve": false,
+     "anlatim": "İkinci sırada Kanada. Yaklaşık on milyon kilometrekare. Dünyada en uzun kıyı şeridine sahip ülke."},
+    {"ad": "Rusya", "yer": "Avrupa – Asya", "konum": [61.5, 100.0], "deger": 17098246, "birim": "km²", "zirve": false,
+     "anlatim": "Ve birinci sırada Rusya! Yaklaşık on yedi milyon kilometrekare. Tam on bir saat dilimine yayılıyor."}
+  ],
+  "kapanis": "Bu ülkelerden hangisini görmek isterdin? Yorumlara yaz ve takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Büyük 5 Ülkesi 🌍 Birincisi Devasa! #shorts",
+    "aciklama": "Rusya, Kanada, ABD, Çin ve Brezilya. Yüzölçümüne göre dünyanın en büyük ülkeleri.",
+    "etiketler": ["dünya", "ülkeler", "coğrafya", "rusya", "bilgi", "shorts"]
+  }
+}

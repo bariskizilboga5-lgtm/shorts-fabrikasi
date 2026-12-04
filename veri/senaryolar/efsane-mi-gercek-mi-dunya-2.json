@@ -1,0 +1,25 @@
+{
+  "id": "efsane-mi-gercek-mi-dunya-2",
+  "tur": "efsane",
+  "harita": "otomatik",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {"ust": "EFSANE Mİ,", "ana": "GERÇEK Mİ?", "vurgu": "3 İDDİA"},
+  "kanca": "Üç iddia. Sonuncusu neredeyse herkesi şaşırtıyor.",
+  "ogeler": [
+    {"iddia": "Lut Gölü'nde, yani Ölü Deniz'de batmak neredeyse imkânsızdır.", "karar": "gercek",
+     "konum": [31.5, 35.5], "etiket": "Lut Gölü – Ürdün / İsrail",
+     "aciklama": "Gerçek! Suyu o kadar tuzlu ki insan vücudu kendiliğinden yüzeyde kalıyor. Bu yüzden insanlar suda uzanıp gazete okuyabiliyor."},
+    {"iddia": "Kutup ayıları penguenleri avlar.", "karar": "efsane",
+     "konum": [58.77, -94.17], "etiket": "Churchill – Kanada",
+     "aciklama": "Efsane! Kutup ayıları kuzey kutbunda, penguenler ise neredeyse tamamen güney yarım kürede yaşıyor. Doğada hiç karşılaşmıyorlar."},
+    {"iddia": "Dünya'nın merkezine en uzak zirve Everest'tir.", "karar": "efsane",
+     "konum": [-1.47, -78.82], "etiket": "Chimborazo – Ekvador",
+     "aciklama": "Efsane! Deniz seviyesine göre en yüksek dağ Everest. Ama Dünya ekvatorda daha şişkin olduğu için merkeze en uzak nokta Ekvador'daki Chimborazo."}
+  ],
+  "kapanis": "Hangisi seni en çok şaşırttı? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Everest Gerçekten En Yüksek mi? 🤯 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Lut Gölü, kutup ayıları ve Chimborazo hakkında 3 iddia.",
+    "etiketler": ["efsanemigerçekmi", "dünya", "everest", "bilgi", "ilginçbilgiler", "shorts"]
+  }
+}

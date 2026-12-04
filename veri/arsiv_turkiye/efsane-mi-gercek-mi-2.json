@@ -1,0 +1,25 @@
+{
+  "id": "efsane-mi-gercek-mi-2",
+  "tur": "efsane",
+  "harita": "turkiye",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {"ust": "EFSANE Mİ,", "ana": "GERÇEK Mİ?", "vurgu": "3 İDDİA"},
+  "kanca": "Türkiye hakkında üç iddia. Biri seni gerçekten şaşırtacak.",
+  "ogeler": [
+    {"iddia": "Ağrı Dağı aslında bir yanardağdır.", "karar": "gercek",
+     "konum": [39.70, 44.30], "etiket": "Ağrı Dağı",
+     "aciklama": "Gerçek! Ağrı Dağı volkanik bir dağ. Şu an sakin, ama bilim insanları onu sönmüş değil, uykuda kabul ediyor."},
+    {"iddia": "Kapadokya'daki yeraltı şehirleri sadece birkaç kişilik küçük sığınaklardı.", "karar": "efsane",
+     "konum": [38.37, 34.73], "etiket": "Derinkuyu – Nevşehir",
+     "aciklama": "Efsane! Derinkuyu yeraltı şehri katlarca aşağı iniyor ve binlerce kişiyi hayvanlarıyla birlikte barındırabiliyordu."},
+    {"iddia": "Türkiye'nin tuz ihtiyacının büyük kısmı Tuz Gölü'nden karşılanır.", "karar": "gercek",
+     "konum": [38.75, 33.35], "etiket": "Tuz Gölü",
+     "aciklama": "Gerçek! Tuz Gölü'ndeki tuzlalar, Türkiye'nin tuz üretiminde en büyük paya sahip."}
+  ],
+  "kapanis": "Kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Efsane mi Gerçek mi? Ağrı Dağı Yanardağ mı? 🌋 #shorts",
+    "aciklama": "Ağrı Dağı, Derinkuyu ve Tuz Gölü hakkında 3 iddia.",
+    "etiketler": ["türkiye", "efsanemigerçekmi", "ağrıdağı", "kapadokya", "bilgi", "shorts"]
+  }
+}

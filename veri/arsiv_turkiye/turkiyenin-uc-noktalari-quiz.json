@@ -1,0 +1,28 @@
+{
+  "id": "turkiyenin-uc-noktalari-quiz",
+  "tur": "quiz",
+  "harita": "turkiye",
+  "ust_etiket": "TÜRKİYE'NİN UÇ NOKTALARI",
+  "baslik": {"ust": "ÇOĞU KİŞİ", "ana": "BİLEMİYOR!", "vurgu": "4 SORU"},
+  "kanca": "Çoğu kişi bilemiyor! Türkiye'nin uç noktalarını kaç saniyede bulabilirsin?",
+  "ogeler": [
+    {"soru": "Türkiye'nin en doğu noktası hangi ilde?", "secenekler": ["Hakkari", "Iğdır", "Ardahan", "Van"], "dogru": 1,
+     "konum": [39.65, 44.82], "etiket": "Dilucu – Iğdır",
+     "aciklama": "Cevap Iğdır! Türkiye'nin en doğu noktası, Aras Nehri kıyısındaki Dilucu."},
+    {"soru": "Peki en batı noktası hangi ilde?", "secenekler": ["İzmir", "Edirne", "Çanakkale", "Balıkesir"], "dogru": 2,
+     "konum": [40.12, 25.67], "etiket": "Gökçeada – Çanakkale",
+     "aciklama": "Cevap Çanakkale! En batı noktası, Gökçeada'daki İncirburnu."},
+    {"soru": "En kuzey noktası hangi ilde?", "secenekler": ["Kastamonu", "Sinop", "Samsun", "Kırklareli"], "dogru": 1,
+     "konum": [42.10, 34.94], "etiket": "İnceburun – Sinop",
+     "aciklama": "Cevap Sinop! Türkiye'nin en kuzey noktası İnceburun."},
+    {"soru": "Ve son soru: En güney noktası hangi ilde?", "secenekler": ["Mersin", "Antalya", "Hatay", "Kilis"], "dogru": 2,
+     "konum": [35.81, 36.04], "etiket": "Yayladağı – Hatay",
+     "aciklama": "Cevap Hatay! En güney nokta, Yayladağı ilçesindeki Beysun köyü."}
+  ],
+  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Türkiye'nin Uç Noktaları Hangi İllerde? 🧭 Çoğu Kişi Bilemiyor #shorts",
+    "aciklama": "4 soruluk Türkiye coğrafya testi. Kaç tanesini bildin?",
+    "etiketler": ["türkiye", "quiz", "coğrafya", "bilgiyarışması", "shorts"]
+  }
+}

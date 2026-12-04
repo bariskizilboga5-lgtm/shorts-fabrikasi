@@ -1,0 +1,26 @@
+{
+  "id": "dunyanin-en-yuksek-5-dagi",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN YÜKSEK 5 DAĞI",
+  "baslik": {"ust": "DÜNYANIN", "ana": "EN YÜKSEK", "vurgu": "5 DAĞI"},
+  "kanca": "Dünyanın en yüksek beş dağı. Hepsi aynı bölgede ve hepsi sekiz bin metrenin üzerinde.",
+  "ogeler": [
+    {"ad": "Makalu", "yer": "Nepal – Çin", "konum": [27.889, 87.089], "deger": 8485, "birim": "m", "zirve_km": 3,
+     "anlatim": "Beşinci sırada Makalu var. Sekiz bin dört yüz seksen beş metre. Dört yüzlü piramit şekliyle dağcıların en korktuğu zirvelerden."},
+    {"ad": "Lhotse", "yer": "Nepal – Çin", "konum": [27.962, 86.933], "deger": 8516, "birim": "m", "zirve_km": 1,
+     "anlatim": "Dördüncü sırada Lhotse. Sekiz bin beş yüz on altı metre. Everest'e o kadar yakın ki, ikisi bir sırtla birbirine bağlı."},
+    {"ad": "Kangchenjunga", "yer": "Nepal – Hindistan", "konum": [27.703, 88.147], "deger": 8586, "birim": "m", "zirve_km": 3,
+     "anlatim": "Üçüncü sırada Kangchenjunga. Sekiz bin beş yüz seksen altı metre. Adı, karların beş hazinesi anlamına geliyor."},
+    {"ad": "K2", "yer": "Pakistan – Çin", "konum": [35.881, 76.513], "deger": 8611, "birim": "m", "zirve_km": 3,
+     "anlatim": "İkinci sırada K2. Sekiz bin altı yüz on bir metre. Tırmanışı Everest'ten çok daha tehlikeli kabul ediliyor, bu yüzden adı vahşi dağ."},
+    {"ad": "Everest", "yer": "Nepal – Çin", "konum": [27.988, 86.925], "deger": 8849, "birim": "m", "zirve_km": 1,
+     "anlatim": "Ve birinci sırada Everest! Tam sekiz bin sekiz yüz kırk dokuz metre. Zirvesinde havadaki oksijen, deniz seviyesindekinin yaklaşık üçte biri kadar."}
+  ],
+  "kapanis": "Sence hangisine tırmanmak en zor? Yorumlara yaz, daha fazlası için takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Yüksek 5 Dağı 🏔️ Hepsi 8000 Metre Üstü! #shorts",
+    "aciklama": "Everest, K2, Kangchenjunga, Lhotse ve Makalu'yu 3D haritada gezdik.",
+    "etiketler": ["everest", "dağ", "dünya", "coğrafya", "bilgi", "shorts"]
+  }
+}

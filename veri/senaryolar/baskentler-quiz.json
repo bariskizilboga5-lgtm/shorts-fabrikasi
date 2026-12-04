@@ -1,0 +1,28 @@
+{
+  "id": "baskentler-quiz",
+  "tur": "quiz",
+  "harita": "otomatik",
+  "ust_etiket": "BAŞKENT TESTİ",
+  "baslik": {"ust": "ÇOĞU KİŞİ", "ana": "YANLIŞ BİLİYOR", "vurgu": "4 SORU"},
+  "kanca": "Bu ülkelerin başkentlerini çoğu kişi yanlış biliyor. Sen kaçını bileceksin?",
+  "ogeler": [
+    {"soru": "Avustralya'nın başkenti neresi?", "secenekler": ["Sidney", "Melbourne", "Kanberra", "Perth"], "dogru": 2,
+     "konum": [-35.28, 149.13], "etiket": "Kanberra",
+     "aciklama": "Cevap Kanberra! Sidney ve Melbourne başkent olmak için yarışınca, ikisinin arasında yeni bir şehir kuruldu."},
+    {"soru": "Kanada'nın başkenti neresi?", "secenekler": ["Toronto", "Ottava", "Vancouver", "Montreal"], "dogru": 1,
+     "konum": [45.42, -75.70], "etiket": "Ottava",
+     "aciklama": "Cevap Ottava! Toronto en kalabalık şehir ama başkent değil."},
+    {"soru": "Brezilya'nın başkenti neresi?", "secenekler": ["Rio de Janeiro", "São Paulo", "Salvador", "Brasilia"], "dogru": 3,
+     "konum": [-15.79, -47.88], "etiket": "Brasilia",
+     "aciklama": "Cevap Brasilia! Ülkenin ortasına, sıfırdan planlanarak kurulmuş bir şehir."},
+    {"soru": "Ve son soru: ABD'nin başkenti neresi?", "secenekler": ["Washington", "New York", "Los Angeles", "Chicago"], "dogru": 0,
+     "konum": [38.90, -77.04], "etiket": "Washington",
+     "aciklama": "Cevap Washington! New York en büyük şehir, ama başkent Washington."}
+  ],
+  "kapanis": "Dört sorudan kaçını bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Başkentleri Çoğu Kişi Yanlış Biliyor! 🌍 #shorts",
+    "aciklama": "Avustralya, Kanada, Brezilya ve ABD'nin başkentleri. Kaçını bildin?",
+    "etiketler": ["quiz", "başkent", "dünya", "coğrafya", "bilgiyarışması", "shorts"]
+  }
+}

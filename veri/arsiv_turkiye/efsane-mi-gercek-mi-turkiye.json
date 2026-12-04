@@ -1,0 +1,25 @@
+{
+  "id": "efsane-mi-gercek-mi-turkiye",
+  "tur": "efsane",
+  "harita": "turkiye",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {"ust": "EFSANE Mİ,", "ana": "GERÇEK Mİ?", "vurgu": "3 İDDİA"},
+  "kanca": "Herkesin bildiği bu üç şeyden hangisi doğru? Efsane mi, gerçek mi?",
+  "ogeler": [
+    {"iddia": "Pamukkale'nin beyaz terasları kardan ve buzdan oluşur.", "karar": "efsane",
+     "konum": [37.92, 29.12], "etiket": "Pamukkale – Denizli",
+     "aciklama": "Efsane! O beyazlık kar değil. Sıcak kaynak sularındaki kireç, binlerce yılda çökelerek bu travertenleri oluşturdu."},
+    {"iddia": "Kapadokya'daki peri bacalarını insanlar yonttu.", "karar": "efsane",
+     "konum": [38.64, 34.83], "etiket": "Göreme – Nevşehir",
+     "aciklama": "Efsane! Peri bacalarını doğa yaptı. Volkanik tüf, rüzgâr ve yağmurla milyonlarca yılda aşındı. İnsanlar sadece içlerini oydu."},
+    {"iddia": "Van Gölü, Türkiye'nin en büyük gölüdür.", "karar": "gercek",
+     "konum": [38.65, 42.90], "etiket": "Van Gölü",
+     "aciklama": "Gerçek! Van Gölü, yaklaşık üç bin yedi yüz kilometrekareyle Türkiye'nin en büyük gölü. Üstelik suyu sodalı, yani hem tuzlu hem de bazik."}
+  ],
+  "kapanis": "Sen kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Efsane mi Gerçek mi? Türkiye Hakkında 3 İddia 🤔 #shorts",
+    "aciklama": "Pamukkale, Kapadokya ve Van Gölü hakkında doğru bilinen yanlışlar.",
+    "etiketler": ["türkiye", "efsanemigerçekmi", "pamukkale", "kapadokya", "bilgi", "shorts"]
+  }
+}

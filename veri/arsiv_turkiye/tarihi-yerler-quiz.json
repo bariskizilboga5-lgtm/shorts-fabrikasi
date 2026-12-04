@@ -1,0 +1,28 @@
+{
+  "id": "tarihi-yerler-quiz",
+  "tur": "quiz",
+  "harita": "turkiye",
+  "ust_etiket": "TARİHİ YERLER HANGİ İLDE?",
+  "baslik": {"ust": "BU YERLER", "ana": "HANGİ İLDE?", "vurgu": "4 SORU"},
+  "kanca": "Türkiye'nin en ünlü tarihi yerleri hangi illerde? Çoğu kişi en az birini karıştırıyor.",
+  "ogeler": [
+    {"soru": "Sümela Manastırı hangi ilde?", "secenekler": ["Rize", "Trabzon", "Artvin", "Giresun"], "dogru": 1,
+     "konum": [40.69, 39.66], "etiket": "Maçka – Trabzon",
+     "aciklama": "Cevap Trabzon! Maçka'da, sarp bir kayalığın yamacına inşa edilmiş."},
+    {"soru": "Dev heykelleriyle ünlü Nemrut Dağı hangi ilde?", "secenekler": ["Malatya", "Şanlıurfa", "Diyarbakır", "Adıyaman"], "dogru": 3,
+     "konum": [37.98, 38.74], "etiket": "Kahta – Adıyaman",
+     "aciklama": "Cevap Adıyaman! Zirvedeki dev heykeller Kommagene Krallığı'ndan kalma."},
+    {"soru": "Efes Antik Kenti hangi ilde?", "secenekler": ["İzmir", "Aydın", "Muğla", "Manisa"], "dogru": 0,
+     "konum": [37.94, 27.34], "etiket": "Selçuk – İzmir",
+     "aciklama": "Cevap İzmir! Efes, Selçuk ilçesinde ve UNESCO Dünya Mirası listesinde."},
+    {"soru": "Ani Antik Kenti hangi ilde?", "secenekler": ["Ardahan", "Kars", "Iğdır", "Erzurum"], "dogru": 1,
+     "konum": [40.51, 43.57], "etiket": "Ani – Kars",
+     "aciklama": "Cevap Kars! Ani, Arpaçay kıyısında, sınırın hemen yanında."}
+  ],
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz, sıradaki testi kaçırma!",
+  "yayin": {
+    "baslik": "Bu Tarihi Yerler Hangi İlde? 🏛️ Çoğu Kişi Karıştırıyor #shorts",
+    "aciklama": "Sümela, Nemrut, Efes ve Ani. Kaçını doğru bildin?",
+    "etiketler": ["türkiye", "tarih", "quiz", "efes", "nemrut", "shorts"]
+  }
+}

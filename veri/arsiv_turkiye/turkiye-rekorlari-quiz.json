@@ -1,0 +1,28 @@
+{
+  "id": "turkiye-rekorlari-quiz",
+  "tur": "quiz",
+  "harita": "turkiye",
+  "ust_etiket": "TÜRKİYE REKORLARI",
+  "baslik": {"ust": "TÜRKİYE", "ana": "REKORLARI", "vurgu": "4 SORU"},
+  "kanca": "Türkiye'nin rekorlarını ne kadar iyi biliyorsun? Dört soruda test edelim.",
+  "ogeler": [
+    {"soru": "Türkiye'nin en büyük gölü hangisi?", "secenekler": ["Tuz Gölü", "Van Gölü", "Beyşehir Gölü", "Eğirdir Gölü"], "dogru": 1,
+     "konum": [38.65, 42.90], "etiket": "Van Gölü",
+     "aciklama": "Cevap Van Gölü! Yaklaşık üç bin yedi yüz kilometrekareyle açık ara birinci."},
+    {"soru": "Tamamen Türkiye'de akan en uzun nehir hangisi?", "secenekler": ["Fırat", "Sakarya", "Dicle", "Kızılırmak"], "dogru": 3,
+     "konum": [41.70, 35.95], "etiket": "Kızılırmak Deltası – Samsun",
+     "aciklama": "Cevap Kızılırmak! Doğduğu yerden Karadeniz'e kadar tamamen Türkiye'de akıyor."},
+    {"soru": "Türkiye'nin en yüksek dağı hangisi?", "secenekler": ["Ağrı Dağı", "Erciyes", "Kaçkar", "Süphan"], "dogru": 0,
+     "konum": [39.70, 44.30], "etiket": "Ağrı Dağı",
+     "aciklama": "Cevap Ağrı Dağı! Beş bin yüz otuz yedi metreyle Türkiye'nin çatısı."},
+    {"soru": "Yüzölçümü en büyük ilimiz hangisi?", "secenekler": ["Sivas", "Erzurum", "Konya", "Ankara"], "dogru": 2,
+     "konum": [37.87, 32.48], "etiket": "Konya",
+     "aciklama": "Cevap Konya! Yüzölçümüyle Türkiye'nin en büyük ili."}
+  ],
+  "kapanis": "Dört sorudan kaçını bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Türkiye Rekorları Testi 🏆 4 Soruda Kaçını Bilirsin? #shorts",
+    "aciklama": "Türkiye'nin en büyük gölü, en uzun nehri, en yüksek dağı ve en büyük ili.",
+    "etiketler": ["türkiye", "quiz", "coğrafya", "bilgiyarışması", "shorts"]
+  }
+}
