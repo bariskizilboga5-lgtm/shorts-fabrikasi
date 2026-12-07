@@ -2,7 +2,7 @@ name: Shorts Fabrikasi
 
 on:
   schedule:
-    - cron: "17 6 * * *"   # her gün 09:17 (Türkiye saati)
+    - cron: "17 3,13 * * *"   # günde 2 çalışma, her biri 2 video (GitHub genelde gecikmeli başlatır)
   workflow_dispatch:       # Actions sekmesinden elle "Run workflow" ile de çalıştırılabilir
 
 permissions:
@@ -15,7 +15,7 @@ concurrency:
 jobs:
   video:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170
     env:
       YOUTUBE_HAZIR: ${{ secrets.YT_REFRESH_TOKEN != '' }}
     steps:
@@ -59,18 +59,18 @@ jobs:
           REMOTION_GL: swangle
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run:  python video_yap.py --yeni --adet 1 --cikti "$GITHUB_WORKSPACE/cikti/son"
+        run: python video_yap.py --yeni --adet 2 --cikti "$GITHUB_WORKSPACE/cikti/son"
 
       - name: Telefondan indirme linki (GitHub Release)
         if: hashFiles('cikti/son/*.mp4') != ''
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          f=$(ls cikti/son/*.mp4 | head -1)
-          ad=$(basename "$f" .mp4)
-          gh release create "video-$(date +%Y%m%d-%H%M)-$ad" "$f" cikti/son/*.txt \
-            --title "$(python -c "import json;print(json.load(open('cikti/son/$ad.json',encoding='utf-8'))['baslik'])")" \
-            --notes-file cikti/son/$ad.txt
+          for f in cikti/son/*.mp4; do
+            ad=$(basename "$f" .mp4)
+            baslik=$(python -c "import json;print(json.load(open('cikti/son/$ad.json',encoding='utf-8'))['baslik'])")
+            gh release create "video-$(date +%Y%m%d-%H%M)-$ad" "$f" "cikti/son/$ad.txt" --title "$baslik" --notes-file "cikti/son/$ad.txt"
+          done
 
       - name: YouTube'a yükle
         if: hashFiles('cikti/son/*.mp4') != '' && env.YOUTUBE_HAZIR == 'true'
