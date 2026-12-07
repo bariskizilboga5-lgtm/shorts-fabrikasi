@@ -1,0 +1,90 @@
+{
+  "id": "baskentler-quiz-2",
+  "tur": "quiz",
+  "ust_etiket": "BAŞKENT TESTİ 2",
+  "baslik": {
+    "ust": "İSVİÇRE BAŞKENTİ",
+    "ana": "ZÜRİH",
+    "vurgu": "DEĞİL!"
+  },
+  "kanca": "Bu başkentleri çoğu kişi yanlış biliyor. Sen kaçını bileceksin?",
+  "ogeler": [
+    {
+      "soru": "İsviçre'nin başkenti neresi?",
+      "secenekler": [
+        "Zürih",
+        "Cenevre",
+        "Bern",
+        "Basel"
+      ],
+      "dogru": 2,
+      "konum": [
+        46.95,
+        7.45
+      ],
+      "etiket": "Bern",
+      "aciklama": "Cevap Bern! Zürih en büyük şehir, ama başkent Bern."
+    },
+    {
+      "soru": "Hindistan'ın başkenti neresi?",
+      "secenekler": [
+        "Yeni Delhi",
+        "Mumbai",
+        "Kalküta",
+        "Bengaluru"
+      ],
+      "dogru": 0,
+      "konum": [
+        28.61,
+        77.21
+      ],
+      "etiket": "Yeni Delhi",
+      "aciklama": "Cevap Yeni Delhi! Mumbai ülkenin en kalabalık şehirlerinden biri, ama başkent değil."
+    },
+    {
+      "soru": "Nijerya'nın başkenti neresi?",
+      "secenekler": [
+        "Lagos",
+        "Kano",
+        "Abuja",
+        "İbadan"
+      ],
+      "dogru": 2,
+      "konum": [
+        9.06,
+        7.49
+      ],
+      "etiket": "Abuja",
+      "aciklama": "Cevap Abuja! Lagos en büyük şehir, ama başkent planlanarak kurulan Abuja."
+    },
+    {
+      "soru": "Ve son soru: Vietnam'ın başkenti neresi?",
+      "secenekler": [
+        "Ho Chi Minh",
+        "Hanoi",
+        "Da Nang",
+        "Hue"
+      ],
+      "dogru": 1,
+      "konum": [
+        21.03,
+        105.85
+      ],
+      "etiket": "Hanoi",
+      "aciklama": "Cevap Hanoi! Ho Chi Minh şehri daha kalabalık, ama başkent Hanoi."
+    }
+  ],
+  "kapanis": "Dört sorudan kaçını bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "İsviçre'nin Başkenti Zürih Değil! 🤯 Başkent Testi #shorts",
+    "aciklama": "İsviçre, Hindistan, Nijerya ve Vietnam'ın başkentleri.",
+    "etiketler": [
+      "quiz",
+      "başkent",
+      "dünya",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

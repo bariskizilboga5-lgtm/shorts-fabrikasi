@@ -1,0 +1,57 @@
+{
+  "id": "efsane-mi-gercek-mi-sinema",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "HOLLYWOOD YAZISI",
+    "ana": "ASLINDA",
+    "vurgu": "FARKLI?"
+  },
+  "kanca": "Ünlü Hollywood yazısı aslında başka bir şey mi yazıyordu?",
+  "ogeler": [
+    {
+      "iddia": "Hollywood yazısı ilk başta HOLLYWOODLAND yazıyordu.",
+      "karar": "gercek",
+      "konum": [
+        34.134,
+        -118.32
+      ],
+      "etiket": "Hollywood – Los Angeles",
+      "aciklama": "Gerçek! Yazı ilk olarak bir emlak projesinin reklamı için dikildi. Sondaki LAND kısmı yıllar sonra kaldırıldı."
+    },
+    {
+      "iddia": "Jaws filmindeki köpekbalığı gerçekti.",
+      "karar": "efsane",
+      "konum": [
+        41.39,
+        -70.61
+      ],
+      "etiket": "Martha's Vineyard – ABD",
+      "aciklama": "Efsane! Filmdeki köpekbalığı mekanik bir modeldi ve çekimlerde sık sık bozuldu."
+    },
+    {
+      "iddia": "Titanik filmi için neredeyse gerçek boyutta bir gemi yapıldı.",
+      "karar": "gercek",
+      "konum": [
+        32.34,
+        -117.05
+      ],
+      "etiket": "Rosarito – Meksika",
+      "aciklama": "Gerçek! Meksika'daki stüdyoda geminin neredeyse gerçek boyutlu bir kopyası inşa edildi."
+    }
+  ],
+  "kapanis": "Hangisini biliyordun? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Hollywood Yazısı Aslında Ne Yazıyordu? 🎬 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Hollywood yazısı, Jaws ve Titanik hakkında 3 iddia.",
+    "etiketler": [
+      "sinema",
+      "film",
+      "efsanemigerçekmi",
+      "hollywood",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

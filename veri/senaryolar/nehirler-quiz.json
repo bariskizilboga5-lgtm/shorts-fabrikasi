@@ -1,0 +1,91 @@
+{
+  "id": "nehirler-quiz",
+  "tur": "quiz",
+  "ust_etiket": "NEHİR TESTİ",
+  "baslik": {
+    "ust": "TUNA NEHRİ HANGİ",
+    "ana": "DENİZE",
+    "vurgu": "AKAR?"
+  },
+  "kanca": "Dünyanın ünlü nehirleri hakkında dört soru. İlki çok yakınımızda.",
+  "ogeler": [
+    {
+      "soru": "Tuna Nehri hangi denize dökülür?",
+      "secenekler": [
+        "Akdeniz",
+        "Karadeniz",
+        "Kuzey Denizi",
+        "Hazar"
+      ],
+      "dogru": 1,
+      "konum": [
+        45.2,
+        29.7
+      ],
+      "etiket": "Tuna Deltası – Romanya",
+      "aciklama": "Cevap Karadeniz! Tuna, Avrupa'da on ülkeden geçip Romanya'da Karadeniz'e dökülüyor."
+    },
+    {
+      "soru": "Amazon Nehri en çok hangi ülkeden geçer?",
+      "secenekler": [
+        "Peru",
+        "Kolombiya",
+        "Brezilya",
+        "Venezuela"
+      ],
+      "dogru": 2,
+      "konum": [
+        -3.1,
+        -60.0
+      ],
+      "etiket": "Amazon – Brezilya",
+      "aciklama": "Cevap Brezilya! Amazon, Peru'dan doğup Brezilya'dan Atlas Okyanusu'na ulaşıyor."
+    },
+    {
+      "soru": "Thames Nehri hangi şehirden geçer?",
+      "secenekler": [
+        "Londra",
+        "Paris",
+        "Berlin",
+        "Amsterdam"
+      ],
+      "dogru": 0,
+      "konum": [
+        51.5,
+        -0.12
+      ],
+      "etiket": "Londra – İngiltere",
+      "aciklama": "Cevap Londra! Thames, şehrin tam ortasından geçiyor."
+    },
+    {
+      "soru": "Ve son soru: Mississippi Nehri hangi ülkede?",
+      "secenekler": [
+        "Kanada",
+        "Meksika",
+        "Brezilya",
+        "ABD"
+      ],
+      "dogru": 3,
+      "konum": [
+        35.0,
+        -90.0
+      ],
+      "etiket": "Mississippi – ABD",
+      "aciklama": "Cevap ABD! Mississippi, Kuzey Amerika'nın en uzun nehirlerinden biri."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Tuna Nehri Hangi Denize Dökülür? 🌊 Nehir Testi #shorts",
+    "aciklama": "Tuna, Amazon, Thames ve Mississippi.",
+    "etiketler": [
+      "quiz",
+      "nehir",
+      "dünya",
+      "coğrafya",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

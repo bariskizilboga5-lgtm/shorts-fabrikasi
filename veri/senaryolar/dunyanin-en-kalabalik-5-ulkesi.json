@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-kalabalik-5-ulkesi",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN KALABALIK 5 ÜLKESİ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN KALABALIK",
+    "vurgu": "5 ÜLKESİ"
+  },
+  "kanca": "Dünyanın en kalabalık beş ülkesi. İlk ikisi birlikte, dünya nüfusunun yaklaşık üçte birini oluşturuyor.",
+  "ogeler": [
+    {
+      "ad": "Pakistan",
+      "yer": "Asya",
+      "konum": [
+        30.0,
+        69.5
+      ],
+      "deger": 255,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Pakistan var. Yaklaşık iki yüz elli beş milyon kişi. Nüfusu en hızlı büyüyen büyük ülkelerden biri."
+    },
+    {
+      "ad": "Endonezya",
+      "yer": "Asya",
+      "konum": [
+        -2.5,
+        118.0
+      ],
+      "deger": 286,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Endonezya. Yaklaşık iki yüz seksen altı milyon kişi. Ülke on binlerce adadan oluşuyor."
+    },
+    {
+      "ad": "ABD",
+      "yer": "Kuzey Amerika",
+      "konum": [
+        39.5,
+        -98.5
+      ],
+      "deger": 347,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Amerika Birleşik Devletleri. Yaklaşık üç yüz kırk yedi milyon kişi."
+    },
+    {
+      "ad": "Çin",
+      "yer": "Asya",
+      "konum": [
+        35.0,
+        103.0
+      ],
+      "deger": 1416,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "İkinci sırada Çin. Yaklaşık bir milyar dört yüz milyon kişi. Uzun yıllar birinciydi, ama artık değil."
+    },
+    {
+      "ad": "Hindistan",
+      "yer": "Asya",
+      "konum": [
+        22.0,
+        79.0
+      ],
+      "deger": 1460,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Hindistan! Yaklaşık bir milyar dört yüz altmış milyon kişi. Birkaç yıl önce Çin'i geçerek dünyanın en kalabalık ülkesi oldu."
+    }
+  ],
+  "kapanis": "Bu ülkelerden hangisini görmek isterdin? Yorumlara yaz ve takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Kalabalık 5 Ülkesi 👥 Çin Artık Birinci Değil! #shorts",
+    "aciklama": "Birleşmiş Milletler tahminlerine göre dünyanın en kalabalık ülkeleri.",
+    "etiketler": [
+      "nüfus",
+      "dünya",
+      "hindistan",
+      "çin",
+      "bilgi",
+      "shorts"
+    ]
+  }
+}

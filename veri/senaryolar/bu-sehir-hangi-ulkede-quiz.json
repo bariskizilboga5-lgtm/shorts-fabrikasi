@@ -1,0 +1,91 @@
+{
+  "id": "bu-sehir-hangi-ulkede-quiz",
+  "tur": "quiz",
+  "harita": "otomatik",
+  "ust_etiket": "BU ŞEHİR HANGİ ÜLKEDE?",
+  "baslik": {
+    "ust": "MARAKEŞ HANGİ",
+    "ana": "ÜLKEDE?",
+    "vurgu": "4 SORU"
+  },
+  "kanca": "Bu ünlü şehirler hangi ülkede? Dördünü bilen çok az.",
+  "ogeler": [
+    {
+      "soru": "Marakeş hangi ülkede?",
+      "secenekler": [
+        "Mısır",
+        "Fas",
+        "Tunus",
+        "Cezayir"
+      ],
+      "dogru": 1,
+      "konum": [
+        31.63,
+        -8.0
+      ],
+      "etiket": "Marakeş – Fas",
+      "aciklama": "Cevap Fas! Marakeş, kırmızı surları ve dev çarşısıyla ünlü."
+    },
+    {
+      "soru": "Dubrovnik hangi ülkede?",
+      "secenekler": [
+        "Yunanistan",
+        "İtalya",
+        "Hırvatistan",
+        "Arnavutluk"
+      ],
+      "dogru": 2,
+      "konum": [
+        42.65,
+        18.09
+      ],
+      "etiket": "Dubrovnik – Hırvatistan",
+      "aciklama": "Cevap Hırvatistan! Adriyatik kıyısındaki bu surlu şehir, Adriyatik'in incisi olarak anılıyor."
+    },
+    {
+      "soru": "Kyoto hangi ülkede?",
+      "secenekler": [
+        "Japonya",
+        "Çin",
+        "Güney Kore",
+        "Vietnam"
+      ],
+      "dogru": 0,
+      "konum": [
+        35.01,
+        135.77
+      ],
+      "etiket": "Kyoto – Japonya",
+      "aciklama": "Cevap Japonya! Kyoto, binlerce tapınağıyla yüzyıllarca Japonya'nın başkentiydi."
+    },
+    {
+      "soru": "Ve son soru: Cusco hangi ülkede?",
+      "secenekler": [
+        "Meksika",
+        "Kolombiya",
+        "Şili",
+        "Peru"
+      ],
+      "dogru": 3,
+      "konum": [
+        -13.53,
+        -71.97
+      ],
+      "etiket": "Cusco – Peru",
+      "aciklama": "Cevap Peru! Cusco, İnka İmparatorluğu'nun başkentiydi."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz, sıradaki testi kaçırma!",
+  "yayin": {
+    "baslik": "Bu Şehirler Hangi Ülkede? 🌆 Kaçını Bilirsin? #shorts",
+    "aciklama": "Marakeş, Dubrovnik, Kyoto ve Cusco.",
+    "etiketler": [
+      "quiz",
+      "şehirler",
+      "dünya",
+      "seyahat",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  }
+}

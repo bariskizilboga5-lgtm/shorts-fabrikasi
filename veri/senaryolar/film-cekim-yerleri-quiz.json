@@ -1,0 +1,91 @@
+{
+  "id": "film-cekim-yerleri-quiz",
+  "tur": "quiz",
+  "ust_etiket": "BU FİLM NEREDE ÇEKİLDİ?",
+  "baslik": {
+    "ust": "YÜZÜKLERİN EFENDİSİ",
+    "ana": "NEREDE",
+    "vurgu": "ÇEKİLDİ"
+  },
+  "kanca": "Ünlü filmler ve diziler gerçekte nerede çekildi?",
+  "ogeler": [
+    {
+      "soru": "Yüzüklerin Efendisi nerede çekildi?",
+      "secenekler": [
+        "İskoçya",
+        "İzlanda",
+        "Yeni Zelanda",
+        "Kanada"
+      ],
+      "dogru": 2,
+      "konum": [
+        -37.87,
+        175.68
+      ],
+      "etiket": "Hobbit Köyü – Yeni Zelanda",
+      "aciklama": "Cevap Yeni Zelanda! Hobbit köyünün seti bugün bile ziyaret edilebiliyor."
+    },
+    {
+      "soru": "Star Wars'taki çöl gezegeni Tatooine nerede çekildi?",
+      "secenekler": [
+        "Tunus",
+        "Mısır",
+        "Fas",
+        "Ürdün"
+      ],
+      "dogru": 0,
+      "konum": [
+        33.54,
+        9.97
+      ],
+      "etiket": "Matmata – Tunus",
+      "aciklama": "Cevap Tunus! Gezegenin adı da yakındaki Tataouine kasabasından geliyor."
+    },
+    {
+      "soru": "Game of Thrones'taki Kral Toprakları nerede çekildi?",
+      "secenekler": [
+        "İtalya",
+        "Hırvatistan",
+        "İspanya",
+        "Malta"
+      ],
+      "dogru": 1,
+      "konum": [
+        42.65,
+        18.09
+      ],
+      "etiket": "Dubrovnik – Hırvatistan",
+      "aciklama": "Cevap Hırvatistan! Dubrovnik'in surları, dizinin başkentine dönüştü."
+    },
+    {
+      "soru": "Ve son soru: Mamma Mia! filmi hangi ülkede çekildi?",
+      "secenekler": [
+        "İtalya",
+        "İspanya",
+        "Hırvatistan",
+        "Yunanistan"
+      ],
+      "dogru": 3,
+      "konum": [
+        39.12,
+        23.72
+      ],
+      "etiket": "Skopelos – Yunanistan",
+      "aciklama": "Cevap Yunanistan! Filmin çoğu Skopelos adasında çekildi."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? En sevdiğin filmi yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Filmler Nerede Çekildi? 🎬 Kaçını Bilirsin? #shorts",
+    "aciklama": "Yüzüklerin Efendisi, Star Wars, Game of Thrones ve Mamma Mia!",
+    "etiketler": [
+      "film",
+      "sinema",
+      "quiz",
+      "dizi",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

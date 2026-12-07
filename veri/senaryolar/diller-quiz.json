@@ -1,0 +1,90 @@
+{
+  "id": "diller-quiz",
+  "tur": "quiz",
+  "ust_etiket": "HANGİ DİL KONUŞULUR?",
+  "baslik": {
+    "ust": "BREZİLYA'DA",
+    "ana": "HANGİ DİL",
+    "vurgu": "VAR?"
+  },
+  "kanca": "Bu ülkelerde hangi dil konuşuluyor? İlkini çoğu kişi yanlış biliyor.",
+  "ogeler": [
+    {
+      "soru": "Brezilya'da resmi dil hangisi?",
+      "secenekler": [
+        "İspanyolca",
+        "Portekizce",
+        "Brezilyaca",
+        "İngilizce"
+      ],
+      "dogru": 1,
+      "konum": [
+        -15.79,
+        -47.88
+      ],
+      "etiket": "Brezilya",
+      "aciklama": "Cevap Portekizce! Brezilya, uzun yıllar Portekiz'in sömürgesiydi."
+    },
+    {
+      "soru": "Avusturya'da resmi dil hangisi?",
+      "secenekler": [
+        "Avusturyaca",
+        "Macarca",
+        "Almanca",
+        "İtalyanca"
+      ],
+      "dogru": 2,
+      "konum": [
+        48.21,
+        16.37
+      ],
+      "etiket": "Viyana – Avusturya",
+      "aciklama": "Cevap Almanca! Avusturyaca diye ayrı bir dil yok."
+    },
+    {
+      "soru": "Meksika'da en yaygın konuşulan dil hangisi?",
+      "secenekler": [
+        "İspanyolca",
+        "Portekizce",
+        "Meksikaca",
+        "İngilizce"
+      ],
+      "dogru": 0,
+      "konum": [
+        19.43,
+        -99.13
+      ],
+      "etiket": "Meksiko – Meksika",
+      "aciklama": "Cevap İspanyolca! Meksika, dünyada en çok İspanyolca konuşan ülke."
+    },
+    {
+      "soru": "Ve son soru: Mısır'ın resmi dili hangisi?",
+      "secenekler": [
+        "Mısırca",
+        "Arapça",
+        "Farsça",
+        "Türkçe"
+      ],
+      "dogru": 1,
+      "konum": [
+        30.04,
+        31.24
+      ],
+      "etiket": "Kahire – Mısır",
+      "aciklama": "Cevap Arapça! Eski Mısır dili binlerce yıl önce konuşuluyordu."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Brezilya'da Hangi Dil Konuşulur? 🗣️ Çoğu Kişi Bilemiyor #shorts",
+    "aciklama": "Brezilya, Avusturya, Meksika ve Mısır.",
+    "etiketler": [
+      "quiz",
+      "dil",
+      "dünya",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

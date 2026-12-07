@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-derin-5-golu",
+  "tur": "siralama",
+  "ust_etiket": "DÜNYANIN EN DERİN 5 GÖLÜ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN DERİN",
+    "vurgu": "5 GÖLÜ"
+  },
+  "kanca": "Birinci sıradaki göl, bir buçuk kilometreden daha derin.",
+  "ogeler": [
+    {
+      "ad": "Malavi Gölü",
+      "yer": "Malavi – Mozambik – Tanzanya",
+      "konum": [
+        -12.0,
+        34.6
+      ],
+      "deger": 706,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Malavi Gölü var. Yaklaşık yedi yüz altı metre derinlik. Yüzlerce farklı balık türüne ev sahipliği yapıyor."
+    },
+    {
+      "ad": "O'Higgins Gölü",
+      "yer": "Şili – Arjantin",
+      "konum": [
+        -48.9,
+        -72.6
+      ],
+      "deger": 836,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Güney Amerika'daki O'Higgins Gölü. Yaklaşık sekiz yüz otuz altı metre. Buzullardan beslenen turkuaz bir göl."
+    },
+    {
+      "ad": "Hazar Denizi",
+      "yer": "Asya – Avrupa",
+      "konum": [
+        42.0,
+        51.0
+      ],
+      "deger": 1025,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Hazar Denizi. En derin yeri yaklaşık bin yirmi beş metre."
+    },
+    {
+      "ad": "Tanganika Gölü",
+      "yer": "Doğu Afrika",
+      "konum": [
+        -6.0,
+        29.5
+      ],
+      "deger": 1470,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "İkinci sırada Tanganika Gölü. Yaklaşık bin dört yüz yetmiş metre. Aynı zamanda dünyanın en uzun tatlı su gölü."
+    },
+    {
+      "ad": "Baykal Gölü",
+      "yer": "Rusya",
+      "konum": [
+        53.5,
+        108.0
+      ],
+      "deger": 1642,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Rusya'daki Baykal Gölü! Bin altı yüz kırk iki metre. Dünyadaki yüzey tatlı suyunun yaklaşık beşte biri bu gölde."
+    }
+  ],
+  "kapanis": "Bu derinliğe dalmaya cesaret eder miydin? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Derin 5 Gölü 🌊 Birincisi 1.642 Metre! #shorts",
+    "aciklama": "Baykal, Tanganika, Hazar, O'Higgins ve Malavi.",
+    "etiketler": [
+      "göl",
+      "baykal",
+      "dünya",
+      "coğrafya",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

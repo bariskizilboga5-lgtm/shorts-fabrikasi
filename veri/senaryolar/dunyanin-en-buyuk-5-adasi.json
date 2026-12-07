@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-buyuk-5-adasi",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN BÜYÜK 5 ADASI",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN BÜYÜK",
+    "vurgu": "5 ADASI"
+  },
+  "kanca": "Dünyanın en büyük beş adası. Birincisi, Türkiye'nin neredeyse üç katı büyüklüğünde.",
+  "ogeler": [
+    {
+      "ad": "Baffin Adası",
+      "yer": "Kanada",
+      "konum": [
+        68.5,
+        -70.0
+      ],
+      "deger": 507451,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Kanada'daki Baffin Adası var. Yaklaşık beş yüz yedi bin kilometrekare. Büyük kısmı yıl boyu donmuş."
+    },
+    {
+      "ad": "Madagaskar",
+      "yer": "Afrika",
+      "konum": [
+        -19.0,
+        46.8
+      ],
+      "deger": 587041,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Madagaskar. Yaklaşık beş yüz seksen yedi bin kilometrekare. Lemurların doğal olarak yaşadığı tek yer."
+    },
+    {
+      "ad": "Borneo",
+      "yer": "Endonezya – Malezya – Brunei",
+      "konum": [
+        0.9,
+        114.0
+      ],
+      "deger": 748168,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Borneo. Yaklaşık yedi yüz kırk sekiz bin kilometrekare. Üç ülke bu adayı paylaşıyor."
+    },
+    {
+      "ad": "Yeni Gine",
+      "yer": "Papua Yeni Gine – Endonezya",
+      "konum": [
+        -5.5,
+        141.0
+      ],
+      "deger": 785753,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "İkinci sırada Yeni Gine. Yaklaşık yedi yüz seksen altı bin kilometrekare. Burada sekiz yüzden fazla dil konuşuluyor."
+    },
+    {
+      "ad": "Grönland",
+      "yer": "Danimarka",
+      "konum": [
+        72.0,
+        -40.0
+      ],
+      "deger": 2130800,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Grönland! Yaklaşık iki milyon yüz otuz bin kilometrekare. Ama yüzeyinin yaklaşık yüzde sekseni buzla kaplı."
+    }
+  ],
+  "kapanis": "Hangi adada yaşamak isterdin? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Büyük 5 Adası 🏝️ Birincisi Dev! #shorts",
+    "aciklama": "Grönland, Yeni Gine, Borneo, Madagaskar ve Baffin Adası.",
+    "etiketler": [
+      "ada",
+      "grönland",
+      "dünya",
+      "coğrafya",
+      "bilgi",
+      "shorts"
+    ]
+  }
+}

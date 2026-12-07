@@ -1,0 +1,91 @@
+{
+  "id": "okyanuslar-quiz",
+  "tur": "quiz",
+  "ust_etiket": "HANGİ OKYANUSTA?",
+  "baslik": {
+    "ust": "MALDİVLER HANGİ",
+    "ana": "OKYANUSTA",
+    "vurgu": "4 SORU"
+  },
+  "kanca": "Bu tatil cennetleri hangi okyanusta? Bakalım kaçını bileceksin.",
+  "ogeler": [
+    {
+      "soru": "Maldivler hangi okyanusta?",
+      "secenekler": [
+        "Pasifik",
+        "Hint",
+        "Atlas",
+        "Arktik"
+      ],
+      "dogru": 1,
+      "konum": [
+        3.2,
+        73.2
+      ],
+      "etiket": "Maldivler",
+      "aciklama": "Cevap Hint Okyanusu! Maldivler, Hindistan'ın güneybatısında."
+    },
+    {
+      "soru": "Hawaii hangi okyanusta?",
+      "secenekler": [
+        "Pasifik",
+        "Atlas",
+        "Hint",
+        "Güney"
+      ],
+      "dogru": 0,
+      "konum": [
+        20.8,
+        -156.3
+      ],
+      "etiket": "Hawaii",
+      "aciklama": "Cevap Pasifik! Hawaii, Pasifik'in ortasındaki volkanik adalar."
+    },
+    {
+      "soru": "Kanarya Adaları hangi okyanusta?",
+      "secenekler": [
+        "Akdeniz",
+        "Hint",
+        "Atlas",
+        "Pasifik"
+      ],
+      "dogru": 2,
+      "konum": [
+        28.3,
+        -15.8
+      ],
+      "etiket": "Kanarya Adaları",
+      "aciklama": "Cevap Atlas Okyanusu! İspanya'ya bağlı ama Afrika kıyısına çok yakın."
+    },
+    {
+      "soru": "Ve son soru: Girit hangi denizde?",
+      "secenekler": [
+        "Karadeniz",
+        "Akdeniz",
+        "Kızıldeniz",
+        "Marmara"
+      ],
+      "dogru": 1,
+      "konum": [
+        35.2,
+        24.9
+      ],
+      "etiket": "Girit",
+      "aciklama": "Cevap Akdeniz! Girit, Yunanistan'ın en büyük adası."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Maldivler Hangi Okyanusta? 🏝️ Kaçını Bilirsin? #shorts",
+    "aciklama": "Maldivler, Hawaii, Kanarya Adaları ve Girit.",
+    "etiketler": [
+      "quiz",
+      "okyanus",
+      "tatil",
+      "dünya",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

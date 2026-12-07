@@ -1,0 +1,91 @@
+{
+  "id": "yapilar-hangi-sehirde-quiz",
+  "tur": "quiz",
+  "ust_etiket": "BU YAPI HANGİ ŞEHİRDE?",
+  "baslik": {
+    "ust": "BU YAPILAR",
+    "ana": "HANGİ",
+    "vurgu": "ŞEHİRDE"
+  },
+  "kanca": "Dünyanın en ünlü yapıları. Hangisinin nerede olduğunu biliyor musun?",
+  "ogeler": [
+    {
+      "soru": "Kolezyum hangi şehirde?",
+      "secenekler": [
+        "Atina",
+        "Roma",
+        "Milano",
+        "İstanbul"
+      ],
+      "dogru": 1,
+      "konum": [
+        41.89,
+        12.49
+      ],
+      "etiket": "Roma – İtalya",
+      "aciklama": "Cevap Roma! Yaklaşık iki bin yıllık bu arena, binlerce seyirci alıyordu."
+    },
+    {
+      "soru": "Big Ben hangi şehirde?",
+      "secenekler": [
+        "Londra",
+        "Dublin",
+        "Edinburg",
+        "Paris"
+      ],
+      "dogru": 0,
+      "konum": [
+        51.5,
+        -0.12
+      ],
+      "etiket": "Londra – İngiltere",
+      "aciklama": "Cevap Londra! Aslında Big Ben, kulenin içindeki büyük çanın adı."
+    },
+    {
+      "soru": "Özgürlük Heykeli hangi şehirde?",
+      "secenekler": [
+        "Washington",
+        "Paris",
+        "Chicago",
+        "New York"
+      ],
+      "dogru": 3,
+      "konum": [
+        40.69,
+        -74.04
+      ],
+      "etiket": "New York – ABD",
+      "aciklama": "Cevap New York! İlginç olan, heykel Fransa'nın bir hediyesiydi."
+    },
+    {
+      "soru": "Ve son soru: Sagrada Familia hangi şehirde?",
+      "secenekler": [
+        "Madrid",
+        "Lizbon",
+        "Barselona",
+        "Sevilla"
+      ],
+      "dogru": 2,
+      "konum": [
+        41.4,
+        2.17
+      ],
+      "etiket": "Barselona – İspanya",
+      "aciklama": "Cevap Barselona! Yapımı yüz kırk yılı aşkın süredir devam ediyor."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Ünlü Yapılar Hangi Şehirde? 🏛️ Kaçını Bilirsin? #shorts",
+    "aciklama": "Kolezyum, Big Ben, Özgürlük Heykeli ve Sagrada Familia.",
+    "etiketler": [
+      "quiz",
+      "seyahat",
+      "dünya",
+      "tarih",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

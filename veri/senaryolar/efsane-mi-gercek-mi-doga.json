@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-doga",
+  "tur": "efsane",
+  "harita": "otomatik",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "YILDIRIM AYNI YERE",
+    "ana": "İKİ KEZ",
+    "vurgu": "DÜŞER?"
+  },
+  "kanca": "Yıldırım aynı yere iki kez düşer mi? Çoğu kişi yanlış biliyor.",
+  "ogeler": [
+    {
+      "iddia": "Yıldırım aynı yere asla iki kez düşmez.",
+      "karar": "efsane",
+      "konum": [
+        40.748,
+        -73.986
+      ],
+      "etiket": "Empire State – New York",
+      "aciklama": "Efsane! New York'taki Empire State Binası'na her yıl ortalama yirmi kez yıldırım düşüyor."
+    },
+    {
+      "iddia": "Everest Dağı her yıl biraz daha yükseliyor.",
+      "karar": "gercek",
+      "konum": [
+        27.988,
+        86.925
+      ],
+      "etiket": "Everest – Nepal",
+      "aciklama": "Gerçek! Hindistan levhası Asya'ya doğru itmeye devam ettiği için Everest her yıl birkaç milimetre yükseliyor."
+    },
+    {
+      "iddia": "Ekvatorun bir tarafında lavabodaki su ters yöne döner.",
+      "karar": "efsane",
+      "konum": [
+        -0.18,
+        -78.47
+      ],
+      "etiket": "Ekvator çizgisi – Ekvador",
+      "aciklama": "Efsane! Dünya'nın dönüşünün etkisi bir lavabo için çok küçük. Suyun yönünü lavabonun şekli ve suyun nasıl döküldüğü belirliyor."
+    }
+  ],
+  "kapanis": "Kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Yıldırım Aynı Yere İki Kez Düşer mi? ⚡ Efsane mi Gerçek mi #shorts",
+    "aciklama": "Yıldırım, Everest ve ekvator hakkında 3 iddia.",
+    "etiketler": [
+      "doğa",
+      "efsanemigerçekmi",
+      "bilim",
+      "ilginçbilgiler",
+      "shorts"
+    ]
+  }
+}

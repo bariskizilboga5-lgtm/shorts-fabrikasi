@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-yemekler",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "ÇİKOLATANIN EVİ",
+    "ana": "İSVİÇRE",
+    "vurgu": "Mİ?"
+  },
+  "kanca": "Çikolatanın anavatanı gerçekten İsviçre mi?",
+  "ogeler": [
+    {
+      "iddia": "Çikolatanın anavatanı İsviçre'dir.",
+      "karar": "efsane",
+      "konum": [
+        17.0,
+        -92.0
+      ],
+      "etiket": "Mezoamerika – Meksika",
+      "aciklama": "Efsane! Kakao ilk olarak binlerce yıl önce bugünkü Meksika ve Orta Amerika'da kullanıldı. İsviçre çok sonra ünlendi."
+    },
+    {
+      "iddia": "Domatesin anavatanı İtalya'dır.",
+      "karar": "efsane",
+      "konum": [
+        -13.5,
+        -72.0
+      ],
+      "etiket": "And Dağları – Güney Amerika",
+      "aciklama": "Efsane! Domates Güney Amerika'dan geliyor. İtalya'ya ancak on altıncı yüzyılda ulaştı."
+    },
+    {
+      "iddia": "Patates Avrupa'ya Amerika kıtasından geldi.",
+      "karar": "gercek",
+      "konum": [
+        -15.8,
+        -69.4
+      ],
+      "etiket": "Titikaka Gölü – Peru / Bolivya",
+      "aciklama": "Gerçek! Patates ilk olarak And Dağları'nda yetiştirildi ve Avrupa'ya on altıncı yüzyılda geldi."
+    }
+  ],
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Çikolata Aslında İsviçre'nin mi? 🍫 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Çikolata, domates ve patatesin gerçek anavatanları.",
+    "etiketler": [
+      "yemek",
+      "efsanemigerçekmi",
+      "çikolata",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

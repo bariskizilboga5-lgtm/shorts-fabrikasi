@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-futbol",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "BİR MAÇTA FUTBOLCU",
+    "ana": "KAÇ KM",
+    "vurgu": "KOŞAR?"
+  },
+  "kanca": "Bir futbolcu doksan dakikada gerçekte ne kadar koşar?",
+  "ogeler": [
+    {
+      "iddia": "Futbolcular bir maçta ortalama iki üç kilometre koşar.",
+      "karar": "efsane",
+      "konum": [
+        51.556,
+        -0.28
+      ],
+      "etiket": "Wembley – Londra",
+      "aciklama": "Efsane! Kaleci dışındaki oyuncular bir maçta genelde on ila on iki kilometre koşuyor."
+    },
+    {
+      "iddia": "Brezilya bütün Dünya Kupalarına katılan tek ülkedir.",
+      "karar": "gercek",
+      "konum": [
+        -22.91,
+        -43.23
+      ],
+      "etiket": "Rio de Janeiro – Brezilya",
+      "aciklama": "Gerçek! Brezilya, ilk turnuvadan bu yana hiçbir Dünya Kupası'nı kaçırmayan tek milli takım."
+    },
+    {
+      "iddia": "Modern futbolun kuralları İngiltere'de yazıldı.",
+      "karar": "gercek",
+      "konum": [
+        51.51,
+        -0.12
+      ],
+      "etiket": "Londra – İngiltere",
+      "aciklama": "Gerçek! İlk resmi kurallar on dokuzuncu yüzyılda Londra'da kurulan İngiltere Futbol Federasyonu tarafından yazıldı."
+    }
+  ],
+  "kapanis": "Hangisini biliyordun? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Futbolcular Bir Maçta Kaç KM Koşar? ⚽ Efsane mi Gerçek mi #shorts",
+    "aciklama": "Koşu mesafesi, Brezilya ve futbolun kuralları.",
+    "etiketler": [
+      "futbol",
+      "efsanemigerçekmi",
+      "bilgi",
+      "spor",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

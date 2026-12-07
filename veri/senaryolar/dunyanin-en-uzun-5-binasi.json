@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-uzun-5-binasi",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN UZUN 5 BİNASI",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN UZUN",
+    "vurgu": "5 BİNASI"
+  },
+  "kanca": "Dünyanın en uzun beş binası. Birincisi, ikincisinden yaklaşık yüz elli metre daha uzun.",
+  "ogeler": [
+    {
+      "ad": "Ping An Finans Merkezi",
+      "yer": "Şenzen – Çin",
+      "konum": [
+        22.537,
+        114.05
+      ],
+      "deger": 599,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Çin'in Şenzen şehrindeki Ping An Finans Merkezi var. Beş yüz doksan dokuz metre."
+    },
+    {
+      "ad": "Abraj Al-Bait Saat Kulesi",
+      "yer": "Mekke – Suudi Arabistan",
+      "konum": [
+        21.419,
+        39.826
+      ],
+      "deger": 601,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Mekke'deki saat kulesi. Altı yüz bir metre. Dünyanın en büyük saat kadranlarından birine sahip."
+    },
+    {
+      "ad": "Şanghay Kulesi",
+      "yer": "Şanghay – Çin",
+      "konum": [
+        31.236,
+        121.501
+      ],
+      "deger": 632,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Şanghay Kulesi. Altı yüz otuz iki metre. Kendi etrafında kıvrılan şekliyle rüzgârı yumuşatıyor."
+    },
+    {
+      "ad": "Merdeka 118",
+      "yer": "Kuala Lumpur – Malezya",
+      "konum": [
+        3.141,
+        101.7
+      ],
+      "deger": 679,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "İkinci sırada Malezya'daki Merdeka yüz on sekiz. Yaklaşık altı yüz yetmiş dokuz metre. Dünyanın en yeni dev gökdelenlerinden biri."
+    },
+    {
+      "ad": "Burj Halife",
+      "yer": "Dubai – BAE",
+      "konum": [
+        25.197,
+        55.274
+      ],
+      "deger": 828,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Dubai'deki Burj Halife! Tam sekiz yüz yirmi sekiz metre. Tepesinde güneş, aşağıdakilerden birkaç dakika daha geç batıyor."
+    }
+  ],
+  "kapanis": "Sence hangisinin tepesine çıkmak en korkutucu olurdu? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Uzun 5 Binası 🏙️ Birincisi 828 Metre! #shorts",
+    "aciklama": "Burj Halife, Merdeka 118, Şanghay Kulesi ve dahası.",
+    "etiketler": [
+      "gökdelen",
+      "burjhalife",
+      "dünya",
+      "rekor",
+      "bilgi",
+      "shorts"
+    ]
+  }
+}

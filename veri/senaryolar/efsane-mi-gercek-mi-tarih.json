@@ -1,0 +1,57 @@
+{
+  "id": "efsane-mi-gercek-mi-tarih",
+  "tur": "efsane",
+  "harita": "otomatik",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "PİRAMİTLERİ",
+    "ana": "KİM",
+    "vurgu": "YAPTI?"
+  },
+  "kanca": "Piramitleri gerçekten köleler mi yaptı? Okulda öğrendiğin yanlış olabilir.",
+  "ogeler": [
+    {
+      "iddia": "Mısır piramitlerini köleler inşa etti.",
+      "karar": "efsane",
+      "konum": [
+        29.98,
+        31.13
+      ],
+      "etiket": "Gize – Mısır",
+      "aciklama": "Efsane! Arkeologlar piramitlerin yakınında işçi köyleri buldu. Piramitleri çoğunlukla karnı doyurulan ve ücret alan işçiler yaptı."
+    },
+    {
+      "iddia": "Napolyon çok kısa boyluydu.",
+      "karar": "efsane",
+      "konum": [
+        41.92,
+        8.74
+      ],
+      "etiket": "Ajaccio – Korsika",
+      "aciklama": "Efsane! Napolyon yaklaşık bir metre altmış dokuz santimdi, yani döneminin ortalamasıydı. Karışıklık, Fransız ve İngiliz ölçü birimlerinin farklı olmasından çıktı."
+    },
+    {
+      "iddia": "Vikingler savaşta boynuzlu miğfer takardı.",
+      "karar": "efsane",
+      "konum": [
+        60.39,
+        5.32
+      ],
+      "etiket": "Bergen – Norveç",
+      "aciklama": "Efsane! Vikinglere ait boynuzlu bir savaş miğferi hiç bulunmadı. Bu görüntü on dokuzuncu yüzyıldaki opera kostümlerinden geliyor."
+    }
+  ],
+  "kapanis": "Bunlardan hangisine inanıyordun? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Piramitleri Köleler mi Yaptı? 🏛️ Efsane mi Gerçek mi #shorts",
+    "aciklama": "Piramitler, Napolyon ve Vikingler hakkında 3 iddia.",
+    "etiketler": [
+      "tarih",
+      "efsanemigerçekmi",
+      "piramit",
+      "napolyon",
+      "bilgi",
+      "shorts"
+    ]
+  }
+}

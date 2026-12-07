@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-hayvanlar",
+  "tur": "efsane",
+  "harita": "otomatik",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "DEVELER HÖRGÜÇTE",
+    "ana": "SU MU",
+    "vurgu": "SAKLAR?"
+  },
+  "kanca": "Develer hörgüçlerinde gerçekten su mu saklıyor?",
+  "ogeler": [
+    {
+      "iddia": "Develer hörgüçlerinde su depolar.",
+      "karar": "efsane",
+      "konum": [
+        24.0,
+        45.0
+      ],
+      "etiket": "Arap Yarımadası",
+      "aciklama": "Efsane! Hörgüçte su değil yağ var. Deve bu yağı, yiyecek bulamadığında enerji olarak kullanıyor."
+    },
+    {
+      "iddia": "Japon balıklarının hafızası sadece üç saniyedir.",
+      "karar": "efsane",
+      "konum": [
+        30.3,
+        120.2
+      ],
+      "etiket": "Japon balığının anavatanı – Çin",
+      "aciklama": "Efsane! Deneyler, Japon balıklarının bir şeyi aylarca hatırlayabildiğini gösteriyor. Hatta eğitilebiliyorlar."
+    },
+    {
+      "iddia": "Ahtapotların üç kalbi vardır.",
+      "karar": "gercek",
+      "konum": [
+        38.0,
+        15.5
+      ],
+      "etiket": "Akdeniz",
+      "aciklama": "Gerçek! İki kalp kanı solungaçlara, üçüncüsü tüm vücuda pompalıyor. Kanları da mavi."
+    }
+  ],
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Develer Hörgüçte Su mu Saklar? 🐪 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Japon balığı, deve ve ahtapot hakkında 3 iddia.",
+    "etiketler": [
+      "hayvanlar",
+      "efsanemigerçekmi",
+      "bilgi",
+      "ilginçbilgiler",
+      "shorts"
+    ]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "stadyumlar-quiz",
+  "tur": "quiz",
+  "ust_etiket": "BU STADYUM HANGİ ŞEHİRDE?",
+  "baslik": {
+    "ust": "CAMP NOU, MARACANA",
+    "ana": "HANGİ",
+    "vurgu": "ŞEHİRDE"
+  },
+  "kanca": "Dünyanın en ünlü futbol stadyumları hangi şehirlerde?",
+  "ogeler": [
+    {
+      "soru": "Camp Nou hangi şehirde?",
+      "secenekler": [
+        "Madrid",
+        "Barselona",
+        "Valensiya",
+        "Sevilla"
+      ],
+      "dogru": 1,
+      "konum": [
+        41.38,
+        2.12
+      ],
+      "etiket": "Barselona – İspanya",
+      "aciklama": "Cevap Barselona! Avrupa'nın en büyük stadyumlarından biri."
+    },
+    {
+      "soru": "Maracanã hangi şehirde?",
+      "secenekler": [
+        "São Paulo",
+        "Buenos Aires",
+        "Rio de Janeiro",
+        "Brasilia"
+      ],
+      "dogru": 2,
+      "konum": [
+        -22.91,
+        -43.23
+      ],
+      "etiket": "Rio de Janeiro – Brezilya",
+      "aciklama": "Cevap Rio de Janeiro! İki Dünya Kupası finaline ev sahipliği yaptı."
+    },
+    {
+      "soru": "Santiago Bernabéu hangi şehirde?",
+      "secenekler": [
+        "Madrid",
+        "Lizbon",
+        "Barselona",
+        "Bilbao"
+      ],
+      "dogru": 0,
+      "konum": [
+        40.45,
+        -3.69
+      ],
+      "etiket": "Madrid – İspanya",
+      "aciklama": "Cevap Madrid! Real Madrid'in efsanevi stadyumu."
+    },
+    {
+      "soru": "Ve son soru: Old Trafford hangi şehirde?",
+      "secenekler": [
+        "Liverpool",
+        "Londra",
+        "Birmingham",
+        "Manchester"
+      ],
+      "dogru": 3,
+      "konum": [
+        53.46,
+        -2.29
+      ],
+      "etiket": "Manchester – İngiltere",
+      "aciklama": "Cevap Manchester! Manchester United'ın evi, lakabı rüyalar tiyatrosu."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Tuttuğun takımı yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Stadyumlar Hangi Şehirde? ⚽ Kaçını Bilirsin? #shorts",
+    "aciklama": "Camp Nou, Maracanã, Bernabéu ve Old Trafford.",
+    "etiketler": [
+      "futbol",
+      "stadyum",
+      "quiz",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

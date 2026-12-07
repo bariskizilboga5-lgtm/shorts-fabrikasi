@@ -1,0 +1,90 @@
+{
+  "id": "tehlikeli-hayvanlar-quiz",
+  "tur": "quiz",
+  "ust_etiket": "BU HAYVANLAR NEREDE YAŞAR?",
+  "baslik": {
+    "ust": "KOMODO EJDERİ",
+    "ana": "NEREDE",
+    "vurgu": "YAŞAR?"
+  },
+  "kanca": "Dünyanın en ilginç ve tehlikeli hayvanları nerede yaşıyor?",
+  "ogeler": [
+    {
+      "soru": "Komodo ejderi doğal olarak hangi ülkede yaşar?",
+      "secenekler": [
+        "Filipinler",
+        "Endonezya",
+        "Hindistan",
+        "Avustralya"
+      ],
+      "dogru": 1,
+      "konum": [
+        -8.55,
+        119.49
+      ],
+      "etiket": "Komodo Adası – Endonezya",
+      "aciklama": "Cevap Endonezya! Dünyanın en büyük kertenkelesi, sadece birkaç adada yaşıyor."
+    },
+    {
+      "soru": "Kara mamba hangi kıtada yaşar?",
+      "secenekler": [
+        "Asya",
+        "Güney Amerika",
+        "Afrika",
+        "Avustralya"
+      ],
+      "dogru": 2,
+      "konum": [
+        -1.3,
+        36.8
+      ],
+      "etiket": "Doğu Afrika",
+      "aciklama": "Cevap Afrika! Adı derisinden değil, ağzının içindeki siyah renkten geliyor."
+    },
+    {
+      "soru": "Ornitorenk doğal olarak hangi ülkede yaşar?",
+      "secenekler": [
+        "Avustralya",
+        "Brezilya",
+        "Endonezya",
+        "Madagaskar"
+      ],
+      "dogru": 0,
+      "konum": [
+        -42.0,
+        147.0
+      ],
+      "etiket": "Tazmanya – Avustralya",
+      "aciklama": "Cevap Avustralya! Yumurtlayan bu memelinin erkekleri zehirli bir mahmuza sahip."
+    },
+    {
+      "soru": "Ve son soru: Jaguarlar hangi kıtada yaşar?",
+      "secenekler": [
+        "Afrika",
+        "Asya",
+        "Avustralya",
+        "Güney Amerika"
+      ],
+      "dogru": 3,
+      "konum": [
+        -17.0,
+        -57.0
+      ],
+      "etiket": "Pantanal – Brezilya",
+      "aciklama": "Cevap Güney Amerika! Jaguarlar Amerika kıtasının en büyük kedileri."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Tehlikeli Hayvanlar Nerede Yaşar? 🐊 Kaçını Bilirsin? #shorts",
+    "aciklama": "Komodo ejderi, kara mamba, ornitorenk ve jaguar.",
+    "etiketler": [
+      "hayvanlar",
+      "quiz",
+      "doğa",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

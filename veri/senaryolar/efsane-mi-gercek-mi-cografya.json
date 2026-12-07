@@ -1,0 +1,57 @@
+{
+  "id": "efsane-mi-gercek-mi-cografya",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "RUSYA İLE ABD",
+    "ana": "ARASI",
+    "vurgu": "4 KM?"
+  },
+  "kanca": "Rusya ile ABD arasında sadece dört kilometre mi var?",
+  "ogeler": [
+    {
+      "iddia": "Rusya ile ABD arasında sadece birkaç kilometre var.",
+      "karar": "gercek",
+      "konum": [
+        65.78,
+        -169.0
+      ],
+      "etiket": "Diomede Adaları – Bering Boğazı",
+      "aciklama": "Gerçek! Bering Boğazı'ndaki iki Diomede adasından biri Rusya'nın, diğeri ABD'nin. Aralarında yaklaşık dört kilometre var."
+    },
+    {
+      "iddia": "Sahra Çölü her zaman çöldü.",
+      "karar": "efsane",
+      "konum": [
+        23.0,
+        13.0
+      ],
+      "etiket": "Sahra Çölü",
+      "aciklama": "Efsane! Bilim insanlarına göre birkaç bin yıl önce Sahra yeşildi. Göller, otlaklar ve hipopotamlar vardı."
+    },
+    {
+      "iddia": "Avustralya, Ay'dan daha geniştir.",
+      "karar": "gercek",
+      "konum": [
+        -25.0,
+        134.0
+      ],
+      "etiket": "Avustralya",
+      "aciklama": "Gerçek! Avustralya doğudan batıya yaklaşık dört bin kilometre. Ay'ın çapı ise yaklaşık üç bin beş yüz kilometre."
+    }
+  ],
+  "kapanis": "Hangisi seni en çok şaşırttı? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Rusya ile ABD Arası Sadece 4 KM mi? 🤯 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Bering Boğazı, Sahra ve Avustralya hakkında 3 iddia.",
+    "etiketler": [
+      "coğrafya",
+      "efsanemigerçekmi",
+      "rusya",
+      "abd",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

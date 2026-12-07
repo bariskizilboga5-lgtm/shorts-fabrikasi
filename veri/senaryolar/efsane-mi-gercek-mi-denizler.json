@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-denizler",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "ÖLÜ DENİZ'DE",
+    "ana": "HİÇ CANLI",
+    "vurgu": "YOK MU?"
+  },
+  "kanca": "Lut Gölü'nde, yani Ölü Deniz'de gerçekten hiç canlı yok mu?",
+  "ogeler": [
+    {
+      "iddia": "Ölü Deniz'de hiçbir canlı yaşamaz.",
+      "karar": "efsane",
+      "konum": [
+        31.5,
+        35.5
+      ],
+      "etiket": "Lut Gölü – Ürdün / İsrail",
+      "aciklama": "Efsane! Balık ve bitki yaşayamıyor ama aşırı tuza dayanıklı mikroskobik canlılar orada yaşıyor."
+    },
+    {
+      "iddia": "Dünya'nın en derin noktası Mariana Çukuru'ndadır.",
+      "karar": "gercek",
+      "konum": [
+        11.35,
+        142.2
+      ],
+      "etiket": "Mariana Çukuru – Pasifik",
+      "aciklama": "Gerçek! En derin noktası yaklaşık on bir kilometre. Everest oraya konsa, zirvesi suyun altında kalırdı."
+    },
+    {
+      "iddia": "Okyanus tabanının neredeyse tamamı ayrıntılı haritalandı.",
+      "karar": "efsane",
+      "konum": [
+        0.0,
+        -150.0
+      ],
+      "etiket": "Pasifik Okyanusu",
+      "aciklama": "Efsane! Okyanus tabanının büyük kısmı hâlâ ayrıntılı olarak haritalanmadı. Ay'ın yüzeyini bazı açılardan daha iyi tanıyoruz."
+    }
+  ],
+  "kapanis": "Kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Ölü Deniz'de Hiç Canlı Yok mu? 🌊 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Ölü Deniz, Mariana Çukuru ve okyanus tabanı hakkında 3 iddia.",
+    "etiketler": [
+      "okyanus",
+      "efsanemigerçekmi",
+      "bilim",
+      "ilginçbilgiler",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

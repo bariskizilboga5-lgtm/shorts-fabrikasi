@@ -1,0 +1,90 @@
+{
+  "id": "para-birimleri-quiz",
+  "tur": "quiz",
+  "ust_etiket": "PARA BİRİMİ TESTİ",
+  "baslik": {
+    "ust": "YEN, RUPİ, REAL...",
+    "ana": "HANGİ",
+    "vurgu": "ÜLKE?"
+  },
+  "kanca": "Bu para birimleri hangi ülkenin? Dördünü de bilen çok az.",
+  "ogeler": [
+    {
+      "soru": "Yen hangi ülkenin para birimi?",
+      "secenekler": [
+        "Çin",
+        "Güney Kore",
+        "Japonya",
+        "Tayland"
+      ],
+      "dogru": 2,
+      "konum": [
+        35.68,
+        139.69
+      ],
+      "etiket": "Japonya",
+      "aciklama": "Cevap Japonya! Çin'in para birimi ise yuan."
+    },
+    {
+      "soru": "Rupi hangi ülkenin para birimi?",
+      "secenekler": [
+        "Hindistan",
+        "Endonezya",
+        "Mısır",
+        "İran"
+      ],
+      "dogru": 0,
+      "konum": [
+        28.61,
+        77.21
+      ],
+      "etiket": "Hindistan",
+      "aciklama": "Cevap Hindistan! Rupi adı farklı biçimlerde birkaç Asya ülkesinde de kullanılıyor."
+    },
+    {
+      "soru": "Real hangi ülkenin para birimi?",
+      "secenekler": [
+        "İspanya",
+        "Portekiz",
+        "Meksika",
+        "Brezilya"
+      ],
+      "dogru": 3,
+      "konum": [
+        -15.79,
+        -47.88
+      ],
+      "etiket": "Brezilya",
+      "aciklama": "Cevap Brezilya! Real, Portekizcede kraliyet anlamına geliyor."
+    },
+    {
+      "soru": "Ve son soru: Sterlin hangi ülkenin para birimi?",
+      "secenekler": [
+        "İrlanda",
+        "Birleşik Krallık",
+        "Avustralya",
+        "Kanada"
+      ],
+      "dogru": 1,
+      "konum": [
+        51.51,
+        -0.13
+      ],
+      "etiket": "Birleşik Krallık",
+      "aciklama": "Cevap Birleşik Krallık! Sterlin, bugün hâlâ kullanılan en eski para birimlerinden biri."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Para Birimleri Hangi Ülkenin? 💰 Kaçını Bilirsin? #shorts",
+    "aciklama": "Yen, rupi, real ve sterlin.",
+    "etiketler": [
+      "quiz",
+      "para",
+      "dünya",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

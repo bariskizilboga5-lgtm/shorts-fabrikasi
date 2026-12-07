@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-hayvanlar-3",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "KÖPEKBALIKLARI",
+    "ana": "AĞAÇTAN",
+    "vurgu": "ESKİ?"
+  },
+  "kanca": "Köpekbalıkları gerçekten ağaçlardan daha mı eski?",
+  "ogeler": [
+    {
+      "iddia": "Köpekbalıkları, ağaçlardan daha önce ortaya çıktı.",
+      "karar": "gercek",
+      "konum": [
+        -18.3,
+        147.7
+      ],
+      "etiket": "Büyük Set Resifi – Avustralya",
+      "aciklama": "Gerçek! İlk köpekbalıkları yaklaşık dört yüz elli milyon yıl önce yaşıyordu. Bilinen ilk ağaçlar ise yaklaşık üç yüz seksen beş milyon yıl önce çıktı."
+    },
+    {
+      "iddia": "Kutup ayılarının derisi beyazdır.",
+      "karar": "efsane",
+      "konum": [
+        78.2,
+        15.6
+      ],
+      "etiket": "Svalbard – Norveç",
+      "aciklama": "Efsane! Kutup ayılarının derisi siyah. Tüyleri ise şeffaf, ışığı dağıttığı için beyaz görünüyor."
+    },
+    {
+      "iddia": "Flamingolar pembe doğar.",
+      "karar": "efsane",
+      "konum": [
+        -0.36,
+        36.09
+      ],
+      "etiket": "Nakuru Gölü – Kenya",
+      "aciklama": "Efsane! Yavrular gri ya da beyaz doğuyor. Pembe renk, yedikleri karides ve alglerdeki boyalardan geliyor."
+    }
+  ],
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Köpekbalıkları Ağaçlardan Eski mi? 🦈 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Köpekbalığı, kutup ayısı ve flamingo hakkında 3 iddia.",
+    "etiketler": [
+      "hayvanlar",
+      "efsanemigerçekmi",
+      "köpekbalığı",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

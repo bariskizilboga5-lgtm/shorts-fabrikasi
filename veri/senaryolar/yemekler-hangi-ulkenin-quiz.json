@@ -1,0 +1,91 @@
+{
+  "id": "yemekler-hangi-ulkenin-quiz",
+  "tur": "quiz",
+  "ust_etiket": "BU YEMEK HANGİ ÜLKENİN?",
+  "baslik": {
+    "ust": "SUŞİ, TACO, PAELLA",
+    "ana": "HANGİ",
+    "vurgu": "ÜLKE?"
+  },
+  "kanca": "Bu ünlü yemekler hangi ülkenin? Dördünü bilen gerçek bir gurme.",
+  "ogeler": [
+    {
+      "soru": "Suşi hangi ülkenin yemeği?",
+      "secenekler": [
+        "Çin",
+        "Japonya",
+        "Kore",
+        "Tayland"
+      ],
+      "dogru": 1,
+      "konum": [
+        35.68,
+        139.69
+      ],
+      "etiket": "Japonya",
+      "aciklama": "Cevap Japonya! Suşinin kökeni, pirinçle balık saklama yöntemine dayanıyor."
+    },
+    {
+      "soru": "Taco hangi ülkenin yemeği?",
+      "secenekler": [
+        "İspanya",
+        "Arjantin",
+        "Meksika",
+        "Küba"
+      ],
+      "dogru": 2,
+      "konum": [
+        19.43,
+        -99.13
+      ],
+      "etiket": "Meksika",
+      "aciklama": "Cevap Meksika! Mısır ekmeği tortilla ile yapılıyor."
+    },
+    {
+      "soru": "Paella hangi ülkenin yemeği?",
+      "secenekler": [
+        "İspanya",
+        "İtalya",
+        "Portekiz",
+        "Fransa"
+      ],
+      "dogru": 0,
+      "konum": [
+        39.47,
+        -0.38
+      ],
+      "etiket": "Valensiya – İspanya",
+      "aciklama": "Cevap İspanya! Paella, Valensiya bölgesinden çıkma bir pilav."
+    },
+    {
+      "soru": "Ve son soru: Pizza Margherita hangi şehirde doğdu?",
+      "secenekler": [
+        "Roma",
+        "Milano",
+        "Venedik",
+        "Napoli"
+      ],
+      "dogru": 3,
+      "konum": [
+        40.85,
+        14.27
+      ],
+      "etiket": "Napoli – İtalya",
+      "aciklama": "Cevap Napoli! Pizzanın memleketi olarak bilinen şehir."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? En sevdiğin yemeği yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Yemekler Hangi Ülkenin? 🍣 Kaçını Bilirsin? #shorts",
+    "aciklama": "Suşi, taco, paella ve pizza.",
+    "etiketler": [
+      "yemek",
+      "quiz",
+      "dünya",
+      "mutfak",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

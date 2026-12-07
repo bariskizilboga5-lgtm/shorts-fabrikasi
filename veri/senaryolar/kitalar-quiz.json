@@ -1,0 +1,91 @@
+{
+  "id": "kitalar-quiz",
+  "tur": "quiz",
+  "ust_etiket": "HANGİ KITADA?",
+  "baslik": {
+    "ust": "GRÖNLAND",
+    "ana": "HANGİ",
+    "vurgu": "KITADA?"
+  },
+  "kanca": "Bu yerler hangi kıtada? Birincisi neredeyse herkesi şaşırtıyor.",
+  "ogeler": [
+    {
+      "soru": "Grönland coğrafi olarak hangi kıtada?",
+      "secenekler": [
+        "Avrupa",
+        "Kuzey Amerika",
+        "Asya",
+        "Antarktika"
+      ],
+      "dogru": 1,
+      "konum": [
+        72.0,
+        -40.0
+      ],
+      "etiket": "Grönland",
+      "aciklama": "Cevap Kuzey Amerika! Danimarka'ya bağlı olsa da coğrafi olarak Kuzey Amerika'da."
+    },
+    {
+      "soru": "Madagaskar hangi kıtaya bağlı?",
+      "secenekler": [
+        "Asya",
+        "Okyanusya",
+        "Afrika",
+        "Güney Amerika"
+      ],
+      "dogru": 2,
+      "konum": [
+        -19.0,
+        46.8
+      ],
+      "etiket": "Madagaskar",
+      "aciklama": "Cevap Afrika! Madagaskar, Afrika'nın doğu kıyısının açıklarında."
+    },
+    {
+      "soru": "Yeni Zelanda hangi kıtada sayılır?",
+      "secenekler": [
+        "Asya",
+        "Okyanusya",
+        "Güney Amerika",
+        "Antarktika"
+      ],
+      "dogru": 1,
+      "konum": [
+        -41.0,
+        174.0
+      ],
+      "etiket": "Yeni Zelanda",
+      "aciklama": "Cevap Okyanusya! Avustralya ile birlikte bu kıtada yer alıyor."
+    },
+    {
+      "soru": "Ve son soru: Kazakistan'ın büyük kısmı hangi kıtada?",
+      "secenekler": [
+        "Avrupa",
+        "Asya",
+        "Afrika",
+        "İkisi de değil"
+      ],
+      "dogru": 1,
+      "konum": [
+        48.0,
+        67.0
+      ],
+      "etiket": "Kazakistan",
+      "aciklama": "Cevap Asya! Ama küçük bir kısmı Avrupa'da kalıyor."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
+  "yayin": {
+    "baslik": "Grönland Hangi Kıtada? 🌍 Çoğu Kişi Yanlış Biliyor #shorts",
+    "aciklama": "Grönland, Madagaskar, Yeni Zelanda ve Kazakistan.",
+    "etiketler": [
+      "quiz",
+      "kıta",
+      "dünya",
+      "coğrafya",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

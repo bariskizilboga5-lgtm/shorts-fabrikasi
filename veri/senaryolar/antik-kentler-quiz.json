@@ -1,0 +1,90 @@
+{
+  "id": "antik-kentler-quiz",
+  "tur": "quiz",
+  "ust_etiket": "BU ANTİK KENT HANGİ ÜLKEDE?",
+  "baslik": {
+    "ust": "POMPEİ, KARTACA...",
+    "ana": "HANGİ",
+    "vurgu": "ÜLKE?"
+  },
+  "kanca": "Bu ünlü antik kentler bugün hangi ülkelerde?",
+  "ogeler": [
+    {
+      "soru": "Pompei antik kenti hangi ülkede?",
+      "secenekler": [
+        "Yunanistan",
+        "İtalya",
+        "Türkiye",
+        "İspanya"
+      ],
+      "dogru": 1,
+      "konum": [
+        40.75,
+        14.49
+      ],
+      "etiket": "Pompei – İtalya",
+      "aciklama": "Cevap İtalya! Vezüv Yanardağı'nın küllerinin altında kalan kent."
+    },
+    {
+      "soru": "Chichén Itzá hangi ülkede?",
+      "secenekler": [
+        "Peru",
+        "Guatemala",
+        "Meksika",
+        "Kolombiya"
+      ],
+      "dogru": 2,
+      "konum": [
+        20.68,
+        -88.57
+      ],
+      "etiket": "Chichén Itzá – Meksika",
+      "aciklama": "Cevap Meksika! Maya uygarlığının en ünlü kentlerinden biri."
+    },
+    {
+      "soru": "Persepolis hangi ülkede?",
+      "secenekler": [
+        "İran",
+        "Irak",
+        "Suriye",
+        "Mısır"
+      ],
+      "dogru": 0,
+      "konum": [
+        29.93,
+        52.89
+      ],
+      "etiket": "Persepolis – İran",
+      "aciklama": "Cevap İran! Pers İmparatorluğu'nun görkemli başkenti."
+    },
+    {
+      "soru": "Ve son soru: Kartaca antik kenti hangi ülkede?",
+      "secenekler": [
+        "Libya",
+        "Cezayir",
+        "Fas",
+        "Tunus"
+      ],
+      "dogru": 3,
+      "konum": [
+        36.85,
+        10.32
+      ],
+      "etiket": "Kartaca – Tunus",
+      "aciklama": "Cevap Tunus! Roma'nın büyük rakibi Kartaca, bugünkü başkent Tunus'un hemen yanında."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Antik Kentler Hangi Ülkede? 🏛️ Kaçını Bilirsin? #shorts",
+    "aciklama": "Pompei, Chichén Itzá, Persepolis ve Kartaca.",
+    "etiketler": [
+      "tarih",
+      "antikkent",
+      "quiz",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

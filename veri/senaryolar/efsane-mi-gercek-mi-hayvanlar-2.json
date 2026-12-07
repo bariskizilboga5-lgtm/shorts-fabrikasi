@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-hayvanlar-2",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "DEVE KUŞU KORKUNCA",
+    "ana": "BAŞINI",
+    "vurgu": "GÖMER?"
+  },
+  "kanca": "Deve kuşu korkunca gerçekten başını kuma mı gömer?",
+  "ogeler": [
+    {
+      "iddia": "Deve kuşları korkunca başlarını kuma gömer.",
+      "karar": "efsane",
+      "konum": [
+        -2.3,
+        34.8
+      ],
+      "etiket": "Serengeti – Tanzanya",
+      "aciklama": "Efsane! Deve kuşları tehlikede kaçar ya da yere yatar. Yumurtalarını çevirmek için başlarını yuvaya eğmeleri bu efsaneyi doğurmuş."
+    },
+    {
+      "iddia": "Yarasalar kördür.",
+      "karar": "efsane",
+      "konum": [
+        29.69,
+        -98.35
+      ],
+      "etiket": "Bracken Mağarası – Teksas",
+      "aciklama": "Efsane! Bütün yarasalar görebilir. Birçoğu karanlıkta yolunu bulmak için ayrıca ses dalgalarını kullanıyor."
+    },
+    {
+      "iddia": "Yetişkin filler zıplayamaz.",
+      "karar": "gercek",
+      "konum": [
+        -2.65,
+        37.26
+      ],
+      "etiket": "Amboseli – Kenya",
+      "aciklama": "Gerçek! Yetişkin bir filin dört ayağını aynı anda yerden kesmesi mümkün değil. Ama hızlı yürüyerek saatte yirmi kilometreyi geçebiliyorlar."
+    }
+  ],
+  "kapanis": "Hangisine inanıyordun? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Deve Kuşu Başını Kuma Gömer mi? 🐦 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Deve kuşu, yarasa ve fil hakkında 3 iddia.",
+    "etiketler": [
+      "hayvanlar",
+      "efsanemigerçekmi",
+      "bilgi",
+      "ilginçbilgiler",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

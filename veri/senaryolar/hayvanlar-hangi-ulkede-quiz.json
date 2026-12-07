@@ -1,0 +1,90 @@
+{
+  "id": "hayvanlar-hangi-ulkede-quiz",
+  "tur": "quiz",
+  "harita": "otomatik",
+  "ust_etiket": "BU HAYVANLAR NEREDE YAŞAR?",
+  "baslik": {
+    "ust": "KANGURU, PANDA, KİVİ",
+    "ana": "NEREDE",
+    "vurgu": "YAŞAR?"
+  },
+  "kanca": "Bu dört hayvan doğal olarak hangi ülkede yaşıyor?",
+  "ogeler": [
+    {
+      "soru": "Kanguru hangi ülkenin simgesidir?",
+      "secenekler": [
+        "Yeni Zelanda",
+        "Güney Afrika",
+        "Avustralya",
+        "Brezilya"
+      ],
+      "dogru": 2,
+      "konum": [
+        -25.0,
+        134.0
+      ],
+      "etiket": "Avustralya",
+      "aciklama": "Cevap Avustralya! Kanguru, ülkenin armasında bile yer alıyor."
+    },
+    {
+      "soru": "Dev pandalar doğal olarak hangi ülkede yaşar?",
+      "secenekler": [
+        "Çin",
+        "Japonya",
+        "Hindistan",
+        "Tayland"
+      ],
+      "dogru": 0,
+      "konum": [
+        30.6,
+        103.0
+      ],
+      "etiket": "Siçuan – Çin",
+      "aciklama": "Cevap Çin! Dev pandalar Çin'in dağlık bambu ormanlarında yaşıyor."
+    },
+    {
+      "soru": "Lemurlar doğal olarak nerede yaşar?",
+      "secenekler": [
+        "Kenya",
+        "Madagaskar",
+        "Endonezya",
+        "Peru"
+      ],
+      "dogru": 1,
+      "konum": [
+        -19.0,
+        46.8
+      ],
+      "etiket": "Madagaskar",
+      "aciklama": "Cevap Madagaskar! Lemurlar doğal olarak sadece bu adada ve çevresinde yaşıyor."
+    },
+    {
+      "soru": "Ve son soru: Kivi kuşu hangi ülkede yaşar?",
+      "secenekler": [
+        "Avustralya",
+        "Şili",
+        "İzlanda",
+        "Yeni Zelanda"
+      ],
+      "dogru": 3,
+      "konum": [
+        -41.0,
+        174.0
+      ],
+      "etiket": "Yeni Zelanda",
+      "aciklama": "Cevap Yeni Zelanda! Uçamayan kivi kuşu ülkenin simgesi."
+    }
+  ],
+  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "yayin": {
+    "baslik": "Bu Hayvanlar Hangi Ülkede Yaşar? 🦘 Kaçını Bilirsin? #shorts",
+    "aciklama": "Kanguru, panda, lemur ve kivi kuşu.",
+    "etiketler": [
+      "hayvanlar",
+      "quiz",
+      "dünya",
+      "bilgiyarışması",
+      "shorts"
+    ]
+  }
+}

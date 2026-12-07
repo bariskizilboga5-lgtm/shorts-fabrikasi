@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-kucuk-5-ulkesi",
+  "tur": "siralama",
+  "ust_etiket": "DÜNYANIN EN KÜÇÜK 5 ÜLKESİ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN KÜÇÜK",
+    "vurgu": "5 ÜLKESİ"
+  },
+  "kanca": "Birinci sıradaki ülke, birçok köyden bile daha küçük.",
+  "ogeler": [
+    {
+      "ad": "San Marino",
+      "yer": "Avrupa",
+      "konum": [
+        43.94,
+        12.46
+      ],
+      "deger": 61000,
+      "birim": "dönüm",
+      "zirve": false,
+      "anlatim": "Beşinci sırada San Marino var. Yaklaşık altmış bir kilometrekare. Dünyanın en eski cumhuriyetlerinden biri."
+    },
+    {
+      "ad": "Tuvalu",
+      "yer": "Pasifik Okyanusu",
+      "konum": [
+        -8.52,
+        179.2
+      ],
+      "deger": 26000,
+      "birim": "dönüm",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Pasifik'teki Tuvalu. Yaklaşık yirmi altı kilometrekare. Ülkenin en yüksek noktası sadece birkaç metre."
+    },
+    {
+      "ad": "Nauru",
+      "yer": "Pasifik Okyanusu",
+      "konum": [
+        -0.53,
+        166.93
+      ],
+      "deger": 21000,
+      "birim": "dönüm",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Nauru. Yaklaşık yirmi bir kilometrekare. Resmi bir başkenti bile yok."
+    },
+    {
+      "ad": "Monako",
+      "yer": "Avrupa",
+      "konum": [
+        43.74,
+        7.42
+      ],
+      "deger": 2020,
+      "birim": "dönüm",
+      "zirve": false,
+      "anlatim": "İkinci sırada Monako. Sadece iki kilometrekare. Dünyanın en yoğun nüfuslu ülkelerinden biri."
+    },
+    {
+      "ad": "Vatikan",
+      "yer": "Roma – İtalya",
+      "konum": [
+        41.9,
+        12.45
+      ],
+      "deger": 440,
+      "birim": "dönüm",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Vatikan! Yaklaşık yarım kilometrekare, yani dört yüz kırk dönüm. Roma şehrinin içinde bir ülke."
+    }
+  ],
+  "kapanis": "Sence bu ülkelerde yaşamak nasıl olurdu? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Küçük 5 Ülkesi 🗺️ Birincisi Bir Köyden Küçük! #shorts",
+    "aciklama": "Vatikan, Monako, Nauru, Tuvalu ve San Marino.",
+    "etiketler": [
+      "ülkeler",
+      "vatikan",
+      "dünya",
+      "coğrafya",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-buyuk-5-golu",
+  "tur": "siralama",
+  "ust_etiket": "DÜNYANIN EN BÜYÜK 5 GÖLÜ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN BÜYÜK",
+    "vurgu": "5 GÖLÜ"
+  },
+  "kanca": "Dünyanın en büyük gölü, bir denizden bile büyük.",
+  "ogeler": [
+    {
+      "ad": "Michigan Gölü",
+      "yer": "ABD",
+      "konum": [
+        44.0,
+        -87.0
+      ],
+      "deger": 58000,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Michigan Gölü var. Yaklaşık elli sekiz bin kilometrekare. Tamamen ABD sınırları içinde."
+    },
+    {
+      "ad": "Huron Gölü",
+      "yer": "ABD – Kanada",
+      "konum": [
+        44.8,
+        -82.4
+      ],
+      "deger": 59600,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Huron Gölü. Yaklaşık elli dokuz bin altı yüz kilometrekare. İçinde dünyanın en büyük göl adası var."
+    },
+    {
+      "ad": "Victoria Gölü",
+      "yer": "Uganda – Kenya – Tanzanya",
+      "konum": [
+        -1.0,
+        33.0
+      ],
+      "deger": 68870,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Afrika'daki Victoria Gölü. Yaklaşık altmış sekiz bin sekiz yüz kilometrekare. Nil Nehri'nin kaynaklarından biri."
+    },
+    {
+      "ad": "Superior Gölü",
+      "yer": "ABD – Kanada",
+      "konum": [
+        47.7,
+        -87.5
+      ],
+      "deger": 82100,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "İkinci sırada Superior Gölü. Yaklaşık seksen iki bin kilometrekare. Dünyanın en büyük tatlı su gölü."
+    },
+    {
+      "ad": "Hazar Denizi",
+      "yer": "Asya – Avrupa",
+      "konum": [
+        42.0,
+        51.0
+      ],
+      "deger": 371000,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Hazar Denizi! Adı deniz ama aslında bir göl. Yaklaşık üç yüz yetmiş bir bin kilometrekare."
+    }
+  ],
+  "kapanis": "Bu göllerden hangisini görmek isterdin? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Büyük 5 Gölü 🌊 Birincisi Aslında Deniz Değil! #shorts",
+    "aciklama": "Hazar, Superior, Victoria, Huron ve Michigan.",
+    "etiketler": [
+      "göl",
+      "dünya",
+      "coğrafya",
+      "hazardenizi",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

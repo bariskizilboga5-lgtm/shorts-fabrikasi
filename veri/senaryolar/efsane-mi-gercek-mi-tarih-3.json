@@ -1,0 +1,56 @@
+{
+  "id": "efsane-mi-gercek-mi-tarih-3",
+  "tur": "efsane",
+  "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
+  "baslik": {
+    "ust": "KLEOPATRA ASLINDA",
+    "ana": "MISIRLI",
+    "vurgu": "DEĞİL?"
+  },
+  "kanca": "Kleopatra aslında Mısırlı değil miydi?",
+  "ogeler": [
+    {
+      "iddia": "Kleopatra etnik olarak Mısırlıydı.",
+      "karar": "efsane",
+      "konum": [
+        31.2,
+        29.92
+      ],
+      "etiket": "İskenderiye – Mısır",
+      "aciklama": "Efsane! Kleopatra, Makedon kökenli Ptolemaios hanedanındandı. Ailesinde Mısır dilini öğrenen ilk hükümdar oydu."
+    },
+    {
+      "iddia": "Kleopatra, Büyük Piramit'in yapımından çok Ay'a inişe yakın bir zamanda yaşadı.",
+      "karar": "gercek",
+      "konum": [
+        29.98,
+        31.13
+      ],
+      "etiket": "Gize – Mısır",
+      "aciklama": "Gerçek! Büyük Piramit, Kleopatra'dan yaklaşık iki bin beş yüz yıl önce yapıldı. Kleopatra ile Ay'a iniş arasında ise yaklaşık iki bin yıl var."
+    },
+    {
+      "iddia": "Büyük İskender hiçbir büyük meydan savaşını kaybetmedi.",
+      "karar": "gercek",
+      "konum": [
+        36.36,
+        43.25
+      ],
+      "etiket": "Gaugamela – Irak",
+      "aciklama": "Gerçek! Tarihçilere göre İskender, yönettiği büyük meydan savaşlarının hiçbirini kaybetmedi."
+    }
+  ],
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",
+  "yayin": {
+    "baslik": "Kleopatra Aslında Mısırlı Değil miydi? 👑 Efsane mi Gerçek mi #shorts",
+    "aciklama": "Kleopatra, piramitler ve Büyük İskender hakkında 3 iddia.",
+    "etiketler": [
+      "tarih",
+      "kleopatra",
+      "efsanemigerçekmi",
+      "bilgi",
+      "shorts"
+    ]
+  },
+  "harita": "otomatik"
+}

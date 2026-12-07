@@ -3,23 +3,55 @@
   "tur": "efsane",
   "harita": "otomatik",
   "ust_etiket": "EFSANE Mİ, GERÇEK Mİ?",
-  "baslik": {"ust": "EFSANE Mİ,", "ana": "GERÇEK Mİ?", "vurgu": "3 İDDİA"},
-  "kanca": "Herkesin doğru sandığı üç bilgi. Hangisi gerçek, hangisi efsane?",
+  "baslik": {
+    "ust": "ÇİN SEDDİ UZAYDAN",
+    "ana": "GÖRÜNÜR",
+    "vurgu": "MÜ?"
+  },
+  "kanca": "Çin Seddi gerçekten uzaydan görünür mü? Herkes evet diyor.",
   "ogeler": [
-    {"iddia": "Çin Seddi uzaydan çıplak gözle görülebilir.", "karar": "efsane",
-     "konum": [40.43, 116.57], "etiket": "Çin Seddi – Pekin",
-     "aciklama": "Efsane! Sur çok uzun ama oldukça dar ve rengi çevresine benziyor. Astronotlar onu çıplak gözle seçemediklerini söylüyor."},
-    {"iddia": "Sahra, dünyanın en büyük çölüdür.", "karar": "efsane",
-     "konum": [23.0, 13.0], "etiket": "Sahra Çölü",
-     "aciklama": "Efsane! Çöl, sıcak değil az yağış alan yer demek. En büyük çöl Antarktika. Sahra ise en büyük sıcak çöl."},
-    {"iddia": "Amazon Nehri'nin üzerinde hiç köprü yoktur.", "karar": "gercek",
-     "konum": [-3.1, -60.0], "etiket": "Amazon Nehri – Brezilya",
-     "aciklama": "Gerçek! Amazon, dünyanın en büyük nehirlerinden biri ama üzerinden geçen tek bir köprü bile yok. İnsanlar karşıya teknelerle geçiyor."}
+    {
+      "iddia": "Çin Seddi uzaydan çıplak gözle görülebilir.",
+      "karar": "efsane",
+      "konum": [
+        40.43,
+        116.57
+      ],
+      "etiket": "Çin Seddi – Pekin",
+      "aciklama": "Efsane! Sur çok uzun ama oldukça dar ve rengi çevresine benziyor. Astronotlar onu çıplak gözle seçemediklerini söylüyor."
+    },
+    {
+      "iddia": "Sahra, dünyanın en büyük çölüdür.",
+      "karar": "efsane",
+      "konum": [
+        23.0,
+        13.0
+      ],
+      "etiket": "Sahra Çölü",
+      "aciklama": "Efsane! Çöl, sıcak değil az yağış alan yer demek. En büyük çöl Antarktika. Sahra ise en büyük sıcak çöl."
+    },
+    {
+      "iddia": "Amazon Nehri'nin üzerinde hiç köprü yoktur.",
+      "karar": "gercek",
+      "konum": [
+        -3.1,
+        -60.0
+      ],
+      "etiket": "Amazon Nehri – Brezilya",
+      "aciklama": "Gerçek! Amazon, dünyanın en büyük nehirlerinden biri ama üzerinden geçen tek bir köprü bile yok. İnsanlar karşıya teknelerle geçiyor."
+    }
   ],
   "kapanis": "Kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",
   "yayin": {
     "baslik": "Çin Seddi Uzaydan Görünür mü? 🤔 Efsane mi Gerçek mi #shorts",
     "aciklama": "Çin Seddi, Sahra ve Amazon hakkında herkesin bildiği 3 iddia.",
-    "etiketler": ["efsanemigerçekmi", "dünya", "çinseddi", "bilgi", "ilginçbilgiler", "shorts"]
+    "etiketler": [
+      "efsanemigerçekmi",
+      "dünya",
+      "çinseddi",
+      "bilgi",
+      "ilginçbilgiler",
+      "shorts"
+    ]
   }
 }
