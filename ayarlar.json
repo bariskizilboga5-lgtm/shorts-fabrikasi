@@ -3,8 +3,7 @@
   "muzik_seviyesi": 0.22,
   "uretim_saatleri": [
     "09:00",
-    "15:00",
-    "20:00"
+    "19:00"
   ],
   "stok_azalinca_claude_ile_uret": true,
   "stok_esigi": 3,
@@ -23,5 +22,6 @@
   "render_gl": "angle",
   "render_paralel": "50%",
   "tarayici_yolu": "",
-  "claude_tur_basina_adet": 2
+  "claude_tur_basina_adet": 2,
+  "youtube_aralik_saat": 3
 }

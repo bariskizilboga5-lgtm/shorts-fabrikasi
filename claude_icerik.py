@@ -62,7 +62,8 @@ Baslik vurgu alanı "4 SORU" olsun.""",
     "efsane": """EFSANE Mİ GERÇEK Mİ videosu: 3 iddia. En az biri gerçek, en az biri efsane olsun.
 iddia: halk arasında yaygın, kısa bir cümle (en fazla 14 kelime). konum: iddianın geçtiği yer.
 aciklama: "Efsane!" veya "Gerçek!" ile başlasın, 16-28 kelime, doğrusunu açıkla.
-Baslik: ust "EFSANE Mİ,", ana "GERÇEK Mİ?", vurgu "3 İDDİA".""",
+İlk iddia en şaşırtıcı olanı olsun; giriş başlığı bu iddiayı soru olarak sorsun
+(ör. ust "ÇİN SEDDİ UZAYDAN", ana "GÖRÜNÜR", vurgu "MÜ?"). "EFSANE Mİ, GERÇEK Mİ?" gibi genel başlık kullanma.""",
 }
 
 TALIMAT = """Türkçe bir YouTube Shorts / TikTok / Reels kanalı için {adet} adet video senaryosu yaz.
@@ -78,8 +79,9 @@ Genel kurallar:
 - konum koordinatları doğru olsun (dağlar için zirve koordinatı).
 - id: kısa, Türkçe karaktersiz, tireli ve benzersiz.
 - ust_etiket: ekranın üstünde duracak kısa BÜYÜK HARF başlık (ör. "TÜRKİYE'NİN EN YÜKSEK 5 DAĞI").
-- baslik: giriş ekranındaki üç satır (ust küçük, ana büyük, vurgu en büyük ve renkli), hepsi BÜYÜK HARF, kısa.
-- kanca: ilk 3 saniyede izleyiciyi durduracak 1-2 cümle.
+- baslik: giriş ekranındaki üç satır, hepsi BÜYÜK HARF. Ekrana sığması için: ust en fazla 20 karakter,
+  ana en fazla 9 karakter, vurgu en fazla 7 karakter. İzleyiciyi ilk saniyede durduracak bir soru ya da iddia olsun.
+- kanca: ilk 2 saniyede izleyiciyi durduracak tek kısa cümle (en fazla 12 kelime).
 - kapanis: kısa harekete geçirici cümle (yorum yaz / takip et).
 - yayin.baslik: emoji ve #shorts içeren merak uyandıran YouTube başlığı (en fazla 90 karakter).
 - yayin.etiketler: 5-7 adet, # olmadan, küçük harf.

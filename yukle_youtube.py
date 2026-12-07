@@ -47,7 +47,7 @@ def servis():
     return build("youtube", "v3", credentials=kimlik)
 
 
-def yukle(video: Path) -> str:
+def yukle(video: Path, yayin_zamani: str | None = None) -> str:
     bilgi = json.loads(video.with_suffix(".json").read_text(encoding="utf-8"))
     govde = {
         "snippet": {
@@ -60,6 +60,10 @@ def yukle(video: Path) -> str:
         "status": {"privacyStatus": AYAR.get("youtube_gizlilik", "public"),
                    "selfDeclaredMadeForKids": False},
     }
+    if yayin_zamani:
+        # planlı yayın: video gizli yüklenir, belirtilen saatte otomatik herkese açılır
+        govde["status"]["privacyStatus"] = "private"
+        govde["status"]["publishAt"] = yayin_zamani
     istek = servis().videos().insert(part="snippet,status", body=govde,
                                      media_body=MediaFileUpload(str(video), resumable=True))
     yanit = None
@@ -71,5 +75,12 @@ def yukle(video: Path) -> str:
 
 
 if __name__ == "__main__":
-    for yol in sys.argv[1:]:
-        yukle(Path(yol))
+    from datetime import datetime, timedelta, timezone
+    aralik = float(AYAR.get("youtube_aralik_saat", 3))
+    simdi = datetime.now(timezone.utc)
+    for i, yol in enumerate(sorted(sys.argv[1:])):
+        zaman = None
+        if i > 0:
+            zaman = (simdi + timedelta(hours=aralik * i)).strftime("%Y-%m-%dT%H:%M:%SZ")
+            print(f"  ⏰ {Path(yol).name} {zaman} (UTC) için planlandı")
+        yukle(Path(yol), zaman)

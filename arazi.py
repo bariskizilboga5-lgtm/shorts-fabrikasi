@@ -167,6 +167,13 @@ def otomatik_bolge(konumlar: list[tuple[float, float]], azami_px: int = 4096) ->
     # çok genişse tüm dünya
     if lon1 - lon0 > 200:
         lon0, lon1 = -180.0, 180.0
+    # dikey video: harita çok basık kalmasın, yüksekliği genişliğin en az %70'i olsun
+    for _ in range(40):
+        g = _x(lon1, 2) - _x(lon0, 2)
+        y = _y(lat0, 2) - _y(lat1, 2)
+        if y >= 0.7 * g or (lat0 <= -75 and lat1 >= 80):
+            break
+        lat0, lat1 = max(-75.0, lat0 - 2), min(80.0, lat1 + 2)
     z = 2
     for aday in range(2, 11):
         genislik = (_x(lon1, aday) - _x(lon0, aday)) * 256

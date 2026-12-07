@@ -99,7 +99,8 @@ class Cizelge:
         # geniş haritalarda dağlar görünsün diye abartmayı büyüt (en yüksek dağ ~3 birim)
         self.abartma = max(ABARTMA, min(250.0, 3.0 / (8000 * self.birim_m)))
         self.genel = {"x": 0.0, "y": 0.0, "h": 0.0}
-        self.genel.update(mesafe=max(95.0, meta["sahne_h"] * 1.25), egim=52, yon=-12)
+        # genel görünüm: haritanın kenarları kadrajda görünmesin
+        self.genel.update(mesafe=min(95.0, max(30.0, meta["sahne_h"] * 1.0)), egim=52, yon=-12)
 
     # yardımcılar
     def nokta(self, lat, lon, zirve_km=0.0) -> dict:
@@ -135,7 +136,7 @@ class Cizelge:
         sure = self.soyle(self.s["kanca"], t0 + 0.7, vurgular=vurgu_kelimeleri(b["ana"], b["vurgu"]))
         bit = max(t0 + 3.2, t0 + 0.7 + sure + 0.5)
         g = dict(self.genel)
-        self.kam(t0, {**g, "mesafe": 120, "egim": 68, "yon": -25})
+        self.kam(t0, {**g, "mesafe": g["mesafe"] * 1.2, "egim": 68, "yon": -25})
         self.kam(bit, g)
         self.sahneler.append({"tur": "baslik", "bas": kare(t0), "bit": kare(bit), **b})
         self.t = bit
@@ -179,7 +180,7 @@ class Cizelge:
             s0 = self.t
             self.efekt(s0, "whoosh_asagi" if i else "whoosh", 0.8)
             g = dict(self.genel)
-            self.kam(s0 + 1.0, {**g, "mesafe": 105, "yon": -12 + i * 6})
+            self.kam(s0 + 1.0, {**g, "mesafe": g["mesafe"] * 1.08, "yon": -12 + i * 6})
             soru_bas = s0 + 0.5
             sure = self.soyle(o["soru"], soru_bas, altyazi=False)
             secenek_bas = soru_bas + sure + 0.15
@@ -191,7 +192,7 @@ class Cizelge:
             self.efekt(sayac + 0.1, "yukselis", 0.6)
             cevap = sayac + 3.0
             self.efekt(cevap, "zil", 1.0)
-            self.kam(cevap, {**g, "mesafe": 100, "yon": -6 + i * 6})
+            self.kam(cevap, {**g, "mesafe": g["mesafe"] * 1.03, "yon": -6 + i * 6})
             p = self.nokta(*o["konum"])
             yakin = {**p, "mesafe": 16, "egim": 42, "yon": -20 + i * 15}
             self.efekt(cevap + 0.2, "whoosh", 0.6)
@@ -247,8 +248,8 @@ class Cizelge:
         bit = s0 + 0.5 + sure + 1.3
         self.efekt(s0 + 0.6, "pop", 0.8)
         g = dict(self.genel)
-        self.kam(s0 + 1.5, {**g, "mesafe": 100, "egim": 58})
-        self.kam(bit, {**g, "mesafe": 108, "egim": 62, "yon": 8})
+        self.kam(s0 + 1.5, {**g, "mesafe": g["mesafe"] * 1.05, "egim": 58})
+        self.kam(bit, {**g, "mesafe": g["mesafe"] * 1.12, "egim": 62, "yon": 8})
         self.sahneler.append({"tur": "kapanis", "bas": kare(s0), "bit": kare(bit), "metin": self.s["kapanis"]})
         self.t = bit
 
@@ -315,7 +316,7 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
     props_yol = is_klasoru / "props.json"
     props_yol.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
 
-    cikti_klasoru = cikti_klasoru or KOK / "cikti" / date.today().isoformat()
+    cikti_klasoru = (cikti_klasoru or KOK / "cikti" / date.today().isoformat()).resolve()
     cikti_klasoru.mkdir(parents=True, exist_ok=True)
     hedef = cikti_klasoru / f"{vid}.mp4"
     if os.environ.get("SADECE_PROPS"):
@@ -349,9 +350,20 @@ def uretildi_isaretle(vid: str) -> None:
 
 
 def bekleyen_senaryolar() -> list[Path]:
+    """Üretilmemiş senaryolar; arka arkaya aynı format gelmesin diye formatlar dönüşümlü sıralanır."""
     u = uretilenler()
-    return [y for y in sorted((KOK / "veri" / "senaryolar").glob("*.json"))
-            if json.loads(y.read_text(encoding="utf-8"))["id"] not in u]
+    gruplar: dict[str, list[Path]] = {}
+    for y in sorted((KOK / "veri" / "senaryolar").glob("*.json")):
+        s = json.loads(y.read_text(encoding="utf-8"))
+        if s["id"] not in u:
+            gruplar.setdefault(s["tur"], []).append(y)
+    sira = [t for t in ("siralama", "quiz", "efsane") if t in gruplar] + [t for t in gruplar if t not in ("siralama", "quiz", "efsane")]
+    sonuc = []
+    while any(gruplar.values()):
+        for t in sira:
+            if gruplar[t]:
+                sonuc.append(gruplar[t].pop(0))
+    return sonuc
 
 
 def main():
