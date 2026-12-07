@@ -1,0 +1,27 @@
+{
+  "konusma_hizi": 1.08,
+  "muzik_seviyesi": 0.22,
+  "uretim_saatleri": [
+    "09:00",
+    "19:00"
+  ],
+  "stok_azalinca_claude_ile_uret": true,
+  "stok_esigi": 3,
+  "youtube_otomatik_yukle": false,
+  "youtube_gizlilik": "public",
+  "ses_motorlari": [
+    "google",
+    "edge",
+    "espeak"
+  ],
+  "google_tts_api_anahtari": "",
+  "google_ses": "tr-TR-Chirp3-HD-Charon",
+  "edge_ses": "tr-TR-AhmetNeural",
+  "vurgu_rengi": "#FFC233",
+  "ikincil_renk": "#7C3AED",
+  "render_gl": "angle",
+  "render_paralel": "50%",
+  "tarayici_yolu": "",
+  "claude_tur_basina_adet": 2,
+  "youtube_aralik_saat": 3
+}
