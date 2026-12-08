@@ -20,6 +20,8 @@ jobs:
       YOUTUBE_HAZIR: ${{ secrets.YT_REFRESH_TOKEN != '' }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main   # kuyrukta bekleyen çalışmalar da en güncel "üretilenler" listesini görsün
 
       - uses: actions/setup-python@v5
         with:
@@ -87,4 +89,5 @@ jobs:
           git config user.email "shorts-bot@users.noreply.github.com"
           git add veri/uretilenler.json veri/senaryolar
           git commit -m "Video üretildi" || true
+          git pull --rebase -X theirs origin main || true
           git push
