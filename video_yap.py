@@ -285,6 +285,10 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
     meta = arazi.hazirla(bolge, arazi_klasoru)
     for ad in ("doku.jpg", "dem.bin"):
         shutil.copy(arazi_klasoru / ad, is_klasoru / ad)
+    # açılış/kapanış için 3D dünya küresi dokusu
+    shutil.copy(arazi.kure_dokusu(KOK / "onbellek" / "kure"), is_klasoru / "kure.jpg")
+    bbox = bolge["bbox"] if isinstance(bolge, dict) else arazi.BOLGELER[bolge]["bbox"]
+    kure_merkez = {"lat": (bbox[1] + bbox[3]) / 2, "lon": (bbox[0] + bbox[2]) / 2}
 
     print("  - seslendirme ve zaman çizelgesi")
     c = Cizelge(s, arazi_klasoru, meta)
@@ -302,6 +306,7 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
     konusmalar = [] if os.environ.get("SESSIZ_DEMO") else c.konusmalar
     ses_tasarimi.miksle(toplam, konusmalar, c.efektler, muzik, is_klasoru / "ses.wav",
                         tohum=abs(hash(vid)) % 1000, ruh="epik" if s["tur"] == "siralama" else "gizem",
+                        drop_sn=c.sahneler[1]["bas"] / FPS if len(c.sahneler) > 1 else 3.0,
                         muzik_seviye=float(AYAR.get("muzik_seviyesi", 0.22)))
 
     props = {
@@ -311,7 +316,7 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
         "arazi": {"meshW": meta["mesh_w"], "meshH": meta["mesh_h"], "sahneW": meta["sahne_w"],
                   "sahneH": meta["sahne_h"], "olcek": c.birim_m * c.abartma},
         "kamera": c.kamera, "sahneler": c.sahneler, "altyazilar": c.altyazilar,
-        "pinler": c.pinler, "sarsintilar": c.sarsintilar,
+        "pinler": c.pinler, "sarsintilar": c.sarsintilar, "kure": kure_merkez,
     }
     props_yol = is_klasoru / "props.json"
     props_yol.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
