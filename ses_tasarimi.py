@@ -208,6 +208,80 @@ def ortam(sure: float, tohum: int = 0, ruh: str = "gizem") -> np.ndarray:
     return _stereo(x)
 
 
+def modern_beat(sure: float, tohum: int = 0, ruh: str = "gizem", drop_sn: float = 3.0, bpm: float = 100) -> np.ndarray:
+    """Modern, ritimli arka plan müziği: pad akorları + sub bas + kick/clap/hi-hat.
+    drop_sn'den önce sadece filtreli pad ve hafif hi-hat (gerilim), sonra tam beat."""
+    r = random.Random(tohum)
+    n = int(sure * SR)
+    t = np.arange(n) / SR
+    adim = 60 / bpm / 4  # 16'lık nota
+    akorlar = {
+        "gizem": [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 66]],
+        "epik":  [[50, 57, 62, 65], [46, 53, 58, 62], [48, 55, 60, 64], [45, 52, 57, 61]],
+    }.get(ruh, [[57, 60, 64, 67], [53, 57, 60, 64], [48, 52, 55, 59], [55, 59, 62, 66]])
+    olcu = adim * 16
+    pad = np.zeros(n)
+    bas = np.zeros(n)
+    for i in range(int(sure / olcu) + 1):
+        akor = akorlar[i % len(akorlar)]
+        b0 = int(i * olcu * SR)
+        b1 = min(n, int((i + 1) * olcu * SR))
+        if b0 >= n:
+            break
+        tt = np.arange(b1 - b0) / SR
+        zarf = np.minimum(1, tt / 0.08) * np.minimum(1, (tt[::-1]) / 0.15)
+        for nota in akor:
+            f = 440 * 2 ** ((nota - 69) / 12)
+            for d in (-0.08, 0.08):
+                ff = f * 2 ** (d / 12)
+                pad[b0:b1] += signal.sawtooth(2 * np.pi * ff * tt + r.random() * 6) * 0.12 * zarf
+        kok = 440 * 2 ** ((akor[0] - 12 - 69) / 12)
+        bas[b0:b1] += np.tanh(np.sin(2 * np.pi * kok * tt) * 1.8) * zarf
+    pad = _alcak(pad, 2200)
+    # davullar
+    kick = np.zeros(n); clap = np.zeros(n); hat = np.zeros(n)
+    tk = _t(0.45)
+    k1 = np.sin(2 * np.pi * np.cumsum(45 + 110 * np.exp(-tk * 28)) / SR) * np.exp(-tk * 7)
+    k1 = np.tanh(k1 * 2.2)
+    tc = _t(0.25)
+    c1 = _bant(np.random.randn(len(tc)), 900, 4500) * (np.exp(-tc * 22) + 0.4 * np.exp(-np.maximum(0, tc - 0.012) * 30) * (tc > 0.012))
+    th = _t(0.06)
+    h1 = _yuksek(np.random.randn(len(th)), 7000) * np.exp(-th * 90)
+    ho = _yuksek(np.random.randn(len(_t(0.22))), 6500) * np.exp(-_t(0.22) * 14)
+    def koy(iz, ses, sn, kaz=1.0):
+        b = int(sn * SR)
+        if b >= n:
+            return
+        e = min(n, b + len(ses))
+        iz[b:e] += ses[:e - b] * kaz
+    adimlar = int(sure / adim)
+    for k in range(adimlar):
+        sn = k * adim
+        p16 = k % 16
+        sonra = sn >= drop_sn
+        if sonra and p16 in (0, 6, 8, 11):
+            koy(kick, k1, sn, 1.0 if p16 in (0, 8) else 0.7)
+        if sonra and p16 in (4, 12):
+            koy(clap, c1, sn, 0.9)
+        if p16 % 2 == 0 and (sonra or p16 % 4 == 0):
+            koy(hat, h1, sn, 0.55 if p16 % 4 == 0 else 0.35)
+        if sonra and p16 == 14 and (k // 16) % 2 == 1:
+            koy(hat, ho, sn, 0.4)
+    # sidechain: kick vurunca pad ve bas kısılır (modern "pompalama" etkisi)
+    zarf_k = np.convolve(np.abs(kick), np.ones(int(0.01 * SR)) / int(0.01 * SR), mode="same")
+    duck = 1 - 0.6 * np.clip(zarf_k * 3, 0, 1)
+    duck = np.convolve(duck, np.ones(int(0.03 * SR)) / int(0.03 * SR), mode="same")
+    once = t < drop_sn
+    # drop öncesi: pad alçak geçiren filtreyle boğuk, bas yok
+    pad_once = _alcak(pad, 700)
+    pad_son = np.where(once, pad_once, pad)
+    bas = np.where(once, 0, bas)
+    x = _norm(pad_son, 0.35) * duck + _norm(bas, 0.45) * duck + _norm(kick, 0.9) * 0.9 + _norm(clap, 0.5) * 0.55 + _norm(hat, 0.3) * 0.5
+    g = min(n, int(1.0 * SR)); x[:g] *= np.linspace(0, 1, g)
+    c = min(n, int(2.0 * SR)); x[-c:] *= np.linspace(1, 0, c)
+    return _stereo(np.tanh(x * 1.1) * 0.8)
+
+
 # ----------------------------------------------------------------- dosya işlemleri
 def wav_oku(yol: Path) -> np.ndarray:
     """Herhangi bir ses dosyasını 48k stereo float olarak okur (ffmpeg ile)."""
@@ -226,7 +300,8 @@ def wav_yaz(yol: Path, x: np.ndarray) -> None:
 
 
 def miksle(sure: float, konusmalar: list[tuple[float, Path]], efektler: list[tuple[float, str, float]],
-           muzik: Path | None, hedef: Path, tohum: int = 0, ruh: str = "gizem", muzik_seviye: float = 0.22) -> None:
+           muzik: Path | None, hedef: Path, tohum: int = 0, ruh: str = "gizem", muzik_seviye: float = 0.22,
+           drop_sn: float = 3.0) -> None:
     """konusmalar: (saniye, wav); efektler: (saniye, ad, kazanç). Müzik konuşma sırasında otomatik kısılır."""
     n = int(sure * SR) + SR
     ses = np.zeros((n, 2), np.float32)
@@ -254,7 +329,7 @@ def miksle(sure: float, konusmalar: list[tuple[float, Path]], efektler: list[tup
         m[-f:] *= np.linspace(1, 0, f)[:, None]
         m = m / (np.max(np.abs(m)) or 1) * 0.6
     else:
-        m = ortam(n / SR, tohum, ruh).astype(np.float32)
+        m = modern_beat(n / SR, tohum, ruh, drop_sn).astype(np.float32)
     if len(m) < n:
         m = np.pad(m, ((0, n - len(m)), (0, 0)))
     m = m[:n]

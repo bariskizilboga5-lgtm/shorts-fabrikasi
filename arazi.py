@@ -243,6 +243,8 @@ def hazirla(bolge: str | dict, hedef: Path) -> dict:
     kx = np.minimum(np.arange(ww), np.arange(ww)[::-1]) / (ww * 0.07)
     ky = np.minimum(np.arange(hh), np.arange(hh)[::-1]) / (hh * 0.10)
     kenar = np.clip(np.minimum(kx[None, :], ky[:, None]), 0, 1) ** 1.5
+    if not ayar.get("kenar_yumusat", True):
+        kenar = np.ones_like(kenar)
     doku = doku * kenar[..., None] + np.array([10, 18, 38], np.float32) * (1 - kenar[..., None])
     doku = np.clip(doku, 0, 255).astype(np.uint8)
     Image.fromarray(doku).save(hedef / "doku.jpg", quality=92)
@@ -284,3 +286,26 @@ def konum_bul(meta: dict, hedef: Path, lat: float, lon: float, zirveye_yapis_km:
         "y": py / meta["yukseklik_px"] * meta["sahne_h"] - meta["sahne_h"] / 2,
         "yukseklik_m": max(0.0, yuk),
     }
+
+
+def kure_dokusu(hedef: Path) -> Path:
+    """Açılıştaki 3D dünya küresi için eşdikdörtgen (equirectangular) doku üretir (önbellekli)."""
+    yol = hedef / "kure.jpg"
+    if yol.exists():
+        return yol
+    gecici = hedef / "mercator"
+    ayar = {"bbox": [-180, -85, 180, 85], "zoom": 3, "mesh": [32, 32], "sinirlar": True, "kenar_yumusat": False}
+    meta = hazirla(ayar, gecici)
+    merc = np.asarray(Image.open(gecici / "doku.jpg"))
+    G, Y = 2048, 1024
+    lat = 90 - (np.arange(Y) + 0.5) * 180 / Y
+    lat = np.clip(lat, -84.9, 84.9)
+    py = np.array([_y(l, meta["zoom"]) * 256 - meta["py0"] for l in lat])
+    py = np.clip(py.round().astype(int), 0, merc.shape[0] - 1)
+    px = np.clip(((np.arange(G) + 0.5) / G * merc.shape[1]).astype(int), 0, merc.shape[1] - 1)
+    cikti = merc[py[:, None], px[None, :]]
+    # kutuplara doğru buz beyazı
+    kutup = np.clip((np.abs(lat) - 70) / 15, 0, 1)[:, None, None]
+    cikti = (cikti * (1 - kutup) + np.array([235, 240, 248]) * kutup).astype(np.uint8)
+    Image.fromarray(cikti).save(yol, quality=90)
+    return yol
