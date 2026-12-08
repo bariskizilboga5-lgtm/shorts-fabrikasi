@@ -33,4 +33,5 @@ export type VideoProps = {
   altyazilar: Altyazi[];
   pinler: Pin[];
   sarsintilar: number[];
+  kure?: {lat: number; lon: number};
 };

@@ -2,11 +2,12 @@ import {useEffect, useState} from 'react';
 import {AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrentFrame} from 'remotion';
 import * as THREE from 'three';
 import {Arazi3D, SIS_RENGI} from './Arazi';
+import {Kure} from './Kure';
 import {Altyazilar, Atmosfer, Baslik, EfsaneKarti, Flas, Kapanis, SiraKarti, SoruKarti, UstBar} from './arayuz/Katmanlar';
 import type {VideoProps} from './tipler';
 
 const useVeri = (is: string) => {
-  const [veri, setVeri] = useState<{dem: Uint16Array; doku: THREE.Texture} | null>(null);
+  const [veri, setVeri] = useState<{dem: Uint16Array; doku: THREE.Texture; kure: THREE.Texture | null} | null>(null);
   const [tutamak] = useState(() => delayRender('arazi ve fontlar yükleniyor', {timeoutInMilliseconds: 120000}));
   useEffect(() => {
     const dem = fetch(staticFile(`${is}/dem.bin`)).then((r) => r.arrayBuffer()).then((b) => new Uint16Array(b));
@@ -18,9 +19,15 @@ const useVeri = (is: string) => {
         t.minFilter = THREE.LinearMipmapLinearFilter;
         coz(t);
       }, undefined, red));
+    const kure = new Promise<THREE.Texture | null>((coz) =>
+      new THREE.TextureLoader().load(staticFile(`${is}/kure.jpg`), (t) => {
+        t.colorSpace = THREE.SRGBColorSpace;
+        t.anisotropy = 8;
+        coz(t);
+      }, undefined, () => coz(null)));
     const fontlar = Promise.all(['600', '800', '900'].map((w) => document.fonts.load(`${w} 40px Montserrat`, 'ğüşıöçİĞ')));
-    Promise.all([dem, doku, fontlar]).then(([d, t]) => {
-      setVeri({dem: d, doku: t});
+    Promise.all([dem, doku, kure, fontlar]).then(([d, t, k]) => {
+      setVeri({dem: d, doku: t, kure: k});
       continueRender(tutamak);
     });
   }, [is, tutamak]);
@@ -44,15 +51,38 @@ export const Video: React.FC<VideoProps> = (p) => {
       sy += Math.cos(y * 3.3) * a;
     }
   }
+  // açılış ve kapanışta 3D dünya küresi
+  const giris = p.sahneler.find((s) => s.tur === 'baslik');
+  const kapanis = p.sahneler.find((s) => s.tur === 'kapanis');
+  const kureVar = Boolean(veri?.kure && p.kure);
+  const girisBit = giris ? giris.bit : 0;
+  const kapanisKure = kapanis ? kapanis.bas + 18 : Infinity;
+  let kureIlerleme = -1;
+  if (kureVar && f < girisBit) kureIlerleme = f / Math.max(1, girisBit - 1);
+  if (kureVar && f >= kapanisKure) kureIlerleme = 1 - Math.min(0.75, (f - kapanisKure) / 75);
+  const kureGorunur = kureIlerleme >= 0;
+  const araziGorunur = !kureVar || (f >= girisBit - 1 && f < kapanisKure + 1);
+  // küreden haritaya dalış efekti (son 8 kare)
+  const dalis = kureVar && f < girisBit ? Math.max(0, (f - (girisBit - 8)) / 8) : 0;
   const flaslar = [
-    ...p.sahneler.filter((s) => s.tur === 'baslik').map((s) => s.bas + 4),
+    ...p.sahneler.filter((s) => s.tur === 'baslik').map((s) => (kureVar ? s.bit - 2 : s.bas + 4)),
+    ...(kureVar && kapanis ? [kapanisKure - 2] : []),
     ...p.sahneler.flatMap((s) => (s.tur === 'efsane' ? [s.kararKare] : s.tur === 'soru' ? [s.cevapKare] : [])),
   ];
 
   return (
     <AbsoluteFill style={{background: `linear-gradient(180deg, #05040c 0%, ${SIS_RENGI} 55%, #0b0a1c 100%)`}}>
       <AbsoluteFill style={{transform: `translate(${sx}px, ${sy}px) scale(1.03)`}}>
-        {veri ? <Arazi3D props={p} dem={veri.dem} doku={veri.doku} /> : null}
+        {veri && araziGorunur ? (
+          <AbsoluteFill style={{filter: 'contrast(1.08) saturate(1.15)'}}>
+            <Arazi3D props={p} dem={veri.dem} doku={veri.doku} />
+          </AbsoluteFill>
+        ) : null}
+        {veri?.kure && p.kure && kureGorunur ? (
+          <AbsoluteFill style={{transform: `scale(${1 + dalis * 0.6})`, filter: `blur(${dalis * 10}px)`}}>
+            <Kure doku={veri.kure} hedefLat={p.kure.lat} hedefLon={p.kure.lon} ilerleme={kureIlerleme} />
+          </AbsoluteFill>
+        ) : null}
         <Atmosfer />
       </AbsoluteFill>
       <AbsoluteFill style={{transform: `translate(${sx * 0.5}px, ${sy * 0.5}px)`}}>
@@ -70,6 +100,8 @@ export const Video: React.FC<VideoProps> = (p) => {
         <Altyazilar liste={p.altyazilar} vurgu={vurgu} aktif={aktif} />
       </AbsoluteFill>
       <Flas kareler={flaslar} />
+      <AbsoluteFill style={{backgroundImage: `url(${staticFile('gren.png')})`, backgroundPosition: `${(f * 137) % 512}px ${(f * 251) % 512}px`,
+        mixBlendMode: 'overlay', opacity: 0.1, pointerEvents: 'none'}} />
       <Audio src={staticFile(`${p.is}/ses.wav`)} />
     </AbsoluteFill>
   );
