@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-uzun-5-koprusu",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN UZUN 5 KÖPRÜSÜ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN UZUN",
+    "vurgu": "5 KÖPRÜSÜ"
+  },
+  "kanca": "Dünyanın en uzun köprüsünün üzerinde iki saat araba sürebilirsin. Ve ilk beşin hepsi aynı bölgede.",
+  "ogeler": [
+    {
+      "ad": "Weinan Weihe Köprüsü",
+      "yer": "Çin",
+      "konum": [
+        34.5,
+        109.5
+      ],
+      "deger": 79.7,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Çin'deki Weinan Weihe Köprüsü. Yaklaşık seksen kilometre. Üzerinden hızlı tren geçiyor."
+    },
+    {
+      "ad": "Cangde Köprüsü",
+      "yer": "Çin",
+      "konum": [
+        38.3,
+        116.8
+      ],
+      "deger": 105.8,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Cangde Köprüsü. Yaklaşık yüz altı kilometre. Pekin–Şanghay hızlı tren hattının bir parçası."
+    },
+    {
+      "ad": "Tianjin Köprüsü",
+      "yer": "Çin",
+      "konum": [
+        39.1,
+        117.2
+      ],
+      "deger": 113.7,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Tianjin Köprüsü. Yaklaşık yüz on dört kilometre."
+    },
+    {
+      "ad": "Changhua–Kaohsiung Köprüsü",
+      "yer": "Tayvan",
+      "konum": [
+        23.5,
+        120.4
+      ],
+      "deger": 157.3,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "İkinci sırada Tayvan'daki Changhua–Kaohsiung köprüsü. Yaklaşık yüz elli yedi kilometre."
+    },
+    {
+      "ad": "Danyang–Kunshan Köprüsü",
+      "yer": "Çin",
+      "konum": [
+        31.6,
+        120.3
+      ],
+      "deger": 164.8,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Danyang–Kunshan Köprüsü! Tam yüz altmış beş kilometre. İstanbul'dan neredeyse Bursa'ya kadar uzanabilirdi."
+    }
+  ],
+  "kapanis": "Bu köprülerden birinde yolculuk yapmak ister miydin? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Uzun 5 Köprüsü 🌉 Birincisi 165 KM! #shorts",
+    "aciklama": "Danyang–Kunshan, Changhua–Kaohsiung, Tianjin, Cangde ve Weinan Weihe.",
+    "etiketler": [
+      "köprü",
+      "mühendislik",
+      "rekor",
+      "dünya",
+      "bilgi",
+      "shorts"
+    ]
+  }
+}

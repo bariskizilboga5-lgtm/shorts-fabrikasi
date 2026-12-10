@@ -34,6 +34,7 @@ export const kameraHesapla = (f: number, liste: KameraKare[]): KameraKare => {
   return liste[liste.length - 1];
 };
 
-export const binlik = (n: number) => Math.round(n).toLocaleString('tr-TR');
+export const binlik = (n: number, ondalik = 0) =>
+  n.toLocaleString('tr-TR', {minimumFractionDigits: ondalik, maximumFractionDigits: ondalik});
 
 export const trBuyuk = (s: string) => s.replace(/i/g, 'İ').replace(/ı/g, 'I').toUpperCase();

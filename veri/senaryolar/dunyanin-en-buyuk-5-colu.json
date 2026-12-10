@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-buyuk-5-colu",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN BÜYÜK 5 ÇÖLÜ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN BÜYÜK",
+    "vurgu": "5 ÇÖLÜ"
+  },
+  "kanca": "Kutuplar hariç dünyanın en büyük beş çölü. Birincisi, neredeyse Amerika kadar büyük.",
+  "ogeler": [
+    {
+      "ad": "Patagonya Çölü",
+      "yer": "Arjantin",
+      "konum": [
+        -45.0,
+        -69.0
+      ],
+      "deger": 673000,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Arjantin'deki Patagonya Çölü. Yaklaşık altı yüz yetmiş üç bin kilometrekare. Sıcak değil, soğuk bir çöl."
+    },
+    {
+      "ad": "Kalahari Çölü",
+      "yer": "Botsvana – Namibya – Güney Afrika",
+      "konum": [
+        -23.0,
+        22.0
+      ],
+      "deger": 900000,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Kalahari. Yaklaşık dokuz yüz bin kilometrekare. Aslanlar ve fil sürüleri burada yaşıyor."
+    },
+    {
+      "ad": "Gobi Çölü",
+      "yer": "Moğolistan – Çin",
+      "konum": [
+        43.0,
+        105.0
+      ],
+      "deger": 1295000,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Gobi. Yaklaşık bir milyon üç yüz bin kilometrekare. Kışın sıcaklık eksi kırka kadar düşebiliyor."
+    },
+    {
+      "ad": "Arap Çölü",
+      "yer": "Arap Yarımadası",
+      "konum": [
+        22.0,
+        47.0
+      ],
+      "deger": 2330000,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "İkinci sırada Arap Çölü. Yaklaşık iki milyon üç yüz otuz bin kilometrekare. İçinde dünyanın en büyük kum denizi var."
+    },
+    {
+      "ad": "Sahra Çölü",
+      "yer": "Kuzey Afrika",
+      "konum": [
+        23.0,
+        12.0
+      ],
+      "deger": 9200000,
+      "birim": "km²",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Sahra! Yaklaşık dokuz milyon iki yüz bin kilometrekare. On bir ülkeye yayılıyor."
+    }
+  ],
+  "kapanis": "Antarktika da aslında bir çöl. Bunu biliyor muydun? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Büyük 5 Çölü 🏜️ Birincisi Neredeyse Bir Kıta! #shorts",
+    "aciklama": "Sahra, Arap, Gobi, Kalahari ve Patagonya. (Kutup çölleri hariç)",
+    "etiketler": [
+      "çöl",
+      "sahra",
+      "dünya",
+      "coğrafya",
+      "bilgi",
+      "shorts"
+    ]
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "okyanusun-en-derin-5-noktasi",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "OKYANUSUN EN DERİN 5 NOKTASI",
+  "baslik": {
+    "ust": "OKYANUSUN",
+    "ana": "EN DERİN",
+    "vurgu": "5 NOKTASI"
+  },
+  "kanca": "Everest'i okyanusun en derin noktasına koysan, tepesi hâlâ iki kilometre su altında kalır.",
+  "ogeler": [
+    {
+      "ad": "Kermadec Çukuru",
+      "yer": "Yeni Zelanda açıkları",
+      "konum": [
+        -31.9,
+        -177.4
+      ],
+      "deger": 10047,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Yeni Zelanda açıklarındaki Kermadec Çukuru. Yaklaşık on bin kırk yedi metre."
+    },
+    {
+      "ad": "Filipin Çukuru",
+      "yer": "Filipinler açıkları",
+      "konum": [
+        10.5,
+        126.6
+      ],
+      "deger": 10540,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Filipin Çukuru. Yaklaşık on bin beş yüz kırk metre."
+    },
+    {
+      "ad": "Kuril–Kamçatka Çukuru",
+      "yer": "Rusya – Japonya açıkları",
+      "konum": [
+        44.1,
+        150.6
+      ],
+      "deger": 10542,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Kuril–Kamçatka Çukuru. Yaklaşık on bin beş yüz kırk iki metre. Filipin Çukuru'nu sadece iki metreyle geçiyor."
+    },
+    {
+      "ad": "Tonga Çukuru",
+      "yer": "Güney Pasifik",
+      "konum": [
+        -23.3,
+        -174.7
+      ],
+      "deger": 10800,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "İkinci sırada Tonga Çukuru. Yaklaşık on bin sekiz yüz metre."
+    },
+    {
+      "ad": "Mariana Çukuru",
+      "yer": "Batı Pasifik",
+      "konum": [
+        11.35,
+        142.2
+      ],
+      "deger": 10935,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Mariana Çukuru! Yaklaşık on bin dokuz yüz otuz beş metre. Dipteki basınç, insanın üstüne bir fil oturması gibi... her parmak ucuna!"
+    }
+  ],
+  "kapanis": "Sence okyanusun dibinde henüz keşfedilmemiş neler var? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Okyanusun En Derin 5 Noktası 🌊 Everest Bile Sığar! #shorts",
+    "aciklama": "Mariana, Tonga, Kuril–Kamçatka, Filipin ve Kermadec çukurları.",
+    "etiketler": [
+      "okyanus",
+      "mariana",
+      "derinlik",
+      "dünya",
+      "bilim",
+      "shorts"
+    ]
+  }
+}

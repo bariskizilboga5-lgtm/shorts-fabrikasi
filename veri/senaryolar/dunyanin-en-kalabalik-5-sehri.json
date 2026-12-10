@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-kalabalik-5-sehri",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN KALABALIK 5 ŞEHRİ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN KALABALIK",
+    "vurgu": "5 ŞEHRİ"
+  },
+  "kanca": "Tokyo artık dünyanın en kalabalık şehri değil. Birinci kim, tahmin et.",
+  "ogeler": [
+    {
+      "ad": "Şanghay",
+      "yer": "Çin",
+      "konum": [
+        31.23,
+        121.47
+      ],
+      "deger": 29.6,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Çin'in Şanghay şehri. Yaklaşık yirmi dokuz buçuk milyon kişi."
+    },
+    {
+      "ad": "Yeni Delhi",
+      "yer": "Hindistan",
+      "konum": [
+        28.61,
+        77.21
+      ],
+      "deger": 30.2,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Hindistan'ın başkenti Yeni Delhi. Yaklaşık otuz milyon kişi."
+    },
+    {
+      "ad": "Tokyo",
+      "yer": "Japonya",
+      "konum": [
+        35.68,
+        139.69
+      ],
+      "deger": 33.4,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Tokyo. Yaklaşık otuz üç milyon kişi. Yıllarca birinci olan şehir artık üçüncü."
+    },
+    {
+      "ad": "Dakka",
+      "yer": "Bangladeş",
+      "konum": [
+        23.81,
+        90.41
+      ],
+      "deger": 36.6,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "İkinci sırada Bangladeş'in başkenti Dakka. Yaklaşık otuz altı buçuk milyon kişi."
+    },
+    {
+      "ad": "Cakarta",
+      "yer": "Endonezya",
+      "konum": [
+        -6.2,
+        106.85
+      ],
+      "deger": 41.9,
+      "birim": "milyon",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Endonezya'nın başkenti Cakarta! Yaklaşık kırk iki milyon kişi. Bu rakamlar Birleşmiş Milletler'in yeni raporundan."
+    }
+  ],
+  "kapanis": "İstanbul bu listede olsaydı kaçıncı olurdu sence? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Kalabalık 5 Şehri 🌆 Tokyo Artık Birinci Değil! #shorts",
+    "aciklama": "BM Dünya Kentleşme Beklentileri 2025 verilerine göre şehir nüfusları (metropol alanı).",
+    "etiketler": [
+      "şehir",
+      "nüfus",
+      "cakarta",
+      "tokyo",
+      "dünya",
+      "shorts"
+    ]
+  }
+}

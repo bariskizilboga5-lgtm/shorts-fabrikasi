@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-yuksek-5-selalesi",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN YÜKSEK 5 ŞELALESİ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN YÜKSEK",
+    "vurgu": "5 ŞELALESİ"
+  },
+  "kanca": "Dünyanın en yüksek şelalesinde su, yere ulaşmadan buhar olup kayboluyor.",
+  "ogeler": [
+    {
+      "ad": "Yumbilla Şelalesi",
+      "yer": "Peru",
+      "konum": [
+        -5.9,
+        -77.9
+      ],
+      "deger": 896,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Peru'daki Yumbilla Şelalesi. Yaklaşık sekiz yüz doksan altı metre."
+    },
+    {
+      "ad": "Olo'upena Şelalesi",
+      "yer": "Hawaii – ABD",
+      "konum": [
+        21.17,
+        -156.8
+      ],
+      "deger": 900,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Hawaii'deki Olo'upena Şelalesi. Yaklaşık dokuz yüz metre. Ancak denizden ya da havadan görülebiliyor."
+    },
+    {
+      "ad": "Tres Hermanas Şelalesi",
+      "yer": "Peru",
+      "konum": [
+        -11.6,
+        -74.0
+      ],
+      "deger": 914,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada yine Peru'dan Tres Hermanas, yani Üç Kız Kardeş. Yaklaşık dokuz yüz on dört metre."
+    },
+    {
+      "ad": "Tugela Şelalesi",
+      "yer": "Güney Afrika",
+      "konum": [
+        -28.75,
+        28.89
+      ],
+      "deger": 948,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "İkinci sırada Güney Afrika'daki Tugela. Yaklaşık dokuz yüz kırk sekiz metre. Bazı ölçümlere göre birinci olabilir."
+    },
+    {
+      "ad": "Angel Şelalesi",
+      "yer": "Venezuela",
+      "konum": [
+        5.97,
+        -62.54
+      ],
+      "deger": 979,
+      "birim": "m",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Venezuela'daki Angel Şelalesi! Yaklaşık dokuz yüz yetmiş dokuz metre. Eyfel Kulesi'nin üç katı."
+    }
+  ],
+  "kapanis": "Hangisinin önünde durmak isterdin? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Yüksek 5 Şelalesi 💦 Birincisi Eyfel'in 3 Katı! #shorts",
+    "aciklama": "Angel, Tugela, Tres Hermanas, Olo'upena ve Yumbilla.",
+    "etiketler": [
+      "şelale",
+      "doğa",
+      "dünya",
+      "coğrafya",
+      "bilgi",
+      "shorts"
+    ]
+  }
+}

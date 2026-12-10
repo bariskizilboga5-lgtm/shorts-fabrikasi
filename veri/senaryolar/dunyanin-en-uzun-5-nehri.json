@@ -1,0 +1,87 @@
+{
+  "id": "dunyanin-en-uzun-5-nehri",
+  "tur": "siralama",
+  "harita": "otomatik",
+  "ust_etiket": "DÜNYANIN EN UZUN 5 NEHRİ",
+  "baslik": {
+    "ust": "DÜNYANIN",
+    "ana": "EN UZUN",
+    "vurgu": "5 NEHRİ"
+  },
+  "kanca": "Dünyanın en uzun nehri, bir kıtayı baştan sona kesiyor. Ama birincilik hâlâ tartışmalı.",
+  "ogeler": [
+    {
+      "ad": "Yenisey",
+      "yer": "Rusya – Moğolistan",
+      "konum": [
+        60.0,
+        89.0
+      ],
+      "deger": 5539,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Beşinci sırada Sibirya'daki Yenisey Nehri var. Yaklaşık beş bin beş yüz kırk kilometre. Sonunda Kuzey Buz Denizi'ne dökülüyor."
+    },
+    {
+      "ad": "Mississippi–Missouri",
+      "yer": "ABD",
+      "konum": [
+        38.8,
+        -90.1
+      ],
+      "deger": 6275,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Dördüncü sırada Amerika'daki Mississippi ve Missouri nehir sistemi. Yaklaşık altı bin iki yüz yetmiş beş kilometre."
+    },
+    {
+      "ad": "Yangtze",
+      "yer": "Çin",
+      "konum": [
+        30.6,
+        114.3
+      ],
+      "deger": 6300,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Üçüncü sırada Çin'deki Yangtze. Yaklaşık altı bin üç yüz kilometre. Asya'nın en uzun nehri."
+    },
+    {
+      "ad": "Amazon",
+      "yer": "Peru – Kolombiya – Brezilya",
+      "konum": [
+        -3.1,
+        -60.0
+      ],
+      "deger": 6400,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "İkinci sırada Amazon. Yaklaşık altı bin dört yüz kilometre. Bazı ölçümlere göre aslında birinci! Taşıdığı su miktarında ise rakipsiz."
+    },
+    {
+      "ad": "Nil",
+      "yer": "Afrika",
+      "konum": [
+        24.1,
+        32.9
+      ],
+      "deger": 6650,
+      "birim": "km",
+      "zirve": false,
+      "anlatim": "Ve birinci sırada Nil Nehri! Yaklaşık altı bin altı yüz elli kilometre. On bir ülkeden geçiyor."
+    }
+  ],
+  "kapanis": "Sence birincilik Nil'in mi, Amazon'un mu? Yorumlara yaz, takip et.",
+  "yayin": {
+    "baslik": "Dünyanın En Uzun 5 Nehri 🌊 Birincisi Hâlâ Tartışmalı! #shorts",
+    "aciklama": "Nil, Amazon, Yangtze, Mississippi–Missouri ve Yenisey.",
+    "etiketler": [
+      "nehir",
+      "nil",
+      "amazon",
+      "dünya",
+      "coğrafya",
+      "shorts"
+    ]
+  }
+}

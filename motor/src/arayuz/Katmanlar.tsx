@@ -125,7 +125,7 @@ export const SiraKarti: React.FC<{s: SiraSahne; vurgu: string}> = ({s, vurgu}) =
             <PinIkon renk={vurgu} boy={38} />{s.yer}
           </div>
           <div style={{display: 'flex', alignItems: 'baseline', gap: 12, marginTop: 18}}>
-            <div style={{color: 'white', fontSize: 92, fontWeight: 900, lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>{binlik(s.deger * sayac)}</div>
+            <div style={{color: 'white', fontSize: 92, fontWeight: 900, lineHeight: 1, fontVariantNumeric: 'tabular-nums'}}>{binlik(s.deger * sayac, Number.isInteger(s.deger) ? 0 : 1)}</div>
             <div style={{color: vurgu, fontSize: 52, fontWeight: 900}}>{s.birim}</div>
           </div>
           <div style={{height: 16, borderRadius: 8, background: 'rgba(255,255,255,0.12)', marginTop: 18, overflow: 'hidden'}}>
