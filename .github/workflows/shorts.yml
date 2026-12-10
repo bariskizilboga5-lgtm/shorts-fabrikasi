@@ -2,7 +2,7 @@ name: Shorts Fabrikasi
 
 on:
   schedule:
-    - cron: "17 3,13 * * *"   # günde 2 çalışma, her biri 2 video (GitHub genelde gecikmeli başlatır)
+    - cron: "17 3,8,13,18 * * *"   # günde 4 çalışma (06:17, 11:17, 16:17, 21:17 TSİ), her biri 1 video; biri atlansa da gün dolar
   workflow_dispatch:       # Actions sekmesinden elle "Run workflow" ile de çalıştırılabilir
 
 permissions:
@@ -61,7 +61,7 @@ jobs:
           REMOTION_GL: swangle
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-        run: python video_yap.py --yeni --adet 2 --cikti "$GITHUB_WORKSPACE/cikti/son"
+        run: python video_yap.py --yeni --adet 1 --cikti "$GITHUB_WORKSPACE/cikti/son"
 
       - name: Telefondan indirme linki (GitHub Release)
         if: hashFiles('cikti/son/*.mp4') != ''
