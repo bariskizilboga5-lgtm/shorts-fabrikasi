@@ -2,7 +2,7 @@ name: Shorts Fabrikasi
 
 on:
   schedule:
-    - cron: "17 3,8,13,18 * * *"   # günde 4 çalışma (06:17, 11:17, 16:17, 21:17 TSİ), her biri 1 video; biri atlansa da gün dolar
+    - cron: "17 * * * *"   # her saat kısa kontrol; son videodan ~5,5 saat geçtiyse 1 video üretir (günde ~4 video)
   workflow_dispatch:       # Actions sekmesinden elle "Run workflow" ile de çalıştırılabilir
 
 permissions:
@@ -13,7 +13,34 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  kontrol:
+    runs-on: ubuntu-latest
+    outputs:
+      uret: ${{ steps.k.outputs.uret }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 100
+      - id: k
+        env:
+          OLAY: ${{ github.event_name }}
+          ARALIK_DK: "330"   # iki video arası en az kaç dakika (5,5 saat)
+        run: |
+          son=$(git log -1 --format=%ct --grep='^Video üretildi$' || true)
+          simdi=$(date +%s)
+          gecen=$(( (simdi - ${son:-0}) / 60 ))
+          echo "Son videodan bu yana: $gecen dakika"
+          if [ "$OLAY" != "schedule" ] || [ "$gecen" -ge "$ARALIK_DK" ]; then
+            echo "uret=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "uret=false" >> "$GITHUB_OUTPUT"
+            echo "Henüz erken, bu saat video üretilmeyecek."
+          fi
+
   video:
+    needs: kontrol
+    if: needs.kontrol.outputs.uret == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 170
     env:
