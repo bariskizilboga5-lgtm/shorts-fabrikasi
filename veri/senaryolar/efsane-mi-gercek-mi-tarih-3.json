@@ -17,7 +17,11 @@
         29.92
       ],
       "etiket": "İskenderiye – Mısır",
-      "aciklama": "Efsane! Kleopatra, Makedon kökenli Ptolemaios hanedanındandı. Ailesinde Mısır dilini öğrenen ilk hükümdar oydu."
+      "aciklama": "Efsane! Kleopatra, Makedon kökenli Ptolemaios hanedanındandı. Ailesinde Mısır dilini öğrenen ilk hükümdar oydu.",
+      "gorsel": {
+        "ara": "alexandria egypt sea",
+        "wiki": "Alexandria corniche"
+      }
     },
     {
       "iddia": "Kleopatra, Büyük Piramit'in yapımından çok Ay'a inişe yakın bir zamanda yaşadı.",
@@ -27,7 +31,11 @@
         31.13
       ],
       "etiket": "Gize – Mısır",
-      "aciklama": "Gerçek! Büyük Piramit, Kleopatra'dan yaklaşık iki bin beş yüz yıl önce yapıldı. Kleopatra ile Ay'a iniş arasında ise yaklaşık iki bin yıl var."
+      "aciklama": "Gerçek! Büyük Piramit, Kleopatra'dan yaklaşık iki bin beş yüz yıl önce yapıldı. Kleopatra ile Ay'a iniş arasında ise yaklaşık iki bin yıl var.",
+      "gorsel": {
+        "ara": "pyramids giza desert",
+        "wiki": "Giza pyramid complex"
+      }
     },
     {
       "iddia": "Büyük İskender hiçbir büyük meydan savaşını kaybetmedi.",
@@ -37,7 +45,10 @@
         43.25
       ],
       "etiket": "Gaugamela – Irak",
-      "aciklama": "Gerçek! Tarihçilere göre İskender, yönettiği büyük meydan savaşlarının hiçbirini kaybetmedi."
+      "aciklama": "Gerçek! Tarihçilere göre İskender, yönettiği büyük meydan savaşlarının hiçbirini kaybetmedi.",
+      "gorsel": {
+        "ara": "ancient battlefield plains"
+      }
     }
   ],
   "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",

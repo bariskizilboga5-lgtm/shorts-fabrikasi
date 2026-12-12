@@ -23,7 +23,10 @@
         73.2
       ],
       "etiket": "Maldivler",
-      "aciklama": "Cevap Hint Okyanusu! Maldivler, Hindistan'ın güneybatısında."
+      "aciklama": "Cevap Hint Okyanusu! Maldivler, Hindistan'ın güneybatısında.",
+      "gorsel": {
+        "ara": "maldives island aerial"
+      }
     },
     {
       "soru": "Hawaii hangi okyanusta?",
@@ -39,7 +42,10 @@
         -156.3
       ],
       "etiket": "Hawaii",
-      "aciklama": "Cevap Pasifik! Hawaii, Pasifik'in ortasındaki volkanik adalar."
+      "aciklama": "Cevap Pasifik! Hawaii, Pasifik'in ortasındaki volkanik adalar.",
+      "gorsel": {
+        "ara": "hawaii beach waves"
+      }
     },
     {
       "soru": "Kanarya Adaları hangi okyanusta?",
@@ -55,7 +61,10 @@
         -15.8
       ],
       "etiket": "Kanarya Adaları",
-      "aciklama": "Cevap Atlas Okyanusu! İspanya'ya bağlı ama Afrika kıyısına çok yakın."
+      "aciklama": "Cevap Atlas Okyanusu! İspanya'ya bağlı ama Afrika kıyısına çok yakın.",
+      "gorsel": {
+        "ara": "canary islands coast"
+      }
     },
     {
       "soru": "Ve son soru: Girit hangi denizde?",
@@ -71,7 +80,10 @@
         24.9
       ],
       "etiket": "Girit",
-      "aciklama": "Cevap Akdeniz! Girit, Yunanistan'ın en büyük adası."
+      "aciklama": "Cevap Akdeniz! Girit, Yunanistan'ın en büyük adası.",
+      "gorsel": {
+        "ara": "crete beach sea"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",

@@ -21,6 +21,7 @@ from datetime import date
 from pathlib import Path
 
 import arazi
+import gorseller
 import ses_tasarimi
 from seslendirme import seslendir
 
@@ -171,6 +172,7 @@ class Cizelge:
                 "ad": o["ad"], "yer": o["yer"], "deger": o["deger"], "birim": o.get("birim", ""),
                 "oran": 0.35 + 0.65 * (o["deger"] - enk) / max(1, enb - enk) if enb != enk else 1,
                 "sayacBas": kare(s0 + 1.1), "sayacBit": kare(s0 + 2.4),
+                "_gorsel": (o.get("gorsel"), o["ad"], kare(s0 + 1.3)),
             })
             self.t = bit
 
@@ -207,6 +209,7 @@ class Cizelge:
                 "soru": o["soru"], "secenekler": o["secenekler"], "dogru": o["dogru"], "etiket": o["etiket"],
                 "seceneklerBas": kare(secenek_bas), "sayacBas": kare(sayac), "cevapKare": kare(cevap),
                 "aciklamaBas": kare(aciklama_bas),
+                "_gorsel": (o.get("gorsel"), o["etiket"], kare(cevap + 0.5)),
             })
             self.t = bit
 
@@ -238,6 +241,7 @@ class Cizelge:
             self.sahneler.append({
                 "tur": "efsane", "bas": kare(s0), "bit": kare(bit), "no": i + 1, "toplam": len(ogeler),
                 "iddia": o["iddia"], "karar": o["karar"], "etiket": o["etiket"], "sayacBas": kare(sayac), "kararKare": kare(karar),
+                "_gorsel": (o.get("gorsel"), o["etiket"], kare(s0 + 1.2)),
             })
             self.t = bit
 
@@ -252,6 +256,35 @@ class Cizelge:
         self.kam(bit, {**g, "mesafe": g["mesafe"] * 1.12, "egim": 62, "yon": 8})
         self.sahneler.append({"tur": "kapanis", "bas": kare(s0), "bit": kare(bit), "metin": self.s["kapanis"]})
         self.t = bit
+
+
+# ----------------------------------------------------------------- gerçek görüntüler
+def medya_hazirla(sahneler: list[dict], is_klasoru: Path, vid: str) -> list[str]:
+    """Her sahne için gerçek video/fotoğraf bulur, iş klasörüne kopyalar; kredi listesini döner."""
+    krediler: list[str] = []
+    for i, sahne in enumerate(sahneler):
+        bilgi = sahne.pop("_gorsel", None)
+        if not bilgi or os.environ.get("GORSELSIZ"):
+            continue
+        gorsel, yedek_ad, bas = bilgi
+        try:
+            m = gorseller.bul(gorsel, yedek_ad, gereken_sn=(sahne["bit"] - bas) / FPS)
+        except Exception as e:  # görüntü bulunamazsa video haritayla devam eder
+            print(f"    ! {yedek_ad}: {e}")
+            m = None
+        if not m:
+            print(f"    · {yedek_ad}: görüntü yok, harita kullanılacak")
+            continue
+        uzanti = m["yol"].suffix.lower()
+        ad = f"medya/{i}{uzanti}"
+        (is_klasoru / "medya").mkdir(exist_ok=True)
+        shutil.copy(m["yol"], is_klasoru / ad)
+        sahne["medya"] = {"src": f"is/{vid}/{ad}", "tur": m["tur"], "bas": bas,
+                          "sureKare": kare(m.get("sure", 0)) if m["tur"] == "video" else 0, "kredi": m["kredi"]}
+        if m["kredi"] not in krediler:
+            krediler.append(m["kredi"])
+        print(f"    ✓ {yedek_ad}: {m['tur']} ({m['kredi']})")
+    return krediler
 
 
 # ----------------------------------------------------------------- render
@@ -300,6 +333,9 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
     if "espeak" in c.motorlar:
         print("    ! UYARI: espeak (robotik ses) kullanıldı. Google TTS anahtarı ekle veya internet bağlantını kontrol et.")
 
+    print("  - gerçek görüntüler")
+    krediler = medya_hazirla(c.sahneler, is_klasoru, vid)
+
     print("  - ses tasarımı ve miks")
     muzikler = sorted(p for p in (KOK / "muzik").glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg"))
     muzik = muzikler[hash(vid) % len(muzikler)] if muzikler else None
@@ -332,11 +368,13 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
     yayin = s.get("yayin", {})
     etiketler = yayin.get("etiketler", [])
     (cikti_klasoru / f"{vid}.json").write_text(json.dumps({
-        "baslik": yayin.get("baslik", vid), "aciklama": yayin.get("aciklama", "") + "\n\n" + " ".join("#" + e for e in etiketler),
+        "baslik": yayin.get("baslik", vid), "aciklama": yayin.get("aciklama", "") + "\n\n" + " ".join("#" + e for e in etiketler)
+        + (("\n\nGörseller: " + "; ".join(krediler)) if krediler else ""),
         "etiketler": etiketler, "senaryo": vid}, ensure_ascii=False, indent=2), encoding="utf-8")
     (cikti_klasoru / f"{vid}.txt").write_text(
         f"BAŞLIK:\n{yayin.get('baslik', vid)}\n\nAÇIKLAMA (YouTube / TikTok / Reels):\n{yayin.get('aciklama', '')}\n\n"
-        + " ".join("#" + e for e in etiketler) + "\n", encoding="utf-8")
+        + " ".join("#" + e for e in etiketler) + "\n"
+        + (("\nGörseller: " + "; ".join(krediler) + "\n") if krediler else ""), encoding="utf-8")
     shutil.rmtree(is_klasoru, ignore_errors=True)
     print(f"  ✓ {hedef}  ({time.time() - t_bas:.0f} sn)")
     return hedef

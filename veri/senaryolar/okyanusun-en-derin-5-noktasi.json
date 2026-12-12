@@ -20,7 +20,10 @@
       "deger": 10047,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Beşinci sırada Yeni Zelanda açıklarındaki Kermadec Çukuru. Yaklaşık on bin kırk yedi metre."
+      "anlatim": "Beşinci sırada Yeni Zelanda açıklarındaki Kermadec Çukuru. Yaklaşık on bin kırk yedi metre.",
+      "gorsel": {
+        "ara": "deep ocean underwater"
+      }
     },
     {
       "ad": "Filipin Çukuru",
@@ -32,7 +35,10 @@
       "deger": 10540,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Dördüncü sırada Filipin Çukuru. Yaklaşık on bin beş yüz kırk metre."
+      "anlatim": "Dördüncü sırada Filipin Çukuru. Yaklaşık on bin beş yüz kırk metre.",
+      "gorsel": {
+        "ara": "underwater ocean blue depth"
+      }
     },
     {
       "ad": "Kuril–Kamçatka Çukuru",
@@ -44,7 +50,10 @@
       "deger": 10542,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Üçüncü sırada Kuril–Kamçatka Çukuru. Yaklaşık on bin beş yüz kırk iki metre. Filipin Çukuru'nu sadece iki metreyle geçiyor."
+      "anlatim": "Üçüncü sırada Kuril–Kamçatka Çukuru. Yaklaşık on bin beş yüz kırk iki metre. Filipin Çukuru'nu sadece iki metreyle geçiyor.",
+      "gorsel": {
+        "ara": "ocean waves storm"
+      }
     },
     {
       "ad": "Tonga Çukuru",
@@ -56,7 +65,10 @@
       "deger": 10800,
       "birim": "m",
       "zirve": false,
-      "anlatim": "İkinci sırada Tonga Çukuru. Yaklaşık on bin sekiz yüz metre."
+      "anlatim": "İkinci sırada Tonga Çukuru. Yaklaşık on bin sekiz yüz metre.",
+      "gorsel": {
+        "ara": "pacific ocean aerial"
+      }
     },
     {
       "ad": "Mariana Çukuru",
@@ -68,7 +80,10 @@
       "deger": 10935,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Ve birinci sırada Mariana Çukuru! Yaklaşık on bin dokuz yüz otuz beş metre. Dipteki basınç, insanın üstüne bir fil oturması gibi... her parmak ucuna!"
+      "anlatim": "Ve birinci sırada Mariana Çukuru! Yaklaşık on bin dokuz yüz otuz beş metre. Dipteki basınç, insanın üstüne bir fil oturması gibi... her parmak ucuna!",
+      "gorsel": {
+        "ara": "deep sea dark underwater"
+      }
     }
   ],
   "kapanis": "Sence okyanusun dibinde henüz keşfedilmemiş neler var? Yorumlara yaz, takip et.",

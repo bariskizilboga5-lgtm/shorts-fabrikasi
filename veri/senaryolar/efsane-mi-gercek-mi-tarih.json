@@ -18,7 +18,11 @@
         31.13
       ],
       "etiket": "Gize – Mısır",
-      "aciklama": "Efsane! Arkeologlar piramitlerin yakınında işçi köyleri buldu. Piramitleri çoğunlukla karnı doyurulan ve ücret alan işçiler yaptı."
+      "aciklama": "Efsane! Arkeologlar piramitlerin yakınında işçi köyleri buldu. Piramitleri çoğunlukla karnı doyurulan ve ücret alan işçiler yaptı.",
+      "gorsel": {
+        "ara": "pyramids giza desert",
+        "wiki": "Great Pyramid of Giza"
+      }
     },
     {
       "iddia": "Napolyon çok kısa boyluydu.",
@@ -28,7 +32,10 @@
         8.74
       ],
       "etiket": "Ajaccio – Korsika",
-      "aciklama": "Efsane! Napolyon yaklaşık bir metre altmış dokuz santimdi, yani döneminin ortalamasıydı. Karışıklık, Fransız ve İngiliz ölçü birimlerinin farklı olmasından çıktı."
+      "aciklama": "Efsane! Napolyon yaklaşık bir metre altmış dokuz santimdi, yani döneminin ortalamasıydı. Karışıklık, Fransız ve İngiliz ölçü birimlerinin farklı olmasından çıktı.",
+      "gorsel": {
+        "ara": "corsica ajaccio coast"
+      }
     },
     {
       "iddia": "Vikingler savaşta boynuzlu miğfer takardı.",
@@ -38,7 +45,10 @@
         5.32
       ],
       "etiket": "Bergen – Norveç",
-      "aciklama": "Efsane! Vikinglere ait boynuzlu bir savaş miğferi hiç bulunmadı. Bu görüntü on dokuzuncu yüzyıldaki opera kostümlerinden geliyor."
+      "aciklama": "Efsane! Vikinglere ait boynuzlu bir savaş miğferi hiç bulunmadı. Bu görüntü on dokuzuncu yüzyıldaki opera kostümlerinden geliyor.",
+      "gorsel": {
+        "ara": "viking ship norway fjord"
+      }
     }
   ],
   "kapanis": "Bunlardan hangisine inanıyordun? Yorumlara yaz ve takip et!",

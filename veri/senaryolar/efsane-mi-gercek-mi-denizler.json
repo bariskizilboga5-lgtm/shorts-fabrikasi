@@ -17,7 +17,11 @@
         35.5
       ],
       "etiket": "Lut Gölü – Ürdün / İsrail",
-      "aciklama": "Efsane! Balık ve bitki yaşayamıyor ama aşırı tuza dayanıklı mikroskobik canlılar orada yaşıyor."
+      "aciklama": "Efsane! Balık ve bitki yaşayamıyor ama aşırı tuza dayanıklı mikroskobik canlılar orada yaşıyor.",
+      "gorsel": {
+        "ara": "dead sea salt shore",
+        "wiki": "Dead Sea salt formations"
+      }
     },
     {
       "iddia": "Dünya'nın en derin noktası Mariana Çukuru'ndadır.",
@@ -27,7 +31,10 @@
         142.2
       ],
       "etiket": "Mariana Çukuru – Pasifik",
-      "aciklama": "Gerçek! En derin noktası yaklaşık on bir kilometre. Everest oraya konsa, zirvesi suyun altında kalırdı."
+      "aciklama": "Gerçek! En derin noktası yaklaşık on bir kilometre. Everest oraya konsa, zirvesi suyun altında kalırdı.",
+      "gorsel": {
+        "ara": "deep ocean underwater dark"
+      }
     },
     {
       "iddia": "Okyanus tabanının neredeyse tamamı ayrıntılı haritalandı.",
@@ -37,7 +44,10 @@
         -150.0
       ],
       "etiket": "Pasifik Okyanusu",
-      "aciklama": "Efsane! Okyanus tabanının büyük kısmı hâlâ ayrıntılı olarak haritalanmadı. Ay'ın yüzeyini bazı açılardan daha iyi tanıyoruz."
+      "aciklama": "Efsane! Okyanus tabanının büyük kısmı hâlâ ayrıntılı olarak haritalanmadı. Ay'ın yüzeyini bazı açılardan daha iyi tanıyoruz.",
+      "gorsel": {
+        "ara": "pacific ocean waves aerial"
+      }
     }
   ],
   "kapanis": "Kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",

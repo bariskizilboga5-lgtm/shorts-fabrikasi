@@ -18,7 +18,10 @@
         45.0
       ],
       "etiket": "Arap Yarımadası",
-      "aciklama": "Efsane! Hörgüçte su değil yağ var. Deve bu yağı, yiyecek bulamadığında enerji olarak kullanıyor."
+      "aciklama": "Efsane! Hörgüçte su değil yağ var. Deve bu yağı, yiyecek bulamadığında enerji olarak kullanıyor.",
+      "gorsel": {
+        "ara": "camel desert walking"
+      }
     },
     {
       "iddia": "Japon balıklarının hafızası sadece üç saniyedir.",
@@ -28,7 +31,10 @@
         120.2
       ],
       "etiket": "Japon balığının anavatanı – Çin",
-      "aciklama": "Efsane! Deneyler, Japon balıklarının bir şeyi aylarca hatırlayabildiğini gösteriyor. Hatta eğitilebiliyorlar."
+      "aciklama": "Efsane! Deneyler, Japon balıklarının bir şeyi aylarca hatırlayabildiğini gösteriyor. Hatta eğitilebiliyorlar.",
+      "gorsel": {
+        "ara": "goldfish aquarium"
+      }
     },
     {
       "iddia": "Ahtapotların üç kalbi vardır.",
@@ -38,7 +44,10 @@
         15.5
       ],
       "etiket": "Akdeniz",
-      "aciklama": "Gerçek! İki kalp kanı solungaçlara, üçüncüsü tüm vücuda pompalıyor. Kanları da mavi."
+      "aciklama": "Gerçek! İki kalp kanı solungaçlara, üçüncüsü tüm vücuda pompalıyor. Kanları da mavi.",
+      "gorsel": {
+        "ara": "octopus underwater"
+      }
     }
   ],
   "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",

@@ -20,7 +20,10 @@
       "deger": 673000,
       "birim": "km²",
       "zirve": false,
-      "anlatim": "Beşinci sırada Arjantin'deki Patagonya Çölü. Yaklaşık altı yüz yetmiş üç bin kilometrekare. Sıcak değil, soğuk bir çöl."
+      "anlatim": "Beşinci sırada Arjantin'deki Patagonya Çölü. Yaklaşık altı yüz yetmiş üç bin kilometrekare. Sıcak değil, soğuk bir çöl.",
+      "gorsel": {
+        "ara": "patagonia desert"
+      }
     },
     {
       "ad": "Kalahari Çölü",
@@ -32,7 +35,10 @@
       "deger": 900000,
       "birim": "km²",
       "zirve": false,
-      "anlatim": "Dördüncü sırada Kalahari. Yaklaşık dokuz yüz bin kilometrekare. Aslanlar ve fil sürüleri burada yaşıyor."
+      "anlatim": "Dördüncü sırada Kalahari. Yaklaşık dokuz yüz bin kilometrekare. Aslanlar ve fil sürüleri burada yaşıyor.",
+      "gorsel": {
+        "ara": "kalahari desert"
+      }
     },
     {
       "ad": "Gobi Çölü",
@@ -44,7 +50,10 @@
       "deger": 1295000,
       "birim": "km²",
       "zirve": false,
-      "anlatim": "Üçüncü sırada Gobi. Yaklaşık bir milyon üç yüz bin kilometrekare. Kışın sıcaklık eksi kırka kadar düşebiliyor."
+      "anlatim": "Üçüncü sırada Gobi. Yaklaşık bir milyon üç yüz bin kilometrekare. Kışın sıcaklık eksi kırka kadar düşebiliyor.",
+      "gorsel": {
+        "ara": "gobi desert"
+      }
     },
     {
       "ad": "Arap Çölü",
@@ -56,7 +65,10 @@
       "deger": 2330000,
       "birim": "km²",
       "zirve": false,
-      "anlatim": "İkinci sırada Arap Çölü. Yaklaşık iki milyon üç yüz otuz bin kilometrekare. İçinde dünyanın en büyük kum denizi var."
+      "anlatim": "İkinci sırada Arap Çölü. Yaklaşık iki milyon üç yüz otuz bin kilometrekare. İçinde dünyanın en büyük kum denizi var.",
+      "gorsel": {
+        "ara": "arabian desert dunes"
+      }
     },
     {
       "ad": "Sahra Çölü",
@@ -68,7 +80,10 @@
       "deger": 9200000,
       "birim": "km²",
       "zirve": false,
-      "anlatim": "Ve birinci sırada Sahra! Yaklaşık dokuz milyon iki yüz bin kilometrekare. On bir ülkeye yayılıyor."
+      "anlatim": "Ve birinci sırada Sahra! Yaklaşık dokuz milyon iki yüz bin kilometrekare. On bir ülkeye yayılıyor.",
+      "gorsel": {
+        "ara": "sahara desert dunes aerial"
+      }
     }
   ],
   "kapanis": "Antarktika da aslında bir çöl. Bunu biliyor muydun? Yorumlara yaz, takip et.",

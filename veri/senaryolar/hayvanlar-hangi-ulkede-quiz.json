@@ -24,7 +24,10 @@
         134.0
       ],
       "etiket": "Avustralya",
-      "aciklama": "Cevap Avustralya! Kanguru, ülkenin armasında bile yer alıyor."
+      "aciklama": "Cevap Avustralya! Kanguru, ülkenin armasında bile yer alıyor.",
+      "gorsel": {
+        "ara": "kangaroo australia"
+      }
     },
     {
       "soru": "Dev pandalar doğal olarak hangi ülkede yaşar?",
@@ -40,7 +43,10 @@
         103.0
       ],
       "etiket": "Siçuan – Çin",
-      "aciklama": "Cevap Çin! Dev pandalar Çin'in dağlık bambu ormanlarında yaşıyor."
+      "aciklama": "Cevap Çin! Dev pandalar Çin'in dağlık bambu ormanlarında yaşıyor.",
+      "gorsel": {
+        "ara": "giant panda bamboo"
+      }
     },
     {
       "soru": "Lemurlar doğal olarak nerede yaşar?",
@@ -56,7 +62,10 @@
         46.8
       ],
       "etiket": "Madagaskar",
-      "aciklama": "Cevap Madagaskar! Lemurlar doğal olarak sadece bu adada ve çevresinde yaşıyor."
+      "aciklama": "Cevap Madagaskar! Lemurlar doğal olarak sadece bu adada ve çevresinde yaşıyor.",
+      "gorsel": {
+        "ara": "lemur madagascar"
+      }
     },
     {
       "soru": "Ve son soru: Kivi kuşu hangi ülkede yaşar?",
@@ -72,7 +81,10 @@
         174.0
       ],
       "etiket": "Yeni Zelanda",
-      "aciklama": "Cevap Yeni Zelanda! Uçamayan kivi kuşu ülkenin simgesi."
+      "aciklama": "Cevap Yeni Zelanda! Uçamayan kivi kuşu ülkenin simgesi.",
+      "gorsel": {
+        "ara": "kiwi bird new zealand"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",

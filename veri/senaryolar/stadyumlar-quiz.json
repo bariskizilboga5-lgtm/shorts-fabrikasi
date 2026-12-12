@@ -23,7 +23,11 @@
         2.12
       ],
       "etiket": "Barselona – İspanya",
-      "aciklama": "Cevap Barselona! Avrupa'nın en büyük stadyumlarından biri."
+      "aciklama": "Cevap Barselona! Avrupa'nın en büyük stadyumlarından biri.",
+      "gorsel": {
+        "ara": "football stadium",
+        "wiki": "Camp Nou"
+      }
     },
     {
       "soru": "Maracanã hangi şehirde?",
@@ -39,7 +43,11 @@
         -43.23
       ],
       "etiket": "Rio de Janeiro – Brezilya",
-      "aciklama": "Cevap Rio de Janeiro! İki Dünya Kupası finaline ev sahipliği yaptı."
+      "aciklama": "Cevap Rio de Janeiro! İki Dünya Kupası finaline ev sahipliği yaptı.",
+      "gorsel": {
+        "ara": "rio de janeiro stadium",
+        "wiki": "Maracanã Stadium"
+      }
     },
     {
       "soru": "Santiago Bernabéu hangi şehirde?",
@@ -55,7 +63,11 @@
         -3.69
       ],
       "etiket": "Madrid – İspanya",
-      "aciklama": "Cevap Madrid! Real Madrid'in efsanevi stadyumu."
+      "aciklama": "Cevap Madrid! Real Madrid'in efsanevi stadyumu.",
+      "gorsel": {
+        "ara": "football stadium",
+        "wiki": "Santiago Bernabéu Stadium"
+      }
     },
     {
       "soru": "Ve son soru: Old Trafford hangi şehirde?",
@@ -71,7 +83,11 @@
         -2.29
       ],
       "etiket": "Manchester – İngiltere",
-      "aciklama": "Cevap Manchester! Manchester United'ın evi, lakabı rüyalar tiyatrosu."
+      "aciklama": "Cevap Manchester! Manchester United'ın evi, lakabı rüyalar tiyatrosu.",
+      "gorsel": {
+        "ara": "football stadium",
+        "wiki": "Old Trafford stadium"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? Tuttuğun takımı yorumlara yaz!",

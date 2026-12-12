@@ -17,7 +17,10 @@
         34.8
       ],
       "etiket": "Serengeti – Tanzanya",
-      "aciklama": "Efsane! Deve kuşları tehlikede kaçar ya da yere yatar. Yumurtalarını çevirmek için başlarını yuvaya eğmeleri bu efsaneyi doğurmuş."
+      "aciklama": "Efsane! Deve kuşları tehlikede kaçar ya da yere yatar. Yumurtalarını çevirmek için başlarını yuvaya eğmeleri bu efsaneyi doğurmuş.",
+      "gorsel": {
+        "ara": "ostrich savanna"
+      }
     },
     {
       "iddia": "Yarasalar kördür.",
@@ -27,7 +30,10 @@
         -98.35
       ],
       "etiket": "Bracken Mağarası – Teksas",
-      "aciklama": "Efsane! Bütün yarasalar görebilir. Birçoğu karanlıkta yolunu bulmak için ayrıca ses dalgalarını kullanıyor."
+      "aciklama": "Efsane! Bütün yarasalar görebilir. Birçoğu karanlıkta yolunu bulmak için ayrıca ses dalgalarını kullanıyor.",
+      "gorsel": {
+        "ara": "bats flying cave"
+      }
     },
     {
       "iddia": "Yetişkin filler zıplayamaz.",
@@ -37,7 +43,10 @@
         37.26
       ],
       "etiket": "Amboseli – Kenya",
-      "aciklama": "Gerçek! Yetişkin bir filin dört ayağını aynı anda yerden kesmesi mümkün değil. Ama hızlı yürüyerek saatte yirmi kilometreyi geçebiliyorlar."
+      "aciklama": "Gerçek! Yetişkin bir filin dört ayağını aynı anda yerden kesmesi mümkün değil. Ama hızlı yürüyerek saatte yirmi kilometreyi geçebiliyorlar.",
+      "gorsel": {
+        "ara": "elephant herd savanna"
+      }
     }
   ],
   "kapanis": "Hangisine inanıyordun? Yorumlara yaz ve takip et!",

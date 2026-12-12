@@ -1,0 +1,55 @@
+name: Onizleme (YouTube'a yuklemeden)
+
+# Elle çalıştırılır: seçilen senaryodan bir video üretir ve GitHub Releases'e "önizleme" olarak koyar.
+# YouTube'a yüklemez, "üretilenler" listesini değiştirmez.
+on:
+  workflow_dispatch:
+    inputs:
+      senaryo:
+        description: "Senaryo adı (veri/senaryolar içindeki dosya adı, .json olmadan)"
+        required: true
+        default: dunyanin-en-uzun-5-binasi
+
+permissions:
+  contents: write
+
+jobs:
+  onizleme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: motor/package-lock.json
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - run: pip install -r requirements.txt
+      - working-directory: motor
+        run: npm ci && npx remotion browser ensure
+      - uses: actions/cache/restore@v4
+        with:
+          path: onbellek
+          key: onbellek-${{ github.run_id }}
+          restore-keys: onbellek-
+      - name: Videoyu üret
+        env:
+          REMOTION_GL: swangle
+          GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          SENARYO: ${{ inputs.senaryo }}
+        run: |
+          case "$SENARYO" in *[!a-z0-9-]*|"") echo "Geçersiz senaryo adı"; exit 1;; esac
+          python video_yap.py "veri/senaryolar/$SENARYO.json" --cikti "$GITHUB_WORKSPACE/cikti/onizleme"
+      - name: Önizlemeyi yayınla (GitHub Release)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SENARYO: ${{ inputs.senaryo }}
+        run: |
+          gh release create "onizleme-$(date +%Y%m%d-%H%M)-$SENARYO" "cikti/onizleme/$SENARYO.mp4" "cikti/onizleme/$SENARYO.txt" \
+            --prerelease --title "ÖNİZLEME: $SENARYO" --notes-file "cikti/onizleme/$SENARYO.txt"

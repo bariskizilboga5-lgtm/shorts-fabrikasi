@@ -47,6 +47,17 @@ Ses seçimi (`ayarlar.json` → `google_ses`):
 Anahtar yoksa ya da Google hata verirse sistem otomatik olarak ücretsiz **Microsoft Ahmet** sesine geçer.
 Seslendirmeler `onbellek/ses` klasöründe saklanır; aynı cümle için iki kez ödeme yapılmaz.
 
+## 2b. Gerçek görüntüler (Pixabay + Wikimedia)
+
+Kamera haritada bir yere indiğinde ekrana o yerin gerçek videosu ya da fotoğrafı gelir.
+- **Pixabay** (videolar ve fotoğraflar): https://pixabay.com/api/docs/ adresinden ücretsiz anahtarı al,
+  GitHub'da `PIXABAY_API_KEY` adıyla gizli değişken olarak ekle (bilgisayarda: `setx PIXABAY_API_KEY "anahtar"`).
+- **Wikimedia Commons** (belirli yapıların gerçek fotoğrafları): anahtar gerekmez.
+
+Senaryodaki her öğeye `"gorsel": {"ara": "ingilizce arama terimi", "wiki": "Wikimedia'daki adı"}` eklenebilir.
+Görüntü bulunamazsa o sahne eskisi gibi 3D haritayla devam eder. Görsel sahiplerinin adları açıklamaya otomatik eklenir.
+Önizleme için GitHub'da **Actions → Onizleme → Run workflow**: video YouTube'a yüklenmeden Releases'e konur.
+
 ## 3. Video üret
 
 - **`VIDEO_URET.bat`**'a çift tıkla: henüz üretilmemiş tüm senaryoları videoya dönüştürür.

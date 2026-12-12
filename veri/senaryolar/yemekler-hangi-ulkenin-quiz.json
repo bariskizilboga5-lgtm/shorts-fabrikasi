@@ -23,7 +23,10 @@
         139.69
       ],
       "etiket": "Japonya",
-      "aciklama": "Cevap Japonya! Suşinin kökeni, pirinçle balık saklama yöntemine dayanıyor."
+      "aciklama": "Cevap Japonya! Suşinin kökeni, pirinçle balık saklama yöntemine dayanıyor.",
+      "gorsel": {
+        "ara": "sushi"
+      }
     },
     {
       "soru": "Taco hangi ülkenin yemeği?",
@@ -39,7 +42,10 @@
         -99.13
       ],
       "etiket": "Meksika",
-      "aciklama": "Cevap Meksika! Mısır ekmeği tortilla ile yapılıyor."
+      "aciklama": "Cevap Meksika! Mısır ekmeği tortilla ile yapılıyor.",
+      "gorsel": {
+        "ara": "tacos mexican food"
+      }
     },
     {
       "soru": "Paella hangi ülkenin yemeği?",
@@ -55,7 +61,10 @@
         -0.38
       ],
       "etiket": "Valensiya – İspanya",
-      "aciklama": "Cevap İspanya! Paella, Valensiya bölgesinden çıkma bir pilav."
+      "aciklama": "Cevap İspanya! Paella, Valensiya bölgesinden çıkma bir pilav.",
+      "gorsel": {
+        "ara": "paella"
+      }
     },
     {
       "soru": "Ve son soru: Pizza Margherita hangi şehirde doğdu?",
@@ -71,7 +80,10 @@
         14.27
       ],
       "etiket": "Napoli – İtalya",
-      "aciklama": "Cevap Napoli! Pizzanın memleketi olarak bilinen şehir."
+      "aciklama": "Cevap Napoli! Pizzanın memleketi olarak bilinen şehir.",
+      "gorsel": {
+        "ara": "pizza margherita"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? En sevdiğin yemeği yorumlara yaz!",

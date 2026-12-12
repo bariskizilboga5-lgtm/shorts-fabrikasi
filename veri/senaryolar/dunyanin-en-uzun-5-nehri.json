@@ -20,7 +20,11 @@
       "deger": 5539,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Beşinci sırada Sibirya'daki Yenisey Nehri var. Yaklaşık beş bin beş yüz kırk kilometre. Sonunda Kuzey Buz Denizi'ne dökülüyor."
+      "anlatim": "Beşinci sırada Sibirya'daki Yenisey Nehri var. Yaklaşık beş bin beş yüz kırk kilometre. Sonunda Kuzey Buz Denizi'ne dökülüyor.",
+      "gorsel": {
+        "ara": "siberia river taiga",
+        "wiki": "Yenisei River"
+      }
     },
     {
       "ad": "Mississippi–Missouri",
@@ -32,7 +36,11 @@
       "deger": 6275,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Dördüncü sırada Amerika'daki Mississippi ve Missouri nehir sistemi. Yaklaşık altı bin iki yüz yetmiş beş kilometre."
+      "anlatim": "Dördüncü sırada Amerika'daki Mississippi ve Missouri nehir sistemi. Yaklaşık altı bin iki yüz yetmiş beş kilometre.",
+      "gorsel": {
+        "ara": "mississippi river",
+        "wiki": "Mississippi River"
+      }
     },
     {
       "ad": "Yangtze",
@@ -44,7 +52,11 @@
       "deger": 6300,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Üçüncü sırada Çin'deki Yangtze. Yaklaşık altı bin üç yüz kilometre. Asya'nın en uzun nehri."
+      "anlatim": "Üçüncü sırada Çin'deki Yangtze. Yaklaşık altı bin üç yüz kilometre. Asya'nın en uzun nehri.",
+      "gorsel": {
+        "ara": "yangtze river",
+        "wiki": "Yangtze River Three Gorges"
+      }
     },
     {
       "ad": "Amazon",
@@ -56,7 +68,10 @@
       "deger": 6400,
       "birim": "km",
       "zirve": false,
-      "anlatim": "İkinci sırada Amazon. Yaklaşık altı bin dört yüz kilometre. Bazı ölçümlere göre aslında birinci! Taşıdığı su miktarında ise rakipsiz."
+      "anlatim": "İkinci sırada Amazon. Yaklaşık altı bin dört yüz kilometre. Bazı ölçümlere göre aslında birinci! Taşıdığı su miktarında ise rakipsiz.",
+      "gorsel": {
+        "ara": "amazon river rainforest aerial"
+      }
     },
     {
       "ad": "Nil",
@@ -68,7 +83,11 @@
       "deger": 6650,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Ve birinci sırada Nil Nehri! Yaklaşık altı bin altı yüz elli kilometre. On bir ülkeden geçiyor."
+      "anlatim": "Ve birinci sırada Nil Nehri! Yaklaşık altı bin altı yüz elli kilometre. On bir ülkeden geçiyor.",
+      "gorsel": {
+        "ara": "nile river egypt",
+        "wiki": "Nile River Aswan"
+      }
     }
   ],
   "kapanis": "Sence birincilik Nil'in mi, Amazon'un mu? Yorumlara yaz, takip et.",

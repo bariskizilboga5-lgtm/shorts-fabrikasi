@@ -3,6 +3,7 @@ import {AbsoluteFill, Audio, continueRender, delayRender, staticFile, useCurrent
 import * as THREE from 'three';
 import {Arazi3D, SIS_RENGI} from './Arazi';
 import {Kure} from './Kure';
+import {MedyaKatmani, MedyaKredisi} from './arayuz/Medya';
 import {Altyazilar, Atmosfer, Baslik, EfsaneKarti, Flas, Kapanis, SiraKarti, SoruKarti, UstBar} from './arayuz/Katmanlar';
 import type {VideoProps} from './tipler';
 
@@ -83,6 +84,7 @@ export const Video: React.FC<VideoProps> = (p) => {
             <Kure doku={veri.kure} hedefLat={p.kure.lat} hedefLon={p.kure.lon} ilerleme={kureIlerleme} />
           </AbsoluteFill>
         ) : null}
+        <MedyaKatmani sahneler={p.sahneler} />
         <Atmosfer />
       </AbsoluteFill>
       <AbsoluteFill style={{transform: `translate(${sx * 0.5}px, ${sy * 0.5}px)`}}>
@@ -98,6 +100,7 @@ export const Video: React.FC<VideoProps> = (p) => {
         })}
         <UstBar p={p} aktif={aktif} />
         <Altyazilar liste={p.altyazilar} vurgu={vurgu} aktif={aktif} />
+        <MedyaKredisi sahneler={p.sahneler} />
       </AbsoluteFill>
       <Flas kareler={flaslar} />
       <AbsoluteFill style={{backgroundImage: `url(${staticFile('gren.png')})`, backgroundPosition: `${(f * 137) % 512}px ${(f * 251) % 512}px`,

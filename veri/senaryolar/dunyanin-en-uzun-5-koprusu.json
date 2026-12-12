@@ -20,7 +20,10 @@
       "deger": 79.7,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Beşinci sırada Çin'deki Weinan Weihe Köprüsü. Yaklaşık seksen kilometre. Üzerinden hızlı tren geçiyor."
+      "anlatim": "Beşinci sırada Çin'deki Weinan Weihe Köprüsü. Yaklaşık seksen kilometre. Üzerinden hızlı tren geçiyor.",
+      "gorsel": {
+        "ara": "long bridge train china"
+      }
     },
     {
       "ad": "Cangde Köprüsü",
@@ -32,7 +35,10 @@
       "deger": 105.8,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Dördüncü sırada Cangde Köprüsü. Yaklaşık yüz altı kilometre. Pekin–Şanghay hızlı tren hattının bir parçası."
+      "anlatim": "Dördüncü sırada Cangde Köprüsü. Yaklaşık yüz altı kilometre. Pekin–Şanghay hızlı tren hattının bir parçası.",
+      "gorsel": {
+        "ara": "high speed railway bridge"
+      }
     },
     {
       "ad": "Tianjin Köprüsü",
@@ -44,7 +50,10 @@
       "deger": 113.7,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Üçüncü sırada Tianjin Köprüsü. Yaklaşık yüz on dört kilometre."
+      "anlatim": "Üçüncü sırada Tianjin Köprüsü. Yaklaşık yüz on dört kilometre.",
+      "gorsel": {
+        "ara": "long bridge aerial china"
+      }
     },
     {
       "ad": "Changhua–Kaohsiung Köprüsü",
@@ -56,7 +65,10 @@
       "deger": 157.3,
       "birim": "km",
       "zirve": false,
-      "anlatim": "İkinci sırada Tayvan'daki Changhua–Kaohsiung köprüsü. Yaklaşık yüz elli yedi kilometre."
+      "anlatim": "İkinci sırada Tayvan'daki Changhua–Kaohsiung köprüsü. Yaklaşık yüz elli yedi kilometre.",
+      "gorsel": {
+        "ara": "taiwan high speed rail"
+      }
     },
     {
       "ad": "Danyang–Kunshan Köprüsü",
@@ -68,7 +80,10 @@
       "deger": 164.8,
       "birim": "km",
       "zirve": false,
-      "anlatim": "Ve birinci sırada Danyang–Kunshan Köprüsü! Tam yüz altmış beş kilometre. İstanbul'dan neredeyse Bursa'ya kadar uzanabilirdi."
+      "anlatim": "Ve birinci sırada Danyang–Kunshan Köprüsü! Tam yüz altmış beş kilometre. İstanbul'dan neredeyse Bursa'ya kadar uzanabilirdi.",
+      "gorsel": {
+        "ara": "high speed train bridge aerial"
+      }
     }
   ],
   "kapanis": "Bu köprülerden birinde yolculuk yapmak ister miydin? Yorumlara yaz, takip et.",

@@ -18,7 +18,11 @@
         -73.986
       ],
       "etiket": "Empire State – New York",
-      "aciklama": "Efsane! New York'taki Empire State Binası'na her yıl ortalama yirmi kez yıldırım düşüyor."
+      "aciklama": "Efsane! New York'taki Empire State Binası'na her yıl ortalama yirmi kez yıldırım düşüyor.",
+      "gorsel": {
+        "ara": "lightning strike storm night",
+        "wiki": "Empire State Building lightning"
+      }
     },
     {
       "iddia": "Everest Dağı her yıl biraz daha yükseliyor.",
@@ -28,7 +32,11 @@
         86.925
       ],
       "etiket": "Everest – Nepal",
-      "aciklama": "Gerçek! Hindistan levhası Asya'ya doğru itmeye devam ettiği için Everest her yıl birkaç milimetre yükseliyor."
+      "aciklama": "Gerçek! Hindistan levhası Asya'ya doğru itmeye devam ettiği için Everest her yıl birkaç milimetre yükseliyor.",
+      "gorsel": {
+        "ara": "mount everest snow peak",
+        "wiki": "Mount Everest"
+      }
     },
     {
       "iddia": "Ekvatorun bir tarafında lavabodaki su ters yöne döner.",
@@ -38,7 +46,10 @@
         -78.47
       ],
       "etiket": "Ekvator çizgisi – Ekvador",
-      "aciklama": "Efsane! Dünya'nın dönüşünün etkisi bir lavabo için çok küçük. Suyun yönünü lavabonun şekli ve suyun nasıl döküldüğü belirliyor."
+      "aciklama": "Efsane! Dünya'nın dönüşünün etkisi bir lavabo için çok küçük. Suyun yönünü lavabonun şekli ve suyun nasıl döküldüğü belirliyor.",
+      "gorsel": {
+        "ara": "water swirl sink drain"
+      }
     }
   ],
   "kapanis": "Kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",

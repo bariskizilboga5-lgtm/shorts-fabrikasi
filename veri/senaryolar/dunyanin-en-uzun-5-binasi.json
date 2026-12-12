@@ -20,7 +20,11 @@
       "deger": 599,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Beşinci sırada Çin'in Şenzen şehrindeki Ping An Finans Merkezi var. Beş yüz doksan dokuz metre."
+      "anlatim": "Beşinci sırada Çin'in Şenzen şehrindeki Ping An Finans Merkezi var. Beş yüz doksan dokuz metre.",
+      "gorsel": {
+        "ara": "shenzhen skyline",
+        "wiki": "Ping An Finance Centre"
+      }
     },
     {
       "ad": "Abraj Al-Bait Saat Kulesi",
@@ -32,7 +36,11 @@
       "deger": 601,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Dördüncü sırada Mekke'deki saat kulesi. Altı yüz bir metre. Dünyanın en büyük saat kadranlarından birine sahip."
+      "anlatim": "Dördüncü sırada Mekke'deki saat kulesi. Altı yüz bir metre. Dünyanın en büyük saat kadranlarından birine sahip.",
+      "gorsel": {
+        "ara": "mecca clock tower",
+        "wiki": "Abraj Al Bait"
+      }
     },
     {
       "ad": "Şanghay Kulesi",
@@ -44,7 +52,11 @@
       "deger": 632,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Üçüncü sırada Şanghay Kulesi. Altı yüz otuz iki metre. Kendi etrafında kıvrılan şekliyle rüzgârı yumuşatıyor."
+      "anlatim": "Üçüncü sırada Şanghay Kulesi. Altı yüz otuz iki metre. Kendi etrafında kıvrılan şekliyle rüzgârı yumuşatıyor.",
+      "gorsel": {
+        "ara": "shanghai skyline",
+        "wiki": "Shanghai Tower"
+      }
     },
     {
       "ad": "Merdeka 118",
@@ -56,7 +68,11 @@
       "deger": 679,
       "birim": "m",
       "zirve": false,
-      "anlatim": "İkinci sırada Malezya'daki Merdeka yüz on sekiz. Yaklaşık altı yüz yetmiş dokuz metre. Dünyanın en yeni dev gökdelenlerinden biri."
+      "anlatim": "İkinci sırada Malezya'daki Merdeka yüz on sekiz. Yaklaşık altı yüz yetmiş dokuz metre. Dünyanın en yeni dev gökdelenlerinden biri.",
+      "gorsel": {
+        "ara": "kuala lumpur skyline",
+        "wiki": "Merdeka 118"
+      }
     },
     {
       "ad": "Burj Halife",
@@ -68,7 +84,11 @@
       "deger": 828,
       "birim": "m",
       "zirve": false,
-      "anlatim": "Ve birinci sırada Dubai'deki Burj Halife! Tam sekiz yüz yirmi sekiz metre. Tepesinde güneş, aşağıdakilerden birkaç dakika daha geç batıyor."
+      "anlatim": "Ve birinci sırada Dubai'deki Burj Halife! Tam sekiz yüz yirmi sekiz metre. Tepesinde güneş, aşağıdakilerden birkaç dakika daha geç batıyor.",
+      "gorsel": {
+        "ara": "burj khalifa dubai",
+        "wiki": "Burj Khalifa"
+      }
     }
   ],
   "kapanis": "Sence hangisinin tepesine çıkmak en korkutucu olurdu? Yorumlara yaz, takip et.",

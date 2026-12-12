@@ -23,7 +23,10 @@
         119.49
       ],
       "etiket": "Komodo Adası – Endonezya",
-      "aciklama": "Cevap Endonezya! Dünyanın en büyük kertenkelesi, sadece birkaç adada yaşıyor."
+      "aciklama": "Cevap Endonezya! Dünyanın en büyük kertenkelesi, sadece birkaç adada yaşıyor.",
+      "gorsel": {
+        "ara": "komodo dragon"
+      }
     },
     {
       "soru": "Kara mamba hangi kıtada yaşar?",
@@ -39,7 +42,10 @@
         36.8
       ],
       "etiket": "Doğu Afrika",
-      "aciklama": "Cevap Afrika! Adı derisinden değil, ağzının içindeki siyah renkten geliyor."
+      "aciklama": "Cevap Afrika! Adı derisinden değil, ağzının içindeki siyah renkten geliyor.",
+      "gorsel": {
+        "ara": "black mamba snake"
+      }
     },
     {
       "soru": "Ornitorenk doğal olarak hangi ülkede yaşar?",
@@ -55,7 +61,10 @@
         147.0
       ],
       "etiket": "Tazmanya – Avustralya",
-      "aciklama": "Cevap Avustralya! Yumurtlayan bu memelinin erkekleri zehirli bir mahmuza sahip."
+      "aciklama": "Cevap Avustralya! Yumurtlayan bu memelinin erkekleri zehirli bir mahmuza sahip.",
+      "gorsel": {
+        "ara": "platypus"
+      }
     },
     {
       "soru": "Ve son soru: Jaguarlar hangi kıtada yaşar?",
@@ -71,7 +80,10 @@
         -57.0
       ],
       "etiket": "Pantanal – Brezilya",
-      "aciklama": "Cevap Güney Amerika! Jaguarlar Amerika kıtasının en büyük kedileri."
+      "aciklama": "Cevap Güney Amerika! Jaguarlar Amerika kıtasının en büyük kedileri.",
+      "gorsel": {
+        "ara": "jaguar wild cat"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",

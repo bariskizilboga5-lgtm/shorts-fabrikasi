@@ -17,7 +17,10 @@
         -6.89
       ],
       "etiket": "Palos – İspanya",
-      "aciklama": "Efsane! Eğitimli Avrupalılar Dünya'nın yuvarlak olduğunu antik Yunan'dan beri biliyordu. Tartışma, Dünya'nın ne kadar büyük olduğu üzerineydi."
+      "aciklama": "Efsane! Eğitimli Avrupalılar Dünya'nın yuvarlak olduğunu antik Yunan'dan beri biliyordu. Tartışma, Dünya'nın ne kadar büyük olduğu üzerineydi.",
+      "gorsel": {
+        "ara": "sailing ship ocean old"
+      }
     },
     {
       "iddia": "Çin Seddi tek parça, kesintisiz bir duvardır.",
@@ -27,7 +30,11 @@
         116.57
       ],
       "etiket": "Çin Seddi – Pekin",
-      "aciklama": "Efsane! Çin Seddi, farklı dönemlerde farklı hanedanların yaptırdığı birçok duvar ve savunma hattından oluşuyor."
+      "aciklama": "Efsane! Çin Seddi, farklı dönemlerde farklı hanedanların yaptırdığı birçok duvar ve savunma hattından oluşuyor.",
+      "gorsel": {
+        "ara": "great wall of china",
+        "wiki": "Great Wall of China Mutianyu"
+      }
     },
     {
       "iddia": "Eyfel Kulesi başlangıçta geçici bir yapı olarak planlandı.",
@@ -37,7 +44,11 @@
         2.294
       ],
       "etiket": "Eyfel Kulesi – Paris",
-      "aciklama": "Gerçek! Kulenin yirmi yıl sonra sökülmesi planlanıyordu. Telsiz anteni olarak işe yaradığı için yerinde kaldı."
+      "aciklama": "Gerçek! Kulenin yirmi yıl sonra sökülmesi planlanıyordu. Telsiz anteni olarak işe yaradığı için yerinde kaldı.",
+      "gorsel": {
+        "ara": "eiffel tower paris",
+        "wiki": "Eiffel Tower from Champ de Mars"
+      }
     }
   ],
   "kapanis": "Bunlardan hangisini biliyordun? Yorumlara yaz ve takip et!",

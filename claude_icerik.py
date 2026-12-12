@@ -27,26 +27,38 @@ BASLIK = {
     "required": ["ust", "ana", "vurgu"], "additionalProperties": False,
 }
 
+GORSEL = {
+    "type": "object",
+    "description": "videoda gösterilecek gerçek görüntü için arama terimleri",
+    "properties": {
+        "ara": {"type": "string", "description": "stok video/fotoğraf sitesinde aranacak 2-4 kelimelik İNGİLİZCE terim (ör. 'sahara desert dunes aerial')"},
+        "wiki": {"type": "string", "description": "belirli bir yapı/yer ise Wikimedia Commons'taki İngilizce adı (ör. 'Burj Khalifa'); genel bir konuysa boş bırak"},
+    },
+    "required": ["ara", "wiki"], "additionalProperties": False,
+}
+
 OGE = {
     "siralama": {
         "type": "object",
         "properties": {"ad": {"type": "string"}, "yer": {"type": "string"}, "konum": KONUM,
                        "deger": {"type": "number"}, "birim": {"type": "string"}, "anlatim": {"type": "string"},
-                       "zirve": {"type": "boolean", "description": "öğe bir dağ zirvesiyse true, değilse false"}},
-        "required": ["ad", "yer", "konum", "deger", "birim", "anlatim", "zirve"], "additionalProperties": False,
+                       "zirve": {"type": "boolean", "description": "öğe bir dağ zirvesiyse true, değilse false"},
+                       "gorsel": GORSEL},
+        "required": ["ad", "yer", "konum", "deger", "birim", "anlatim", "zirve", "gorsel"], "additionalProperties": False,
     },
     "quiz": {
         "type": "object",
         "properties": {"soru": {"type": "string"}, "secenekler": {"type": "array", "items": {"type": "string"}},
                        "dogru": {"type": "integer"}, "konum": KONUM, "etiket": {"type": "string"},
-                       "aciklama": {"type": "string"}},
-        "required": ["soru", "secenekler", "dogru", "konum", "etiket", "aciklama"], "additionalProperties": False,
+                       "aciklama": {"type": "string"}, "gorsel": GORSEL},
+        "required": ["soru", "secenekler", "dogru", "konum", "etiket", "aciklama", "gorsel"], "additionalProperties": False,
     },
     "efsane": {
         "type": "object",
         "properties": {"iddia": {"type": "string"}, "karar": {"type": "string", "enum": ["efsane", "gercek"]},
-                       "konum": KONUM, "etiket": {"type": "string"}, "aciklama": {"type": "string"}},
-        "required": ["iddia", "karar", "konum", "etiket", "aciklama"], "additionalProperties": False,
+                       "konum": KONUM, "etiket": {"type": "string"}, "aciklama": {"type": "string"},
+                       "gorsel": GORSEL},
+        "required": ["iddia", "karar", "konum", "etiket", "aciklama", "gorsel"], "additionalProperties": False,
     },
 }
 
@@ -83,6 +95,9 @@ Genel kurallar:
   ana en fazla 9 karakter, vurgu en fazla 7 karakter. İzleyiciyi ilk saniyede durduracak bir soru ya da iddia olsun.
 - kanca: ilk 2 saniyede izleyiciyi durduracak tek kısa cümle (en fazla 12 kelime).
 - kapanis: kısa harekete geçirici cümle (yorum yaz / takip et).
+- gorsel: her öğe ekranda gerçek bir video/fotoğrafla gösterilir. ara: o öğeyi en iyi anlatan, stok sitelerinde
+  bulunabilecek İngilizce arama terimi. wiki: öğe belirli bir yapı ya da yerse (bina, köprü, stadyum, şelale) Wikimedia
+  Commons'taki İngilizce adı, genel bir konuysa (hayvan, yemek, çöl) boş "". Quiz'de görüntü cevaptan sonra gösterilir.
 - yayin.baslik: emoji ve #shorts içeren merak uyandıran YouTube başlığı (en fazla 90 karakter).
 - yayin.etiketler: 5-7 adet, # olmadan, küçük harf.
 - Emoji sadece yayin.baslik içinde olsun, seslendirilecek metinlerde olmasın.

@@ -17,7 +17,10 @@
         147.7
       ],
       "etiket": "Büyük Set Resifi – Avustralya",
-      "aciklama": "Gerçek! İlk köpekbalıkları yaklaşık dört yüz elli milyon yıl önce yaşıyordu. Bilinen ilk ağaçlar ise yaklaşık üç yüz seksen beş milyon yıl önce çıktı."
+      "aciklama": "Gerçek! İlk köpekbalıkları yaklaşık dört yüz elli milyon yıl önce yaşıyordu. Bilinen ilk ağaçlar ise yaklaşık üç yüz seksen beş milyon yıl önce çıktı.",
+      "gorsel": {
+        "ara": "shark underwater swimming"
+      }
     },
     {
       "iddia": "Kutup ayılarının derisi beyazdır.",
@@ -27,7 +30,10 @@
         15.6
       ],
       "etiket": "Svalbard – Norveç",
-      "aciklama": "Efsane! Kutup ayılarının derisi siyah. Tüyleri ise şeffaf, ışığı dağıttığı için beyaz görünüyor."
+      "aciklama": "Efsane! Kutup ayılarının derisi siyah. Tüyleri ise şeffaf, ışığı dağıttığı için beyaz görünüyor.",
+      "gorsel": {
+        "ara": "polar bear arctic ice"
+      }
     },
     {
       "iddia": "Flamingolar pembe doğar.",
@@ -37,7 +43,10 @@
         36.09
       ],
       "etiket": "Nakuru Gölü – Kenya",
-      "aciklama": "Efsane! Yavrular gri ya da beyaz doğuyor. Pembe renk, yedikleri karides ve alglerdeki boyalardan geliyor."
+      "aciklama": "Efsane! Yavrular gri ya da beyaz doğuyor. Pembe renk, yedikleri karides ve alglerdeki boyalardan geliyor.",
+      "gorsel": {
+        "ara": "flamingos lake pink"
+      }
     }
   ],
   "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",

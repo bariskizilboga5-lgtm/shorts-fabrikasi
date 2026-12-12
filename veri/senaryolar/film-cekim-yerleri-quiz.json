@@ -23,7 +23,11 @@
         175.68
       ],
       "etiket": "Hobbit Köyü – Yeni Zelanda",
-      "aciklama": "Cevap Yeni Zelanda! Hobbit köyünün seti bugün bile ziyaret edilebiliyor."
+      "aciklama": "Cevap Yeni Zelanda! Hobbit köyünün seti bugün bile ziyaret edilebiliyor.",
+      "gorsel": {
+        "ara": "new zealand green hills",
+        "wiki": "Hobbiton Movie Set"
+      }
     },
     {
       "soru": "Star Wars'taki çöl gezegeni Tatooine nerede çekildi?",
@@ -39,7 +43,11 @@
         9.97
       ],
       "etiket": "Matmata – Tunus",
-      "aciklama": "Cevap Tunus! Gezegenin adı da yakındaki Tataouine kasabasından geliyor."
+      "aciklama": "Cevap Tunus! Gezegenin adı da yakındaki Tataouine kasabasından geliyor.",
+      "gorsel": {
+        "ara": "tunisia desert village",
+        "wiki": "Hotel Sidi Driss Matmata"
+      }
     },
     {
       "soru": "Game of Thrones'taki Kral Toprakları nerede çekildi?",
@@ -55,7 +63,11 @@
         18.09
       ],
       "etiket": "Dubrovnik – Hırvatistan",
-      "aciklama": "Cevap Hırvatistan! Dubrovnik'in surları, dizinin başkentine dönüştü."
+      "aciklama": "Cevap Hırvatistan! Dubrovnik'in surları, dizinin başkentine dönüştü.",
+      "gorsel": {
+        "ara": "dubrovnik old town",
+        "wiki": "Dubrovnik old town walls"
+      }
     },
     {
       "soru": "Ve son soru: Mamma Mia! filmi hangi ülkede çekildi?",
@@ -71,7 +83,11 @@
         23.72
       ],
       "etiket": "Skopelos – Yunanistan",
-      "aciklama": "Cevap Yunanistan! Filmin çoğu Skopelos adasında çekildi."
+      "aciklama": "Cevap Yunanistan! Filmin çoğu Skopelos adasında çekildi.",
+      "gorsel": {
+        "ara": "greek island sea",
+        "wiki": "Agios Ioannis Kastri Skopelos"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? En sevdiğin filmi yorumlara yaz!",

@@ -17,7 +17,11 @@
         -0.28
       ],
       "etiket": "Wembley – Londra",
-      "aciklama": "Efsane! Kaleci dışındaki oyuncular bir maçta genelde on ila on iki kilometre koşuyor."
+      "aciklama": "Efsane! Kaleci dışındaki oyuncular bir maçta genelde on ila on iki kilometre koşuyor.",
+      "gorsel": {
+        "ara": "football player running stadium",
+        "wiki": "Wembley Stadium"
+      }
     },
     {
       "iddia": "Brezilya bütün Dünya Kupalarına katılan tek ülkedir.",
@@ -27,7 +31,11 @@
         -43.23
       ],
       "etiket": "Rio de Janeiro – Brezilya",
-      "aciklama": "Gerçek! Brezilya, ilk turnuvadan bu yana hiçbir Dünya Kupası'nı kaçırmayan tek milli takım."
+      "aciklama": "Gerçek! Brezilya, ilk turnuvadan bu yana hiçbir Dünya Kupası'nı kaçırmayan tek milli takım.",
+      "gorsel": {
+        "ara": "brazil football fans",
+        "wiki": "Maracanã Stadium"
+      }
     },
     {
       "iddia": "Modern futbolun kuralları İngiltere'de yazıldı.",
@@ -37,7 +45,10 @@
         -0.12
       ],
       "etiket": "Londra – İngiltere",
-      "aciklama": "Gerçek! İlk resmi kurallar on dokuzuncu yüzyılda Londra'da kurulan İngiltere Futbol Federasyonu tarafından yazıldı."
+      "aciklama": "Gerçek! İlk resmi kurallar on dokuzuncu yüzyılda Londra'da kurulan İngiltere Futbol Federasyonu tarafından yazıldı.",
+      "gorsel": {
+        "ara": "football match stadium crowd"
+      }
     }
   ],
   "kapanis": "Hangisini biliyordun? Yorumlara yaz ve takip et!",

@@ -23,7 +23,11 @@
         12.49
       ],
       "etiket": "Roma – İtalya",
-      "aciklama": "Cevap Roma! Yaklaşık iki bin yıllık bu arena, binlerce seyirci alıyordu."
+      "aciklama": "Cevap Roma! Yaklaşık iki bin yıllık bu arena, binlerce seyirci alıyordu.",
+      "gorsel": {
+        "ara": "colosseum rome",
+        "wiki": "Colosseum in Rome"
+      }
     },
     {
       "soru": "Big Ben hangi şehirde?",
@@ -39,7 +43,11 @@
         -0.12
       ],
       "etiket": "Londra – İngiltere",
-      "aciklama": "Cevap Londra! Aslında Big Ben, kulenin içindeki büyük çanın adı."
+      "aciklama": "Cevap Londra! Aslında Big Ben, kulenin içindeki büyük çanın adı.",
+      "gorsel": {
+        "ara": "big ben london",
+        "wiki": "Elizabeth Tower Big Ben"
+      }
     },
     {
       "soru": "Özgürlük Heykeli hangi şehirde?",
@@ -55,7 +63,11 @@
         -74.04
       ],
       "etiket": "New York – ABD",
-      "aciklama": "Cevap New York! İlginç olan, heykel Fransa'nın bir hediyesiydi."
+      "aciklama": "Cevap New York! İlginç olan, heykel Fransa'nın bir hediyesiydi.",
+      "gorsel": {
+        "ara": "statue of liberty",
+        "wiki": "Statue of Liberty"
+      }
     },
     {
       "soru": "Ve son soru: Sagrada Familia hangi şehirde?",
@@ -71,7 +83,11 @@
         2.17
       ],
       "etiket": "Barselona – İspanya",
-      "aciklama": "Cevap Barselona! Yapımı yüz kırk yılı aşkın süredir devam ediyor."
+      "aciklama": "Cevap Barselona! Yapımı yüz kırk yılı aşkın süredir devam ediyor.",
+      "gorsel": {
+        "ara": "sagrada familia barcelona",
+        "wiki": "Sagrada Família"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",

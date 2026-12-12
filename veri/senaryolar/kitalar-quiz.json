@@ -23,7 +23,10 @@
         -40.0
       ],
       "etiket": "Grönland",
-      "aciklama": "Cevap Kuzey Amerika! Danimarka'ya bağlı olsa da coğrafi olarak Kuzey Amerika'da."
+      "aciklama": "Cevap Kuzey Amerika! Danimarka'ya bağlı olsa da coğrafi olarak Kuzey Amerika'da.",
+      "gorsel": {
+        "ara": "greenland icebergs"
+      }
     },
     {
       "soru": "Madagaskar hangi kıtaya bağlı?",
@@ -39,7 +42,10 @@
         46.8
       ],
       "etiket": "Madagaskar",
-      "aciklama": "Cevap Afrika! Madagaskar, Afrika'nın doğu kıyısının açıklarında."
+      "aciklama": "Cevap Afrika! Madagaskar, Afrika'nın doğu kıyısının açıklarında.",
+      "gorsel": {
+        "ara": "madagascar baobab trees"
+      }
     },
     {
       "soru": "Yeni Zelanda hangi kıtada sayılır?",
@@ -55,7 +61,10 @@
         174.0
       ],
       "etiket": "Yeni Zelanda",
-      "aciklama": "Cevap Okyanusya! Avustralya ile birlikte bu kıtada yer alıyor."
+      "aciklama": "Cevap Okyanusya! Avustralya ile birlikte bu kıtada yer alıyor.",
+      "gorsel": {
+        "ara": "new zealand mountains lake"
+      }
     },
     {
       "soru": "Ve son soru: Kazakistan'ın büyük kısmı hangi kıtada?",
@@ -71,7 +80,10 @@
         67.0
       ],
       "etiket": "Kazakistan",
-      "aciklama": "Cevap Asya! Ama küçük bir kısmı Avrupa'da kalıyor."
+      "aciklama": "Cevap Asya! Ama küçük bir kısmı Avrupa'da kalıyor.",
+      "gorsel": {
+        "ara": "kazakhstan steppe"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",

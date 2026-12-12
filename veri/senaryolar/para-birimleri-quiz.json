@@ -23,7 +23,10 @@
         139.69
       ],
       "etiket": "Japonya",
-      "aciklama": "Cevap Japonya! Çin'in para birimi ise yuan."
+      "aciklama": "Cevap Japonya! Çin'in para birimi ise yuan.",
+      "gorsel": {
+        "ara": "tokyo city night"
+      }
     },
     {
       "soru": "Rupi hangi ülkenin para birimi?",
@@ -39,7 +42,10 @@
         77.21
       ],
       "etiket": "Hindistan",
-      "aciklama": "Cevap Hindistan! Rupi adı farklı biçimlerde birkaç Asya ülkesinde de kullanılıyor."
+      "aciklama": "Cevap Hindistan! Rupi adı farklı biçimlerde birkaç Asya ülkesinde de kullanılıyor.",
+      "gorsel": {
+        "ara": "india street market"
+      }
     },
     {
       "soru": "Real hangi ülkenin para birimi?",
@@ -55,7 +61,10 @@
         -47.88
       ],
       "etiket": "Brezilya",
-      "aciklama": "Cevap Brezilya! Real, Portekizcede kraliyet anlamına geliyor."
+      "aciklama": "Cevap Brezilya! Real, Portekizcede kraliyet anlamına geliyor.",
+      "gorsel": {
+        "ara": "rio de janeiro city aerial"
+      }
     },
     {
       "soru": "Ve son soru: Sterlin hangi ülkenin para birimi?",
@@ -71,7 +80,10 @@
         -0.13
       ],
       "etiket": "Birleşik Krallık",
-      "aciklama": "Cevap Birleşik Krallık! Sterlin, bugün hâlâ kullanılan en eski para birimlerinden biri."
+      "aciklama": "Cevap Birleşik Krallık! Sterlin, bugün hâlâ kullanılan en eski para birimlerinden biri.",
+      "gorsel": {
+        "ara": "london city skyline"
+      }
     }
   ],
   "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
