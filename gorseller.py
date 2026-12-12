@@ -25,6 +25,10 @@ KOK = Path(__file__).resolve().parent
 ONBELLEK = KOK / "onbellek" / "medya"
 UA = {"User-Agent": "ShortsFabrikasi/1.0 (otomatik egitim videolari)"}
 EN_FAZLA_MB = 90
+# Wikimedia'da istenmeyen fotoğraf türleri (dosya adına göre)
+YASAK_KELIMELER = ("map", "harita", "logo", "flag", "diagram", "plan", "coat of arms", "detail", "interior", "inside",
+                   "lobby", "plaque", "sign ", "construction", "model", "drawing", "stamp", "coin", "closeup", "close-up",
+                   "clock face", "night lights", "panorama", "svg")
 
 
 def _anahtar() -> str:
@@ -134,7 +138,7 @@ def wikimedia_foto(sorgu: str) -> dict | None:
         return None
     veri = _getir_json("https://commons.wikimedia.org/w/api.php", {
         "action": "query", "format": "json", "generator": "search", "gsrsearch": f"{sorgu} filetype:bitmap",
-        "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
+        "gsrnamespace": 6, "gsrlimit": 20, "prop": "imageinfo", "iiprop": "url|size|mime|extmetadata",
         "iiurlwidth": 1800})
     sayfalar = list(((veri or {}).get("query") or {}).get("pages", {}).values())
     if not sayfalar:
@@ -146,11 +150,22 @@ def wikimedia_foto(sorgu: str) -> dict | None:
         meta = ii.get("extmetadata", {})
         lisans = _metin(meta.get("LicenseShortName", {}).get("value", ""))
         ad = p.get("title", "").lower()
-        return (ii.get("mime") in ("image/jpeg", "image/png", "image/webp") and ii.get("width", 0) >= 1200
-                and ii.get("height", 0) >= 800 and lisans and "fair use" not in lisans.lower()
-                and not any(k in ad for k in ("map", "harita", "logo", "flag", "diagram", "plan", "coat of arms")))
+        return (ii.get("mime") in ("image/jpeg", "image/png", "image/webp") and min(ii.get("width", 0), ii.get("height", 0)) >= 900
+                and lisans and "fair use" not in lisans.lower()
+                and not any(k in ad for k in YASAK_KELIMELER))
 
-    for p in [p for p in sayfalar if uygun(p)][:3]:
+    kelimeler = [k for k in re.findall(r"\w+", sorgu.lower()) if len(k) > 2]
+
+    def puan(p):
+        # dikey kadraja en iyi oturan, aramayla en ilgili, bütünü gösteren fotoğraf
+        ii = p["imageinfo"][0]
+        oran = ii.get("height", 0) / max(1, ii.get("width", 1))
+        ad = p.get("title", "").lower()
+        dikeylik = 3.0 if oran >= 1.15 else 1.5 if oran >= 0.9 else 0.0
+        ilgi = sum(k in ad for k in kelimeler) / max(1, len(kelimeler))
+        return dikeylik + 2.0 * ilgi - 0.15 * p.get("index", 12)
+
+    for p in sorted((p for p in sayfalar if uygun(p)), key=puan, reverse=True)[:3]:
         ii = p["imageinfo"][0]
         meta = ii.get("extmetadata", {})
         yazar = _metin(meta.get("Artist", {}).get("value", "")) or "Wikimedia Commons"
