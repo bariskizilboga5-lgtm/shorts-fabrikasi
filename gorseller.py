@@ -82,6 +82,21 @@ def _indir(url: str, hedef: Path) -> bool:
 
 
 # ----------------------------------------------------------------- Pixabay
+# Aramada konuyu belirlemeyen genel kelimeler; geri kalan her kelime görüntünün etiketlerinde geçmeli
+GENEL_KELIMELER = {"aerial", "view", "drone", "underwater", "wild", "wildlife", "animal", "animals", "city", "skyline",
+                   "night", "sunset", "landscape", "nature", "close", "closeup", "beautiful", "old", "red", "blue",
+                   "green", "pink", "dark", "deep", "and", "the", "with", "from", "street", "food", "dish"}
+
+
+def _ilgili(sorgu: str, etiketler: str) -> bool:
+    """Görüntünün etiketleri aramanın asıl konusunu içeriyor mu? (ör. 'komodo dragon' -> 'komodo' şart)"""
+    onemli = [k for k in re.findall(r"[a-zçğıöşü]+", sorgu.lower()) if len(k) > 2 and k not in GENEL_KELIMELER]
+    if not onemli:
+        return True
+    et = etiketler.lower()
+    # tekil/çoğul farkını tolere et (shark/sharks, tomato/tomatoes)
+    return all(k in et or k.rstrip("s") in et or k.rstrip("es") in et for k in onemli)
+
 def pixabay_video(sorgu: str, dil: str = "en", en_az_sn: float = 6) -> dict | None:
     if not _anahtar() or not sorgu:
         return None
@@ -100,7 +115,7 @@ def pixabay_video(sorgu: str, dil: str = "en", en_az_sn: float = 6) -> dict | No
         netlik = min(1.0, (w if dikey else y) / (1080 if dikey else 1920))
         return netlik * 2 + (1.5 if dikey else 0) + min(h.get("downloads", 0), 50000) / 50000
 
-    adaylar = sorted((h for h in veri["hits"] if puan(h) >= 0), key=puan, reverse=True)
+    adaylar = sorted((h for h in veri["hits"] if puan(h) >= 0 and _ilgili(sorgu, h.get("tags", ""))), key=puan, reverse=True)
     for h in adaylar[:3]:
         v = h["videos"]["large"]
         if v.get("size", 0) > EN_FAZLA_MB << 20:
@@ -120,7 +135,7 @@ def pixabay_foto(sorgu: str, dil: str = "en") -> dict | None:
         "safesearch": "true", "order": "popular", "min_width": 1200})
     if not veri or not veri.get("hits"):
         return None
-    adaylar = sorted(veri["hits"], key=lambda h: (h["imageHeight"] > h["imageWidth"], h.get("likes", 0)), reverse=True)
+    adaylar = sorted((h for h in veri["hits"] if _ilgili(sorgu, h.get("tags", ""))), key=lambda h: (h["imageHeight"] > h["imageWidth"], h.get("likes", 0)), reverse=True)
     for h in adaylar[:3]:
         hedef = ONBELLEK / f"px-f-{h['id']}.jpg"
         if _indir(h["largeImageURL"], hedef):
