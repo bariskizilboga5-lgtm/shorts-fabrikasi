@@ -279,7 +279,12 @@ def medya_hazirla(sahneler: list[dict], is_klasoru: Path, vid: str) -> list[str]
         ad = f"medya/{i}{uzanti}"
         (is_klasoru / "medya").mkdir(exist_ok=True)
         shutil.copy(m["yol"], is_klasoru / ad)
-        sahne["medya"] = {"src": f"is/{vid}/{ad}", "tur": m["tur"], "bas": bas,
+        oran = 0.5625
+        if m["tur"] == "foto":
+            from PIL import Image
+            with Image.open(m["yol"]) as im:
+                oran = im.width / im.height
+        sahne["medya"] = {"src": f"is/{vid}/{ad}", "tur": m["tur"], "bas": bas, "oran": round(oran, 3),
                           "sureKare": kare(m.get("sure", 0)) if m["tur"] == "video" else 0, "kredi": m["kredi"]}
         if m["kredi"] not in krediler:
             krediler.append(m["kredi"])

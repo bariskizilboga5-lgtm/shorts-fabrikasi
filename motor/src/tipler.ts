@@ -4,7 +4,7 @@ export type Kelime = {metin: string; kare: number; vurgu: boolean};
 export type Altyazi = {bas: number; bit: number; kelimeler: Kelime[]};
 export type Pin = {bas: number; bit: number; x: number; y: number; h: number; etiket?: string};
 
-export type Medya = {src: string; tur: 'video' | 'foto'; bas: number; sureKare: number; kredi: string};
+export type Medya = {src: string; tur: 'video' | 'foto'; bas: number; sureKare: number; kredi: string; oran?: number};
 type Ortak = {bas: number; bit: number; medya?: Medya};
 export type BaslikSahne = Ortak & {tur: 'baslik'; ust: string; ana: string; vurgu: string};
 export type SiraSahne = Ortak & {

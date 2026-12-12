@@ -148,6 +148,51 @@ def _metin(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", "", s or ""))).strip()
 
 
+def _commons_dosya(dosya_adi: str) -> dict | None:
+    """Commons'taki bir dosyayı lisansı uygunsa indirir."""
+    veri = _getir_json("https://commons.wikimedia.org/w/api.php", {
+        "action": "query", "format": "json", "titles": f"File:{dosya_adi}", "prop": "imageinfo",
+        "iiprop": "url|size|mime|extmetadata", "iiurlwidth": 1800})
+    sayfa = next(iter(((veri or {}).get("query") or {}).get("pages", {}).values()), None)
+    if not sayfa or "missing" in sayfa or not sayfa.get("imageinfo"):
+        return None  # Commons'ta yok (ör. Vikipedi'ye yüklenmiş telifli görsel)
+    ii = sayfa["imageinfo"][0]
+    meta = ii.get("extmetadata", {})
+    lisans = _metin(meta.get("LicenseShortName", {}).get("value", ""))
+    if (not lisans or "fair use" in lisans.lower() or ii.get("mime") not in ("image/jpeg", "image/png", "image/webp")
+            or min(ii.get("width", 0), ii.get("height", 0)) < 700):
+        return None
+    yazar = _metin(meta.get("Artist", {}).get("value", "")) or "Wikimedia Commons"
+    hedef = ONBELLEK / f"wm-{_ozet(sayfa['title'])}.jpg"
+    if not _indir(ii.get("thumburl") or ii["url"], hedef):
+        return None
+    return {"yol": hedef, "tur": "foto", "kredi": f"{yazar[:60]} / Wikimedia Commons ({lisans})",
+            "kaynak": ii.get("descriptionurl", "")}
+
+
+def vikipedi_ana_foto(konu: str) -> dict | None:
+    """Konunun İngilizce Vikipedi makalesindeki ana fotoğraf: editörlerin seçtiği, konuyu en iyi gösteren görsel."""
+    if not konu:
+        return None
+    api = "https://en.wikipedia.org/w/api.php"
+    veri = _getir_json(api, {"action": "query", "format": "json", "titles": konu, "redirects": 1,
+                             "prop": "pageimages", "piprop": "name"})
+    sayfa = next(iter(((veri or {}).get("query") or {}).get("pages", {}).values()), {})
+    if "missing" in sayfa or not sayfa.get("pageimage"):
+        # başlık birebir değilse en uygun makaleyi aramayla bul
+        ara = _getir_json(api, {"action": "query", "format": "json", "list": "search", "srsearch": konu, "srlimit": 1})
+        bulunan = (((ara or {}).get("query") or {}).get("search") or [{}])[0].get("title")
+        if not bulunan:
+            return None
+        veri = _getir_json(api, {"action": "query", "format": "json", "titles": bulunan, "redirects": 1,
+                                 "prop": "pageimages", "piprop": "name"})
+        sayfa = next(iter(((veri or {}).get("query") or {}).get("pages", {}).values()), {})
+    dosya = sayfa.get("pageimage")
+    if not dosya or dosya.lower().endswith((".svg", ".gif")):
+        return None
+    return _commons_dosya(dosya)
+
+
 def wikimedia_foto(sorgu: str) -> dict | None:
     if not sorgu:
         return None
@@ -207,11 +252,11 @@ def bul(gorsel: dict | None, yedek_ad: str, gereken_sn: float = 8) -> dict | Non
 
     denemeler = []
     if wiki:
-        denemeler.append(lambda: wikimedia_foto(wiki))
+        denemeler += [lambda: vikipedi_ana_foto(wiki), lambda: wikimedia_foto(wiki)]
     if ara:
         denemeler += [lambda: pixabay_video(ara, "en", min(gereken_sn, 10)), lambda: pixabay_foto(ara, "en")]
     if not wiki:
-        denemeler.append(lambda: wikimedia_foto(ara or yedek_ad))
+        denemeler += [lambda: vikipedi_ana_foto(ara or yedek_ad), lambda: wikimedia_foto(ara or yedek_ad)]
     if not ara:
         denemeler += [lambda: pixabay_video(yedek_ad, "tr", min(gereken_sn, 10)), lambda: pixabay_foto(yedek_ad, "tr")]
 

@@ -17,6 +17,25 @@ const Gorunum: React.FC<{m: Medya; bit: number; sira: number}> = ({m, bit, sira}
   const kaydir = (m.tur === 'foto' ? 40 : 12) * (ilerleme - 0.5) * yon;
   const stil: React.CSSProperties = {width: '100%', height: '100%', objectFit: 'cover'};
   const uzunluk = sure + 2;
+  // Yatay fotoğraf: ortasından kırpmak konuyu kesebilir (bina, köprü). Bunun yerine fotoğrafın tamamı,
+  // bulanık bir arka planın önünde ekranı boydan kaplayacak büyüklükte, soldan sağa yavaşça kayarak gösterilir.
+  if (m.tur === 'foto' && (m.oran ?? 0) > 1.1) {
+    const yukseklik = 1240;
+    const genislik = yukseklik * (m.oran as number);
+    const tasma = Math.max(0, genislik - 1080);
+    const x = -tasma * (yon > 0 ? ilerleme : 1 - ilerleme);
+    return (
+      <AbsoluteFill style={{opacity: opaklik}}>
+        <Img src={staticFile(m.src)} style={{...stil, filter: 'blur(40px) brightness(0.55) saturate(1.2)', transform: 'scale(1.25)'}} />
+        <div style={{position: 'absolute', top: 270, left: 0, width: genislik, height: yukseklik,
+          transform: `translateX(${x}px) scale(${1 + 0.04 * ilerleme})`, transformOrigin: 'center',
+          boxShadow: '0 30px 90px rgba(0,0,0,0.6)'}}>
+          <Img src={staticFile(m.src)} style={{width: '100%', height: '100%', objectFit: 'cover', filter: 'contrast(1.06) saturate(1.12)'}} />
+        </div>
+        <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(5,4,12,0.45) 0%, rgba(5,4,12,0) 22%, rgba(5,4,12,0) 55%, rgba(5,4,12,0.7) 100%)'}} />
+      </AbsoluteFill>
+    );
+  }
   return (
     <AbsoluteFill style={{opacity: opaklik, transform: `scale(${olcek + (1 - opaklik) * 0.08}) translateX(${kaydir}px)`,
       filter: 'contrast(1.06) saturate(1.12)'}}>
