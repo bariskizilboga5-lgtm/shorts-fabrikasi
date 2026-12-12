@@ -100,7 +100,6 @@ jobs:
           GOOGLE_TTS_API_KEY: ${{ secrets.GOOGLE_TTS_API_KEY }}
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
-          GORSELSIZ: "1"   # gerçek görüntüler önizleme onaylanana kadar kapalı; açmak için bu satırı sil
         run: python video_yap.py --yeni --adet 1 --cikti "$GITHUB_WORKSPACE/cikti/son"
 
       - name: Telefondan indirme linki (GitHub Release)
