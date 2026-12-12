@@ -1,0 +1,50 @@
+name: Yayinla (onaylanan videoyu YouTube'a yukle)
+
+# "ONAY BEKLİYOR" olarak GitHub Releases'e konmuş bir videoyu kontrol ettikten sonra YouTube'a yükler.
+on:
+  workflow_dispatch:
+    inputs:
+      etiket:
+        description: "Release etiketi (ör. video-20261213-0130-dunyanin-en-uzun-5-binasi)"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: yayinla
+  cancel-in-progress: false
+
+jobs:
+  yayinla:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Videoyu indir
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ETIKET: ${{ inputs.etiket }}
+        run: |
+          case "$ETIKET" in video-*) ;; *) echo "Geçersiz etiket"; exit 1;; esac
+          case "$ETIKET" in *[!a-z0-9-]*) echo "Geçersiz etiket"; exit 1;; esac
+          mkdir -p yayin && gh release download "$ETIKET" --dir yayin --pattern "*.mp4" --pattern "*.json"
+          ls -la yayin
+      - name: YouTube'a yükle
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python yukle_youtube.py yayin/*.mp4
+      - name: Release'i "yayınlandı" olarak işaretle
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ETIKET: ${{ inputs.etiket }}
+        run: |
+          baslik=$(gh release view "$ETIKET" --json name --jq .name)
+          gh release edit "$ETIKET" --title "YAYINDA: ${baslik#ONAY BEKLİYOR: }"

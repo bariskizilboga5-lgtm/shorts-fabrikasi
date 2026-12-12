@@ -102,6 +102,9 @@ jobs:
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
         run: python video_yap.py --yeni --adet 1 --cikti "$GITHUB_WORKSPACE/cikti/son"
 
+      - name: Onay ayarı
+        run: echo "ONAY=$(python -c "import json;print(str(json.load(open('ayarlar.json')).get('youtube_onay_bekle', False)).lower())")" >> "$GITHUB_ENV"
+
       - name: Telefondan indirme linki (GitHub Release)
         if: hashFiles('cikti/son/*.mp4') != ''
         env:
@@ -110,11 +113,14 @@ jobs:
           for f in cikti/son/*.mp4; do
             ad=$(basename "$f" .mp4)
             baslik=$(python -c "import json;print(json.load(open('cikti/son/$ad.json',encoding='utf-8'))['baslik'])")
-            gh release create "video-$(date +%Y%m%d-%H%M)-$ad" "$f" "cikti/son/$ad.txt" --title "$baslik" --notes-file "cikti/son/$ad.txt"
+            onek=""
+            if [ "$ONAY" = "true" ]; then onek="ONAY BEKLİYOR: "; fi
+            gh release create "video-$(date +%Y%m%d-%H%M)-$ad" "$f" "cikti/son/$ad.txt" "cikti/son/$ad.json" \
+              --title "$onek$baslik" --notes-file "cikti/son/$ad.txt"
           done
 
-      - name: YouTube'a yükle
-        if: hashFiles('cikti/son/*.mp4') != '' && env.YOUTUBE_HAZIR == 'true'
+      - name: YouTube'a yükle (ayarlar.json'da youtube_onay_bekle true ise atlanır; Yayinla iş akışıyla yüklenir)
+        if: hashFiles('cikti/son/*.mp4') != '' && env.YOUTUBE_HAZIR == 'true' && env.ONAY != 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
