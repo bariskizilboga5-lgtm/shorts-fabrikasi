@@ -337,6 +337,9 @@ def medya_hazirla(senaryo: dict, c: "Cizelge", is_klasoru: Path, vid: str) -> tu
         else:
             birlesik.append(m)
     medyalar = birlesik
+    # son görüntü videonun sonuna kadar tam görünür kalsın (kararıp altındaki haritayı göstermesin)
+    if medyalar:
+        medyalar[-1]["bit"] = max(medyalar[-1]["bit"], toplam_kare + 30)
     # görüntünün kapladığı yerlerde haritadaki işaretleri gösterme
     c.pinler = [p for p in c.pinler if not any(m["bas"] <= p["bas"] + 15 < m["bit"] for m in medyalar)]
 
