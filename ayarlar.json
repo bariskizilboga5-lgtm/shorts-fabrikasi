@@ -24,5 +24,7 @@
   "tarayici_yolu": "",
   "claude_tur_basina_adet": 2,
   "youtube_aralik_saat": 3,
-  "youtube_onay_bekle": true
+  "youtube_onay_bekle": true,
+  "yorum_calisma_basina": 15,
+  "yorum_gunluk_sinir": 40
 }
