@@ -259,37 +259,92 @@ class Cizelge:
 
 
 # ----------------------------------------------------------------- gerçek görüntüler
-def medya_hazirla(sahneler: list[dict], is_klasoru: Path, vid: str) -> list[str]:
-    """Her sahne için gerçek video/fotoğraf bulur, iş klasörüne kopyalar; kredi listesini döner."""
-    krediler: list[str] = []
-    for i, sahne in enumerate(sahneler):
-        bilgi = sahne.pop("_gorsel", None)
-        if not bilgi or os.environ.get("GORSELSIZ"):
-            continue
-        gorsel, yedek_ad, bas = bilgi
+GECIS = 12  # kare: art arda gelen iki görüntünün üst üste binip yumuşakça geçtiği süre
+
+
+def medya_hazirla(senaryo: dict, c: "Cizelge", is_klasoru: Path, vid: str) -> tuple[list[dict], list[str]]:
+    """Videoyu baştan sona gerçek görüntülerle kaplar.
+
+    Açılış: senaryonun genel görüntüsü (yoksa sıralama/efsanede ilk öğeninki). Her öğe sahnesi doğrudan kendi
+    görüntüsüyle başlar; quiz'de soru sırasında genel görüntü, cevaptan sonra cevabın görüntüsü gelir.
+    Kapanış son görüntünün üzerinde. Görüntü bulunamayan yerde 3D harita yedek olarak görünür.
+    """
+    sahneler = c.sahneler
+    bilgiler = [(sahne, sahne.pop("_gorsel", None)) for sahne in sahneler]
+    if os.environ.get("GORSELSIZ"):
+        return [], []
+
+    def bul(gorsel, ad, sure_kare):
         try:
-            m = gorseller.bul(gorsel, yedek_ad, gereken_sn=(sahne["bit"] - bas) / FPS)
-        except Exception as e:  # görüntü bulunamazsa video haritayla devam eder
-            print(f"    ! {yedek_ad}: {e}")
-            m = None
-        if not m:
-            print(f"    · {yedek_ad}: görüntü yok, harita kullanılacak")
-            continue
-        uzanti = m["yol"].suffix.lower()
-        ad = f"medya/{i}{uzanti}"
-        (is_klasoru / "medya").mkdir(exist_ok=True)
-        shutil.copy(m["yol"], is_klasoru / ad)
+            m = gorseller.bul(gorsel, ad, gereken_sn=sure_kare / FPS)
+        except Exception as e:  # görüntü bulunamazsa o bölümde harita görünür
+            print(f"    ! {ad}: {type(e).__name__}")
+            return None
+        print(f"    {'✓' if m else '·'} {ad}: " + (f"{m['tur']} ({m['kredi']})" if m else "görüntü yok, harita kullanılacak"))
+        return m
+
+    (is_klasoru / "medya").mkdir(exist_ok=True)
+    kopyalar: dict[str, str] = {}
+
+    def oge(m, bas, bit, sira):
+        anahtar = str(m["yol"])
+        if anahtar not in kopyalar:
+            ad = f"medya/{len(kopyalar)}{m['yol'].suffix.lower()}"
+            shutil.copy(m["yol"], is_klasoru / ad)
+            kopyalar[anahtar] = ad
         oran = 0.5625
         if m["tur"] == "foto":
             from PIL import Image
             with Image.open(m["yol"]) as im:
                 oran = im.width / im.height
-        sahne["medya"] = {"src": f"is/{vid}/{ad}", "tur": m["tur"], "bas": bas, "oran": round(oran, 3),
-                          "sureKare": kare(m.get("sure", 0)) if m["tur"] == "video" else 0, "kredi": m["kredi"]}
+        return {"src": f"is/{vid}/{kopyalar[anahtar]}", "tur": m["tur"], "bas": int(bas), "bit": int(bit),
+                "oran": round(oran, 3), "sureKare": kare(m.get("sure", 0)) if m["tur"] == "video" else 0,
+                "kredi": m["kredi"], "yon": 1 if sira % 2 == 0 else -1}
+
+    toplam_kare = sahneler[-1]["bit"]
+    genel = bul(senaryo["gorsel"], senaryo.get("ust_etiket", vid), toplam_kare) if senaryo.get("gorsel") else None
+    bulunan = {id(sahne): bul(b[0], b[1], sahne["bit"] - b[2]) for sahne, b in bilgiler if b}
+    if not genel and senaryo["tur"] != "quiz":
+        genel = next((m for m in bulunan.values() if m), None)
+
+    medyalar: list[dict] = []
+    for i, (sahne, b) in enumerate(bilgiler):
+        m = bulunan.get(id(sahne))
+        if sahne["tur"] == "baslik" and genel:
+            medyalar.append(oge(genel, sahne["bas"], sahne["bit"], i))
+        elif sahne["tur"] == "soru":
+            cevap_bas = b[2]
+            if genel:
+                medyalar.append(oge(genel, sahne["bas"], cevap_bas if m else sahne["bit"], i))
+            if m:
+                medyalar.append(oge(m, cevap_bas, sahne["bit"], i))
+        elif sahne["tur"] in ("sira", "efsane") and m:
+            medyalar.append(oge(m, sahne["bas"], sahne["bit"], i))
+        elif sahne["tur"] == "kapanis" and medyalar:
+            onceki = medyalar[-1]
+            medyalar.append({**onceki, "bas": sahne["bas"], "bit": sahne["bit"], "yon": -onceki["yon"]})
+
+    # art arda gelen görüntüler arasında harita görünmesin: öncekini, sonraki tamamen gelene kadar uzat
+    medyalar.sort(key=lambda m: m["bas"])
+    for a, b2 in zip(medyalar, medyalar[1:]):
+        if b2["bas"] - a["bit"] <= 3:
+            a["bit"] = b2["bas"] + GECIS
+    # aynı görüntü kesintisiz devam ediyorsa (ör. açılıştan ilk soruya) tek parça yap, video başa sarmasın
+    birlesik: list[dict] = []
+    for m in medyalar:
+        if birlesik and birlesik[-1]["src"] == m["src"] and m["bas"] <= birlesik[-1]["bit"]:
+            birlesik[-1]["bit"] = max(birlesik[-1]["bit"], m["bit"])
+        else:
+            birlesik.append(m)
+    medyalar = birlesik
+    # görüntünün kapladığı yerlerde haritadaki işaretleri gösterme
+    c.pinler = [p for p in c.pinler if not any(m["bas"] <= p["bas"] + 15 < m["bit"] for m in medyalar)]
+
+    krediler: list[str] = []
+    for m in medyalar:
         if m["kredi"] not in krediler:
             krediler.append(m["kredi"])
-        print(f"    ✓ {yedek_ad}: {m['tur']} ({m['kredi']})")
-    return krediler
+    return medyalar, krediler
 
 
 # ----------------------------------------------------------------- render
@@ -339,7 +394,10 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
         print("    ! UYARI: espeak (robotik ses) kullanıldı. Google TTS anahtarı ekle veya internet bağlantını kontrol et.")
 
     print("  - gerçek görüntüler")
-    krediler = medya_hazirla(c.sahneler, is_klasoru, vid)
+    medyalar, krediler = medya_hazirla(s, c, is_klasoru, vid)
+    # açılış gerçek görüntüyle başlıyorsa 3D dünya küresini gösterme
+    if medyalar and medyalar[0]["bas"] <= 1:
+        kure_merkez = None
 
     print("  - ses tasarımı ve miks")
     muzikler = sorted(p for p in (KOK / "muzik").glob("*") if p.suffix.lower() in (".mp3", ".wav", ".m4a", ".ogg"))
@@ -357,7 +415,7 @@ def uret(senaryo_yol: Path, cikti_klasoru: Path | None = None) -> Path:
         "arazi": {"meshW": meta["mesh_w"], "meshH": meta["mesh_h"], "sahneW": meta["sahne_w"],
                   "sahneH": meta["sahne_h"], "olcek": c.birim_m * c.abartma},
         "kamera": c.kamera, "sahneler": c.sahneler, "altyazilar": c.altyazilar,
-        "pinler": c.pinler, "sarsintilar": c.sarsintilar, "kure": kure_merkez,
+        "pinler": c.pinler, "sarsintilar": c.sarsintilar, "kure": kure_merkez, "medyalar": medyalar,
     }
     props_yol = is_klasoru / "props.json"
     props_yol.write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")

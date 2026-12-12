@@ -103,5 +103,8 @@
       "shorts"
     ]
   },
-  "harita": "otomatik"
+  "harita": "otomatik",
+  "gorsel": {
+    "ara": "cinema film camera"
+  }
 }

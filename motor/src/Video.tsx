@@ -62,7 +62,9 @@ export const Video: React.FC<VideoProps> = (p) => {
   if (kureVar && f < girisBit) kureIlerleme = f / Math.max(1, girisBit - 1);
   if (kureVar && f >= kapanisKure) kureIlerleme = 1 - Math.min(0.75, (f - kapanisKure) / 75);
   const kureGorunur = kureIlerleme >= 0;
-  const araziGorunur = !kureVar || (f >= girisBit - 1 && f < kapanisKure + 1);
+  // gerçek görüntü ekranı tamamen kaplıyorsa 3D haritayı hiç çizme (görünmez, render'ı yavaşlatır)
+  const kapali = (p.medyalar ?? []).some((m) => f >= (m.bas <= 1 ? 0 : m.bas + 13) && f < m.bit - 9);
+  const araziGorunur = !kapali && (!kureVar || (f >= girisBit - 1 && f < kapanisKure + 1));
   // küreden haritaya dalış efekti (son 8 kare)
   const dalis = kureVar && f < girisBit ? Math.max(0, (f - (girisBit - 8)) / 8) : 0;
   const flaslar = [
@@ -84,7 +86,7 @@ export const Video: React.FC<VideoProps> = (p) => {
             <Kure doku={veri.kure} hedefLat={p.kure.lat} hedefLon={p.kure.lon} ilerleme={kureIlerleme} />
           </AbsoluteFill>
         ) : null}
-        <MedyaKatmani sahneler={p.sahneler} />
+        <MedyaKatmani medyalar={p.medyalar ?? []} />
         <Atmosfer />
       </AbsoluteFill>
       <AbsoluteFill style={{transform: `translate(${sx * 0.5}px, ${sy * 0.5}px)`}}>
@@ -100,7 +102,7 @@ export const Video: React.FC<VideoProps> = (p) => {
         })}
         <UstBar p={p} aktif={aktif} />
         <Altyazilar liste={p.altyazilar} vurgu={vurgu} aktif={aktif} />
-        <MedyaKredisi sahneler={p.sahneler} />
+        <MedyaKredisi medyalar={p.medyalar ?? []} />
       </AbsoluteFill>
       <Flas kareler={flaslar} />
       <AbsoluteFill style={{backgroundImage: `url(${staticFile('gren.png')})`, backgroundPosition: `${(f * 137) % 512}px ${(f * 251) % 512}px`,

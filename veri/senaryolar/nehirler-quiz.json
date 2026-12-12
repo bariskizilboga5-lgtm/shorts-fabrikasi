@@ -102,5 +102,8 @@
       "shorts"
     ]
   },
-  "harita": "otomatik"
+  "harita": "otomatik",
+  "gorsel": {
+    "ara": "river aerial"
+  }
 }

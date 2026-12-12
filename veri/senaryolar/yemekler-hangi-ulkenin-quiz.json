@@ -99,5 +99,8 @@
       "shorts"
     ]
   },
-  "harita": "otomatik"
+  "harita": "otomatik",
+  "gorsel": {
+    "ara": "food cooking"
+  }
 }

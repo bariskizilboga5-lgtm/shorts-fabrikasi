@@ -61,5 +61,8 @@
       "shorts"
     ]
   },
-  "harita": "otomatik"
+  "harita": "otomatik",
+  "gorsel": {
+    "ara": "chocolate"
+  }
 }

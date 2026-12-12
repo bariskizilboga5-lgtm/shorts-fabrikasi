@@ -63,5 +63,8 @@
       "shorts"
     ]
   },
-  "harita": "otomatik"
+  "harita": "otomatik",
+  "gorsel": {
+    "ara": "pyramids egypt desert"
+  }
 }

@@ -112,9 +112,12 @@ def sema(tur: str) -> dict:
         "properties": {
             "id": {"type": "string"}, "ust_etiket": {"type": "string"}, "baslik": BASLIK,
             "kanca": {"type": "string"}, "ogeler": {"type": "array", "items": OGE[tur]},
+            "gorsel": {"type": "object", "description": "açılışta ve quiz sorularında arkada oynayacak genel video",
+                       "properties": {"ara": {"type": "string", "description": "videonun genel konusu için 2-3 kelimelik İNGİLİZCE stok video araması (ör. 'skyscrapers city aerial'); cevabı ele vermesin"}},
+                       "required": ["ara"], "additionalProperties": False},
             "kapanis": {"type": "string"}, "yayin": YAYIN,
         },
-        "required": ["id", "ust_etiket", "baslik", "kanca", "ogeler", "kapanis", "yayin"],
+        "required": ["id", "ust_etiket", "baslik", "kanca", "ogeler", "kapanis", "yayin", "gorsel"],
         "additionalProperties": False,
     }
     return {"type": "object", "properties": {"senaryolar": {"type": "array", "items": senaryo}},

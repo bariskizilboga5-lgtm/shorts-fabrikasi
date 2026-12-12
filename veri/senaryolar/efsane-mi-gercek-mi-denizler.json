@@ -62,5 +62,8 @@
       "shorts"
     ]
   },
-  "harita": "otomatik"
+  "harita": "otomatik",
+  "gorsel": {
+    "ara": "ocean waves aerial"
+  }
 }
