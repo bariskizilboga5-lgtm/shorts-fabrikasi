@@ -7,7 +7,7 @@
     "ana": "OKYANUSTA",
     "vurgu": "4 SORU"
   },
-  "kanca": "Bu tatil cennetleri hangi okyanusta? Bakalım kaçını bileceksin.",
+  "kanca": "Bu tatil cennetleri hangi okyanusta?",
   "ogeler": [
     {
       "soru": "Maldivler hangi okyanusta?",
@@ -86,7 +86,7 @@
       }
     }
   ],
-  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
   "yayin": {
     "baslik": "Maldivler Hangi Okyanusta? 🏝️ Kaçını Bilirsin? #shorts",
     "aciklama": "Maldivler, Hawaii, Kanarya Adaları ve Girit.",

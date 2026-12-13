@@ -188,7 +188,7 @@ class Cizelge:
             self.efekt(s0, "whoosh_asagi" if i else "whoosh", 0.8)
             g = dict(self.genel)
             self.kam(s0 + 1.0, {**g, "mesafe": g["mesafe"] * 1.08, "yon": -12 + i * 6})
-            soru_bas = s0 + 0.5
+            soru_bas = s0 + 0.3
             sure = self.soyle(o["soru"], soru_bas, altyazi=False)
             secenek_bas = soru_bas + sure + 0.15
             for k in range(4):

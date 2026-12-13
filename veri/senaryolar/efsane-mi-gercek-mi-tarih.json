@@ -8,7 +8,7 @@
     "ana": "KİM",
     "vurgu": "YAPTI?"
   },
-  "kanca": "Piramitleri gerçekten köleler mi yaptı? Okulda öğrendiğin yanlış olabilir.",
+  "kanca": "Piramitleri gerçekten köleler mi yaptı?",
   "ogeler": [
     {
       "iddia": "Mısır piramitlerini köleler inşa etti.",
@@ -18,7 +18,7 @@
         31.13
       ],
       "etiket": "Gize – Mısır",
-      "aciklama": "Efsane! Arkeologlar piramitlerin yakınında işçi köyleri buldu. Piramitleri çoğunlukla karnı doyurulan ve ücret alan işçiler yaptı.",
+      "aciklama": "Efsane! Piramitleri çoğunlukla ücret alan işçiler yaptı.",
       "gorsel": {
         "ara": "pyramids giza desert",
         "wiki": "Great Pyramid of Giza"
@@ -32,7 +32,7 @@
         8.74
       ],
       "etiket": "Ajaccio – Korsika",
-      "aciklama": "Efsane! Napolyon yaklaşık bir metre altmış dokuz santimdi, yani döneminin ortalamasıydı. Karışıklık, Fransız ve İngiliz ölçü birimlerinin farklı olmasından çıktı.",
+      "aciklama": "Efsane! Napolyon yaklaşık bir altmış dokuzdu, döneminin ortalamasıydı.",
       "gorsel": {
         "ara": "corsica ajaccio coast"
       }
@@ -45,13 +45,13 @@
         5.32
       ],
       "etiket": "Bergen – Norveç",
-      "aciklama": "Efsane! Vikinglere ait boynuzlu bir savaş miğferi hiç bulunmadı. Bu görüntü on dokuzuncu yüzyıldaki opera kostümlerinden geliyor.",
+      "aciklama": "Efsane! Boynuzlu Viking miğferi hiç bulunmadı; bu görüntü opera kostümlerinden geliyor.",
       "gorsel": {
         "ara": "viking ship norway fjord"
       }
     }
   ],
-  "kapanis": "Bunlardan hangisine inanıyordun? Yorumlara yaz ve takip et!",
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz!",
   "yayin": {
     "baslik": "Piramitleri Köleler mi Yaptı? 🏛️ Efsane mi Gerçek mi #shorts",
     "aciklama": "Piramitler, Napolyon ve Vikingler hakkında 3 iddia.",

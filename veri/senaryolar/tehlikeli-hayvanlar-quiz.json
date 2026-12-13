@@ -7,7 +7,7 @@
     "ana": "NEREDE",
     "vurgu": "YAŞAR?"
   },
-  "kanca": "Dünyanın en ilginç ve tehlikeli hayvanları nerede yaşıyor?",
+  "kanca": "Bu tehlikeli hayvanlar nerede yaşıyor?",
   "ogeler": [
     {
       "soru": "Komodo ejderi doğal olarak hangi ülkede yaşar?",
@@ -86,7 +86,7 @@
       }
     }
   ],
-  "kapanis": "Kaç tanesini bildin? Puanını yorumlara yaz!",
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
   "yayin": {
     "baslik": "Bu Tehlikeli Hayvanlar Nerede Yaşar? 🐊 Kaçını Bilirsin? #shorts",
     "aciklama": "Komodo ejderi, kara mamba, ornitorenk ve jaguar.",

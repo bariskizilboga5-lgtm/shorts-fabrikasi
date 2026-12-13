@@ -7,7 +7,7 @@
     "ana": "DÜNYA DÜZ",
     "vurgu": "MÜYDÜ?"
   },
-  "kanca": "Kolomb'un zamanında insanlar gerçekten Dünya'yı düz mü sanıyordu?",
+  "kanca": "Kolomb'un zamanında Dünya düz mü sanılıyordu?",
   "ogeler": [
     {
       "iddia": "Kolomb'un zamanında insanlar Dünya'nın düz olduğuna inanıyordu.",
@@ -17,7 +17,7 @@
         -6.89
       ],
       "etiket": "Palos – İspanya",
-      "aciklama": "Efsane! Eğitimli Avrupalılar Dünya'nın yuvarlak olduğunu antik Yunan'dan beri biliyordu. Tartışma, Dünya'nın ne kadar büyük olduğu üzerineydi.",
+      "aciklama": "Efsane! Eğitimli Avrupalılar Dünya'nın yuvarlak olduğunu antik Yunan'dan beri biliyordu.",
       "gorsel": {
         "ara": "sailing ship ocean old"
       }
@@ -30,7 +30,7 @@
         116.57
       ],
       "etiket": "Çin Seddi – Pekin",
-      "aciklama": "Efsane! Çin Seddi, farklı dönemlerde farklı hanedanların yaptırdığı birçok duvar ve savunma hattından oluşuyor.",
+      "aciklama": "Efsane! Çin Seddi, farklı dönemlerde yapılmış birçok duvardan oluşuyor.",
       "gorsel": {
         "ara": "great wall of china",
         "wiki": "Great Wall of China Mutianyu"
@@ -44,14 +44,14 @@
         2.294
       ],
       "etiket": "Eyfel Kulesi – Paris",
-      "aciklama": "Gerçek! Kulenin yirmi yıl sonra sökülmesi planlanıyordu. Telsiz anteni olarak işe yaradığı için yerinde kaldı.",
+      "aciklama": "Gerçek! Yirmi yıl sonra sökülecekti; telsiz anteni olarak işe yarayınca kaldı.",
       "gorsel": {
         "ara": "eiffel tower paris",
         "wiki": "Eiffel Tower from Champ de Mars"
       }
     }
   ],
-  "kapanis": "Bunlardan hangisini biliyordun? Yorumlara yaz ve takip et!",
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz!",
   "yayin": {
     "baslik": "Kolomb Zamanında Dünya Düz mü Sanılıyordu? 🌍 Efsane mi Gerçek mi #shorts",
     "aciklama": "Kolomb, Çin Seddi ve Eyfel Kulesi hakkında 3 iddia.",

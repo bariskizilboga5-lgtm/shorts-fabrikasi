@@ -7,7 +7,7 @@
     "ana": "HİÇ CANLI",
     "vurgu": "YOK MU?"
   },
-  "kanca": "Lut Gölü'nde, yani Ölü Deniz'de gerçekten hiç canlı yok mu?",
+  "kanca": "Ölü Deniz'de gerçekten hiç canlı yok mu?",
   "ogeler": [
     {
       "iddia": "Ölü Deniz'de hiçbir canlı yaşamaz.",
@@ -17,7 +17,7 @@
         35.5
       ],
       "etiket": "Lut Gölü – Ürdün / İsrail",
-      "aciklama": "Efsane! Balık ve bitki yaşayamıyor ama aşırı tuza dayanıklı mikroskobik canlılar orada yaşıyor.",
+      "aciklama": "Efsane! Balık yaşayamıyor ama tuza dayanıklı mikroskobik canlılar var.",
       "gorsel": {
         "ara": "dead sea salt shore",
         "wiki": "Dead Sea salt formations"
@@ -31,7 +31,7 @@
         142.2
       ],
       "etiket": "Mariana Çukuru – Pasifik",
-      "aciklama": "Gerçek! En derin noktası yaklaşık on bir kilometre. Everest oraya konsa, zirvesi suyun altında kalırdı.",
+      "aciklama": "Gerçek! Yaklaşık on bir kilometre derin; Everest bile suyun altında kalır.",
       "gorsel": {
         "ara": "deep ocean underwater dark"
       }
@@ -44,13 +44,13 @@
         -150.0
       ],
       "etiket": "Pasifik Okyanusu",
-      "aciklama": "Efsane! Okyanus tabanının büyük kısmı hâlâ ayrıntılı olarak haritalanmadı. Ay'ın yüzeyini bazı açılardan daha iyi tanıyoruz.",
+      "aciklama": "Efsane! Okyanus tabanının büyük kısmı hâlâ ayrıntılı haritalanmadı.",
       "gorsel": {
         "ara": "pacific ocean waves aerial"
       }
     }
   ],
-  "kapanis": "Kaç tanesini doğru tahmin ettin? Yorumlara yaz ve takip et!",
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz!",
   "yayin": {
     "baslik": "Ölü Deniz'de Hiç Canlı Yok mu? 🌊 Efsane mi Gerçek mi #shorts",
     "aciklama": "Ölü Deniz, Mariana Çukuru ve okyanus tabanı hakkında 3 iddia.",

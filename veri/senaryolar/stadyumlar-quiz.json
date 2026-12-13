@@ -7,7 +7,7 @@
     "ana": "HANGİ",
     "vurgu": "ŞEHİRDE"
   },
-  "kanca": "Dünyanın en ünlü futbol stadyumları hangi şehirlerde?",
+  "kanca": "Bu ünlü stadyumlar hangi şehirde?",
   "ogeler": [
     {
       "soru": "Camp Nou hangi şehirde?",
@@ -90,7 +90,7 @@
       }
     }
   ],
-  "kapanis": "Kaç tanesini bildin? Tuttuğun takımı yorumlara yaz!",
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
   "yayin": {
     "baslik": "Bu Stadyumlar Hangi Şehirde? ⚽ Kaçını Bilirsin? #shorts",
     "aciklama": "Camp Nou, Maracanã, Bernabéu ve Old Trafford.",

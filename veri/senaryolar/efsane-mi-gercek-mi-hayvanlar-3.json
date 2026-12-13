@@ -7,7 +7,7 @@
     "ana": "AĞAÇTAN",
     "vurgu": "ESKİ?"
   },
-  "kanca": "Köpekbalıkları gerçekten ağaçlardan daha mı eski?",
+  "kanca": "Köpekbalıkları ağaçlardan daha mı eski?",
   "ogeler": [
     {
       "iddia": "Köpekbalıkları, ağaçlardan daha önce ortaya çıktı.",
@@ -17,7 +17,7 @@
         147.7
       ],
       "etiket": "Büyük Set Resifi – Avustralya",
-      "aciklama": "Gerçek! İlk köpekbalıkları yaklaşık dört yüz elli milyon yıl önce yaşıyordu. Bilinen ilk ağaçlar ise yaklaşık üç yüz seksen beş milyon yıl önce çıktı.",
+      "aciklama": "Gerçek! Köpekbalıkları ilk ağaçlardan yaklaşık altmış milyon yıl önce ortaya çıktı.",
       "gorsel": {
         "ara": "shark underwater swimming"
       }
@@ -30,7 +30,7 @@
         15.6
       ],
       "etiket": "Svalbard – Norveç",
-      "aciklama": "Efsane! Kutup ayılarının derisi siyah. Tüyleri ise şeffaf, ışığı dağıttığı için beyaz görünüyor.",
+      "aciklama": "Efsane! Derileri siyah; şeffaf tüyleri ışığı dağıttığı için beyaz görünür.",
       "gorsel": {
         "ara": "polar bear arctic ice"
       }
@@ -43,13 +43,13 @@
         36.09
       ],
       "etiket": "Nakuru Gölü – Kenya",
-      "aciklama": "Efsane! Yavrular gri ya da beyaz doğuyor. Pembe renk, yedikleri karides ve alglerdeki boyalardan geliyor.",
+      "aciklama": "Efsane! Yavrular gri doğar; pembe renk yedikleri karides ve alglerden gelir.",
       "gorsel": {
         "ara": "flamingos lake pink"
       }
     }
   ],
-  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz!",
   "yayin": {
     "baslik": "Köpekbalıkları Ağaçlardan Eski mi? 🦈 Efsane mi Gerçek mi #shorts",
     "aciklama": "Köpekbalığı, kutup ayısı ve flamingo hakkında 3 iddia.",

@@ -7,7 +7,7 @@
     "ana": "HANGİ",
     "vurgu": "ÜLKE?"
   },
-  "kanca": "Bu ünlü yemekler hangi ülkenin? Dördünü bilen gerçek bir gurme.",
+  "kanca": "Bu yemekler hangi ülkenin? Üçünü bilen gurme!",
   "ogeler": [
     {
       "soru": "Suşi hangi ülkenin yemeği?",
@@ -86,7 +86,7 @@
       }
     }
   ],
-  "kapanis": "Kaç tanesini bildin? En sevdiğin yemeği yorumlara yaz!",
+  "kapanis": "Kaç tanesini bildin? Yorumlara yaz!",
   "yayin": {
     "baslik": "Bu Yemekler Hangi Ülkenin? 🍣 Kaçını Bilirsin? #shorts",
     "aciklama": "Suşi, taco, paella ve pizza.",

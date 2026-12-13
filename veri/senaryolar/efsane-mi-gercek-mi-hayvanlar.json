@@ -8,7 +8,7 @@
     "ana": "SU MU",
     "vurgu": "SAKLAR?"
   },
-  "kanca": "Develer hörgüçlerinde gerçekten su mu saklıyor?",
+  "kanca": "Develer hörgüçte gerçekten su mu saklar?",
   "ogeler": [
     {
       "iddia": "Develer hörgüçlerinde su depolar.",
@@ -18,7 +18,7 @@
         45.0
       ],
       "etiket": "Arap Yarımadası",
-      "aciklama": "Efsane! Hörgüçte su değil yağ var. Deve bu yağı, yiyecek bulamadığında enerji olarak kullanıyor.",
+      "aciklama": "Efsane! Hörgüçte su değil, enerji için yağ var.",
       "gorsel": {
         "ara": "camel desert walking"
       }
@@ -31,7 +31,7 @@
         120.2
       ],
       "etiket": "Japon balığının anavatanı – Çin",
-      "aciklama": "Efsane! Deneyler, Japon balıklarının bir şeyi aylarca hatırlayabildiğini gösteriyor. Hatta eğitilebiliyorlar.",
+      "aciklama": "Efsane! Japon balıkları bir şeyi aylarca hatırlayabiliyor.",
       "gorsel": {
         "ara": "goldfish aquarium"
       }
@@ -44,13 +44,13 @@
         15.5
       ],
       "etiket": "Akdeniz",
-      "aciklama": "Gerçek! İki kalp kanı solungaçlara, üçüncüsü tüm vücuda pompalıyor. Kanları da mavi.",
+      "aciklama": "Gerçek! Üç kalpleri var, kanları da mavi.",
       "gorsel": {
         "ara": "octopus underwater"
       }
     }
   ],
-  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz ve takip et!",
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz!",
   "yayin": {
     "baslik": "Develer Hörgüçte Su mu Saklar? 🐪 Efsane mi Gerçek mi #shorts",
     "aciklama": "Japon balığı, deve ve ahtapot hakkında 3 iddia.",

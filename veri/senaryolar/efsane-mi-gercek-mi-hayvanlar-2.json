@@ -7,7 +7,7 @@
     "ana": "BAŞINI",
     "vurgu": "GÖMER?"
   },
-  "kanca": "Deve kuşu korkunca gerçekten başını kuma mı gömer?",
+  "kanca": "Deve kuşu gerçekten başını kuma mı gömer?",
   "ogeler": [
     {
       "iddia": "Deve kuşları korkunca başlarını kuma gömer.",
@@ -17,7 +17,7 @@
         34.8
       ],
       "etiket": "Serengeti – Tanzanya",
-      "aciklama": "Efsane! Deve kuşları tehlikede kaçar ya da yere yatar. Yumurtalarını çevirmek için başlarını yuvaya eğmeleri bu efsaneyi doğurmuş.",
+      "aciklama": "Efsane! Deve kuşu tehlikede kaçar ya da yere yatar.",
       "gorsel": {
         "ara": "ostrich savanna"
       }
@@ -30,7 +30,7 @@
         -98.35
       ],
       "etiket": "Bracken Mağarası – Teksas",
-      "aciklama": "Efsane! Bütün yarasalar görebilir. Birçoğu karanlıkta yolunu bulmak için ayrıca ses dalgalarını kullanıyor.",
+      "aciklama": "Efsane! Bütün yarasalar görebilir; birçoğu ayrıca ses dalgalarını kullanır.",
       "gorsel": {
         "ara": "bats flying cave"
       }
@@ -43,13 +43,13 @@
         37.26
       ],
       "etiket": "Amboseli – Kenya",
-      "aciklama": "Gerçek! Yetişkin bir filin dört ayağını aynı anda yerden kesmesi mümkün değil. Ama hızlı yürüyerek saatte yirmi kilometreyi geçebiliyorlar.",
+      "aciklama": "Gerçek! Yetişkin bir fil dört ayağını aynı anda yerden kesemez.",
       "gorsel": {
         "ara": "elephant herd savanna"
       }
     }
   ],
-  "kapanis": "Hangisine inanıyordun? Yorumlara yaz ve takip et!",
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz!",
   "yayin": {
     "baslik": "Deve Kuşu Başını Kuma Gömer mi? 🐦 Efsane mi Gerçek mi #shorts",
     "aciklama": "Deve kuşu, yarasa ve fil hakkında 3 iddia.",

@@ -7,7 +7,7 @@
     "ana": "KAÇ KM",
     "vurgu": "KOŞAR?"
   },
-  "kanca": "Bir futbolcu doksan dakikada gerçekte ne kadar koşar?",
+  "kanca": "Bir futbolcu bir maçta gerçekte ne kadar koşar?",
   "ogeler": [
     {
       "iddia": "Futbolcular bir maçta ortalama iki üç kilometre koşar.",
@@ -17,7 +17,7 @@
         -0.28
       ],
       "etiket": "Wembley – Londra",
-      "aciklama": "Efsane! Kaleci dışındaki oyuncular bir maçta genelde on ila on iki kilometre koşuyor.",
+      "aciklama": "Efsane! Oyuncular bir maçta genelde on ila on iki kilometre koşuyor.",
       "gorsel": {
         "ara": "football player running stadium",
         "wiki": "Wembley Stadium"
@@ -31,7 +31,7 @@
         -43.23
       ],
       "etiket": "Rio de Janeiro – Brezilya",
-      "aciklama": "Gerçek! Brezilya, ilk turnuvadan bu yana hiçbir Dünya Kupası'nı kaçırmayan tek milli takım.",
+      "aciklama": "Gerçek! Brezilya hiçbir Dünya Kupası'nı kaçırmayan tek takım.",
       "gorsel": {
         "ara": "brazil football fans",
         "wiki": "Maracanã Stadium"
@@ -45,13 +45,13 @@
         -0.12
       ],
       "etiket": "Londra – İngiltere",
-      "aciklama": "Gerçek! İlk resmi kurallar on dokuzuncu yüzyılda Londra'da kurulan İngiltere Futbol Federasyonu tarafından yazıldı.",
+      "aciklama": "Gerçek! İlk resmi kurallar on dokuzuncu yüzyılda Londra'da yazıldı.",
       "gorsel": {
         "ara": "football match stadium crowd"
       }
     }
   ],
-  "kapanis": "Hangisini biliyordun? Yorumlara yaz ve takip et!",
+  "kapanis": "Hangisi seni şaşırttı? Yorumlara yaz!",
   "yayin": {
     "baslik": "Futbolcular Bir Maçta Kaç KM Koşar? ⚽ Efsane mi Gerçek mi #shorts",
     "aciklama": "Koşu mesafesi, Brezilya ve futbolun kuralları.",
