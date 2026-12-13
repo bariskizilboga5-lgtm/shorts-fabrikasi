@@ -23,7 +23,7 @@
         29.7
       ],
       "etiket": "Tuna Deltası – Romanya",
-      "aciklama": "Cevap Karadeniz! Tuna, Avrupa'da on ülkeden geçip Romanya'da Karadeniz'e dökülüyor.",
+      "aciklama": "Cevap Karadeniz! Tuna, on ülkeden geçip Karadeniz'e dökülüyor.",
       "gorsel": {
         "ara": "danube river",
         "wiki": "Danube Delta"
@@ -43,7 +43,7 @@
         -60.0
       ],
       "etiket": "Amazon – Brezilya",
-      "aciklama": "Cevap Brezilya! Amazon, Peru'dan doğup Brezilya'dan Atlas Okyanusu'na ulaşıyor.",
+      "aciklama": "Cevap Brezilya! Amazon'un büyük kısmı Brezilya'da.",
       "gorsel": {
         "ara": "amazon river rainforest aerial"
       }
@@ -82,7 +82,7 @@
         -90.0
       ],
       "etiket": "Mississippi – ABD",
-      "aciklama": "Cevap ABD! Mississippi, Kuzey Amerika'nın en uzun nehirlerinden biri.",
+      "aciklama": "Cevap ABD! Kuzey Amerika'nın en uzun nehirlerinden biri.",
       "gorsel": {
         "ara": "mississippi river",
         "wiki": "Mississippi River"

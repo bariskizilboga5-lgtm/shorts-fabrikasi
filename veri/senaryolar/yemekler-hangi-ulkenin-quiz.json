@@ -23,7 +23,7 @@
         139.69
       ],
       "etiket": "Japonya",
-      "aciklama": "Cevap Japonya! Suşinin kökeni, pirinçle balık saklama yöntemine dayanıyor.",
+      "aciklama": "Cevap Japonya! Kökeni balığı pirinçle saklamaya dayanıyor.",
       "gorsel": {
         "ara": "sushi"
       }
@@ -42,7 +42,7 @@
         -99.13
       ],
       "etiket": "Meksika",
-      "aciklama": "Cevap Meksika! Mısır ekmeği tortilla ile yapılıyor.",
+      "aciklama": "Cevap Meksika! Mısır tortillası ile yapılıyor.",
       "gorsel": {
         "ara": "tacos mexican food"
       }
@@ -80,7 +80,7 @@
         14.27
       ],
       "etiket": "Napoli – İtalya",
-      "aciklama": "Cevap Napoli! Pizzanın memleketi olarak bilinen şehir.",
+      "aciklama": "Cevap Napoli! Pizzanın memleketi.",
       "gorsel": {
         "ara": "pizza margherita"
       }

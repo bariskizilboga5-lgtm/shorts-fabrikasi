@@ -323,8 +323,8 @@ def medya_hazirla(senaryo: dict, c: "Cizelge", is_klasoru: Path, vid: str) -> tu
                 medyalar.append(oge(genel, sahne["bas"], cevap_bas if m else sahne["bit"], i))
             if m:
                 medyalar.append(oge(m, cevap_bas, sahne["bit"], i))
-        elif sahne["tur"] in ("sira", "efsane") and m:
-            medyalar.append(oge(m, sahne["bas"], sahne["bit"], i))
+        elif sahne["tur"] in ("sira", "efsane") and (m or genel):  # bulunamazsa harita yerine genel görüntü
+            medyalar.append(oge(m or genel, sahne["bas"], sahne["bit"], i))
         elif sahne["tur"] == "kapanis" and medyalar:
             ilk = medyalar[0]  # açılış görüntüsüyle bitir: Shorts başa sarınca döngü gibi aksın
             medyalar.append({**ilk, "bas": sahne["bas"], "bit": sahne["bit"]})
