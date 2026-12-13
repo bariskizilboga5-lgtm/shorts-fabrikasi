@@ -134,8 +134,11 @@ class Cizelge:
         self.efekt(t0, "whoosh", 0.8)
         self.efekt(t0 + 0.15, "darbe", 1.0)
         self.sarsintilar.append(kare(t0 + 0.15))
-        sure = self.soyle(self.s["kanca"], t0 + 0.7, vurgular=vurgu_kelimeleri(b["ana"], b["vurgu"]))
-        bit = max(t0 + 3.2, t0 + 0.7 + sure + 0.5)
+        kanca = self.s["kanca"]
+        if self.s.get("tur") == "quiz" and len(self.s["ogeler"]) > 3:  # quiz 3 soruya kısaltılıyor
+            kanca = kanca.replace("dört", "üç").replace("Dört", "Üç")
+        sure = self.soyle(kanca, t0 + 0.3, vurgular=vurgu_kelimeleri(b["ana"], b["vurgu"]))
+        bit = max(t0 + 2.2, t0 + 0.3 + sure + 0.25)
         g = dict(self.genel)
         self.kam(t0, {**g, "mesafe": g["mesafe"] * 1.2, "egim": 68, "yon": -25})
         self.kam(bit, g)
@@ -161,7 +164,7 @@ class Cizelge:
                 self.efekt(ses_bas - 0.05, "darbe", 0.9)
                 self.sarsintilar.append(kare(ses_bas))
             sure = self.soyle(o["anlatim"], ses_bas, vurgular=vurgu_kelimeleri(o["ad"], o["yer"]))
-            bit = ses_bas + sure + 0.45
+            bit = ses_bas + sure + 0.3
             self.efekt(s0 + 1.0, "pop", 0.9)
             self.efekt(s0 + 1.2, "kaydir", 0.8)
             self.kam(s0 + 1.1, hedef)
@@ -178,6 +181,8 @@ class Cizelge:
 
     def quiz(self):
         ogeler = self.s["ogeler"]
+        if len(ogeler) > 3:  # kısa video: ilk iki soru + son soru
+            ogeler = ogeler[:2] + ogeler[-1:]
         for i, o in enumerate(ogeler):
             s0 = self.t
             self.efekt(s0, "whoosh_asagi" if i else "whoosh", 0.8)
@@ -189,18 +194,18 @@ class Cizelge:
             for k in range(4):
                 self.efekt(secenek_bas + k * 0.18, "pop", 0.7)
             sayac = secenek_bas + 4 * 0.18 + 0.35
-            for k in range(3):
+            for k in range(2):
                 self.efekt(sayac + k, "tik", 0.9)
             self.efekt(sayac + 0.1, "yukselis", 0.6)
-            cevap = sayac + 3.0
+            cevap = sayac + 2.0
             self.efekt(cevap, "zil", 1.0)
             self.kam(cevap, {**g, "mesafe": g["mesafe"] * 1.03, "yon": -6 + i * 6})
             p = self.nokta(*o["konum"])
             yakin = {**p, "mesafe": 16, "egim": 42, "yon": -20 + i * 15}
             self.efekt(cevap + 0.2, "whoosh", 0.6)
-            aciklama_bas = cevap + 0.6
+            aciklama_bas = cevap + 0.45
             sure2 = self.soyle(o["aciklama"], aciklama_bas, vurgular=vurgu_kelimeleri(o["secenekler"][o["dogru"]], o["etiket"]))
-            bit = aciklama_bas + sure2 + 0.6
+            bit = aciklama_bas + sure2 + 0.35
             self.kam(cevap + 1.4, yakin)
             self.kam(bit, {**yakin, "mesafe": 13, "yon": yakin["yon"] + 10})
             self.pinler.append({"bas": kare(cevap + 0.9), "bit": kare(bit), "x": p["x"], "y": p["y"], "h": p["h"]})
@@ -224,17 +229,17 @@ class Cizelge:
             iddia_bas = s0 + 0.6
             sure = self.soyle(o["iddia"], iddia_bas, altyazi=False)
             sayac = iddia_bas + sure + 0.3
-            for k in range(3):
+            for k in range(2):
                 self.efekt(sayac + k * 0.8, "tik", 0.9)
             self.efekt(sayac, "yukselis", 0.7)
-            karar = sayac + 2.4
+            karar = sayac + 1.6
             self.kam(karar, {**uzak, "mesafe": 22, "yon": uzak["yon"] + 6})
             self.efekt(karar, "damga", 1.0)
             self.sarsintilar.append(kare(karar))
             yakin = {**p, "mesafe": 12, "egim": 36, "yon": uzak["yon"] + 14}
-            aciklama_bas = karar + 0.9
+            aciklama_bas = karar + 0.7
             sure2 = self.soyle(o["aciklama"], aciklama_bas, vurgular={"efsane!", "gerçek!", "efsane", "gerçek"})
-            bit = aciklama_bas + sure2 + 0.6
+            bit = aciklama_bas + sure2 + 0.35
             self.kam(karar + 1.6, yakin)
             self.kam(bit, {**yakin, "mesafe": 10, "yon": yakin["yon"] + 10})
             self.pinler.append({"bas": kare(s0 + 0.9), "bit": kare(bit), "x": p["x"], "y": p["y"], "h": p["h"]})
@@ -248,8 +253,8 @@ class Cizelge:
     def kapanis(self):
         s0 = self.t
         self.efekt(s0, "whoosh_asagi", 0.8)
-        sure = self.soyle(self.s["kapanis"], s0 + 0.5)
-        bit = s0 + 0.5 + sure + 1.3
+        sure = self.soyle(self.s["kapanis"], s0 + 0.3)
+        bit = s0 + 0.3 + sure + 0.5
         self.efekt(s0 + 0.6, "pop", 0.8)
         g = dict(self.genel)
         self.kam(s0 + 1.5, {**g, "mesafe": g["mesafe"] * 1.05, "egim": 58})
@@ -321,8 +326,8 @@ def medya_hazirla(senaryo: dict, c: "Cizelge", is_klasoru: Path, vid: str) -> tu
         elif sahne["tur"] in ("sira", "efsane") and m:
             medyalar.append(oge(m, sahne["bas"], sahne["bit"], i))
         elif sahne["tur"] == "kapanis" and medyalar:
-            onceki = medyalar[-1]
-            medyalar.append({**onceki, "bas": sahne["bas"], "bit": sahne["bit"], "yon": -onceki["yon"]})
+            ilk = medyalar[0]  # açılış görüntüsüyle bitir: Shorts başa sarınca döngü gibi aksın
+            medyalar.append({**ilk, "bas": sahne["bas"], "bit": sahne["bit"]})
 
     # art arda gelen görüntüler arasında harita görünmesin: öncekini, sonraki tamamen gelene kadar uzat
     medyalar.sort(key=lambda m: m["bas"])

@@ -218,7 +218,7 @@ export const SoruKarti: React.FC<{s: SoruSahne; vurgu: string}> = ({s, vurgu}) =
         })}
       </div>
       <div style={{display: 'flex', justifyContent: 'center', marginTop: 40}}>
-        <GeriSayim bas={s.sayacBas} sure={90} vurgu={vurgu} />
+        <GeriSayim bas={s.sayacBas} sure={s.cevapKare - s.sayacBas} vurgu={vurgu} />
       </div>
     </div>
   );

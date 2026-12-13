@@ -65,15 +65,15 @@ OGE = {
 KURALLAR = {
     "siralama": """SIRALAMA videosu: 5 öğe, 5. sıradan 1. sıraya doğru (ogeler listesi 5'ten 1'e sıralı olsun).
 Her öğe haritada gerçek bir yer olmalı (dağ, göl, şehir, kale, şelale...). deger sayısal ve doğrulanabilir olmalı.
-anlatim: "Beşinci sırada ..." gibi başlasın, 18-30 kelime, sayıyı yazıyla söyle (ör. "üç bin dokuz yüz on yedi metre").
+anlatim: "Beşinci sırada ..." gibi başlasın, 10-18 kelime, sayıyı yazıyla söyle (ör. "üç bin dokuz yüz on yedi metre").
 Son öğe (birinci) "Ve birinci sırada ..." diye başlasın.""",
-    "quiz": """QUIZ videosu: 4 soru, her birinde 4 seçenek, dogru = doğru seçeneğin 0'dan başlayan sırası.
+    "quiz": """QUIZ videosu: 3 soru, her birinde 4 seçenek, dogru = doğru seçeneğin 0'dan başlayan sırası.
 Doğru cevabın yeri sorudan soruya değişsin. konum: doğru cevabın haritadaki yeri. etiket: o yerin kısa adı ("Dilucu – Iğdır").
-soru: en fazla 10 kelime. aciklama: "Cevap X!" ile başlasın, 12-22 kelime.
+soru: en fazla 9 kelime. aciklama: "Cevap X!" ile başlasın, 8-15 kelime.
 Baslik vurgu alanı "4 SORU" olsun.""",
     "efsane": """EFSANE Mİ GERÇEK Mİ videosu: 3 iddia. En az biri gerçek, en az biri efsane olsun.
 iddia: halk arasında yaygın, kısa bir cümle (en fazla 14 kelime). konum: iddianın geçtiği yer.
-aciklama: "Efsane!" veya "Gerçek!" ile başlasın, 16-28 kelime, doğrusunu açıkla.
+aciklama: "Efsane!" veya "Gerçek!" ile başlasın, 10-18 kelime, doğrusunu açıkla.
 İlk iddia en şaşırtıcı olanı olsun; giriş başlığı bu iddiayı soru olarak sorsun
 (ör. ust "ÇİN SEDDİ UZAYDAN", ana "GÖRÜNÜR", vurgu "MÜ?"). "EFSANE Mİ, GERÇEK Mİ?" gibi genel başlık kullanma.""",
 }
@@ -94,7 +94,7 @@ Genel kurallar:
 - baslik: giriş ekranındaki üç satır, hepsi BÜYÜK HARF. Ekrana sığması için: ust en fazla 20 karakter,
   ana en fazla 9 karakter, vurgu en fazla 7 karakter. İzleyiciyi ilk saniyede durduracak bir soru ya da iddia olsun.
 - kanca: ilk 2 saniyede izleyiciyi durduracak tek kısa cümle (en fazla 12 kelime).
-- kapanis: kısa harekete geçirici cümle (yorum yaz / takip et).
+- kapanis: en fazla 9 kelimelik harekete geçirici cümle (yorum yaz / takip et). Video toplam 30-40 saniye sürmeli; her metni kısa tut.
 - gorsel: her öğe ekranda gerçek bir video/fotoğrafla gösterilir. ara: o öğeyi en iyi anlatan, stok sitelerinde
   bulunabilecek İngilizce arama terimi. wiki: öğe belirli bir yapı ya da yerse (bina, köprü, stadyum, şelale) Wikimedia
   Commons'taki İngilizce adı, genel bir konuysa (hayvan, yemek, çöl) boş "". Quiz'de görüntü cevaptan sonra gösterilir.
@@ -125,7 +125,7 @@ def sema(tur: str) -> dict:
 
 
 def dogrula(s: dict, tur: str) -> str | None:
-    beklenen = {"siralama": 5, "quiz": 4, "efsane": 3}[tur]
+    beklenen = {"siralama": 5, "quiz": 3, "efsane": 3}[tur]
     if len(s["ogeler"]) != beklenen:
         return f"{beklenen} öğe bekleniyordu"
     for o in s["ogeler"]:
