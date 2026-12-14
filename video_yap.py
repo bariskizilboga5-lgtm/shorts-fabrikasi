@@ -89,6 +89,11 @@ def vurgu_kelimeleri(*metinler: str) -> set[str]:
 class Cizelge:
     def __init__(self, s: dict, arazi_klasoru: Path, meta: dict):
         self.s = s
+        if s.get("tur") == "quiz" and len(s.get("ogeler", [])) > 3:  # quiz 3 soruya kısaltılıyor: sayı geçen metinleri düzelt
+            def uc(m):
+                return m.replace("4 SORU", "3 SORU").replace("4 soru", "3 soru").replace("dört", "üç").replace("Dört", "Üç")
+            s = self.s = {**s, "kanca": uc(s.get("kanca", "")), "kapanis": uc(s.get("kapanis", "")),
+                          "baslik": {k: uc(v) if isinstance(v, str) else v for k, v in s.get("baslik", {}).items()}}
         self.meta = meta
         self.arazi_klasoru = arazi_klasoru
         self.t = 0.0
@@ -135,8 +140,6 @@ class Cizelge:
         self.efekt(t0 + 0.15, "darbe", 1.0)
         self.sarsintilar.append(kare(t0 + 0.15))
         kanca = self.s["kanca"]
-        if self.s.get("tur") == "quiz" and len(self.s["ogeler"]) > 3:  # quiz 3 soruya kısaltılıyor
-            kanca = kanca.replace("dört", "üç").replace("Dört", "Üç")
         sure = self.soyle(kanca, t0 + 0.3, vurgular=vurgu_kelimeleri(b["ana"], b["vurgu"]))
         bit = max(t0 + 2.2, t0 + 0.3 + sure + 0.25)
         g = dict(self.genel)
